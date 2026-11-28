@@ -256,4 +256,7 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 ## Google Business Profile publishing (checked 2026-11-28)
 - Google posts publish from gbp-queue.json through the "Daily Google Business Profile post" scheduled task (10:30 AM ET, via Windsor). Metricool Google copies are drafts only.
 - Nov 7-28: every queued post from Nov 14 on is live once with matching text. Nov 9 (local businesses) and Nov 13 (5 must-haves) never published; they are queued again for Dec 3 and Dec 5.
-- Dec 10, 12 and 17 repeat the Nov 14, 15 and 21 posts; replacements drafted, waiting on Tyler.
+- Dec 10, 12 and 17 repeated the Nov 14, 15 and 21 posts; replacements approved by Tyler 2026-11-28 and swapped into gbp-queue.json:
+- GBP 2026-12-10 (Thu): Gift cards, easy to find. Media: 2026-12/gbp-r1-giftcards.jpg. Design: deep green gradient bg; two layered gift cards with red ribbon and bow, gold Buy a gift card button with cursor; white pill.
+- GBP 2026-12-12 (Sat): Test your contact form. Media: 2026-12/gbp-r2-formtest.jpg. Design: grey bg; contact form card, paper plane on dotted loop, green inbox tray with envelope and red 1 badge; blue pill.
+- GBP 2026-12-17 (Thu): Post holiday cutoff dates. Media: 2026-12/gbp-r3-cutoff.jpg. Design: white bg; 3D shipping box with red tape and Last day to order hang tag; blue/green/black chips; red pill.
