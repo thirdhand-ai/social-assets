@@ -240,3 +240,15 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S17 (Thu 12-10): Are you on Apple Maps? Media: 2026-12/ig-story-17.jpg. Design: illustrated street map, blue store pin, white title card and 01-03 steps card.
 - S18 (Fri 12-11): This or that, call or text. Media: 2026-12/ig-story-18.jpg. Design: diagonal blue/amber split, ringing phone vs chat bubbles.
 - S19 (Sat 12-12): Free website idea (reply with business type; promises one free idea). Media: 2026-12/ig-story-19.jpg. Design: cream bg, light bulb, tilted business tags, green wave.
+
+### Stories batch 3, approved by Tyler 2026-11-28 (scheduled in Meta Business Suite, Instagram only, all 10:00 AM ET)
+- S20 (Mon 12-14): Fill in the blank: how customers find you. Media: 2026-12/ig-story-20.jpg. Design: Corkboard with wood frame, pinned lined index card, pencil, tilted sticky notes.
+- S21 (Tue 12-15): Spot 3 problems on a homepage (fictional Sample Bakery). Media: 2026-12/ig-story-21.jpg. Design: Light blue with zigzag bottom, browser mock, magnifying glass, upside-down answer.
+- S22 (Thu 12-17): Only got two hands?. Media: 2026-12/ig-story-22.jpg. Design: Grey with confetti dashes, three stacked numbered rows (bell, phone, blue 'that's us').
+- S23 (Fri 12-18): Off the clock (born in Tampa, Gators fan, McLaren F1 fan, loves the gym). Media: 2026-12/ig-story-23.jpg. Design: Kraft paper, four taped polaroids with illustrations.
+- S24 (Sat 12-19): Pin your best 3 posts (IG tip). Media: 2026-12/ig-story-24.jpg. Design: Amber sunburst, profile grid mock with red pushpins, 1-3 legend card.
+- S25 (Mon 12-21): First day of winter, Florida's still deciding. Media: 2026-12/ig-story-25.jpg. Design: Beach sunset, palm with scarf, beach chair.
+- S26 (Tue 12-22): Two truths and a lie (B is the lie). Media: 2026-12/ig-story-26.jpg. Design: Purple felt, three tilted lettered cards, upside-down answer.
+- S27 (Thu 12-24): Christmas Eve, still working today?. Media: 2026-12/ig-story-27.jpg. Design: Pine green, string lights, cocoa mug on wood counter, candy cane.
+- S28 (Fri 12-25): Merry Christmas. Media: 2026-12/ig-story-28.jpg. Design: Striped wall, brick fireplace, stockings, garland, red framed title card.
+- S29 (Sat 12-26): Joyous Kwanzaa (Day one: Umoja). Media: 2026-12/ig-story-29.jpg. Design: Cream with woven red/black/green borders, wooden kinara on straw mat, only black center candle lit.
