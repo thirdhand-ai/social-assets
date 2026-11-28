@@ -282,3 +282,7 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - Nov 29 "About page" post (image 2026-11/gbp-about.jpg) scheduled directly in Google Business Profile for Nov 29 10:00 AM; shows "Scheduled Nov 29". Not copied to the Chase N Tails profile.
 - Removed that one entry from gbp-queue.json so the daily 10:30 task can't double post. All other dates still run through the daily task.
 - Google's date picker allows scheduling up to about a year out (through Nov 28, 2027).
+
+## Carousel redesign, illustrated style (approved by Tyler 2026-11-28)
+- #41 Cyber Monday (Nov 30): new media 2026-11/post41-slide-1b..6b.jpg replaces 1..6 on IG and FB. Design: illustrated night desk (window, jointed lamp, laptop, mug); 01 phone with popping question bubbles; 02 laptop FAQ with chat card on wood desk; 03 form, paper plane, inbox tray, phone path; 04 letter rising from envelope with check seal; CTA green with storefront. Same captions and times.
+- Style rule for redesigns: one illustrated scene per slide with depth (gradients, shadows, real objects), no repeated card-list layout; last slides vary.
