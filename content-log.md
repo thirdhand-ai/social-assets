@@ -277,3 +277,8 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - Meta posts run through Sun 2026-12-27 10:00 AM ET (Stories through Dec 26), checked in Meta Business Suite.
 - Reminder "Reminder: move next month's posts to Meta Business Suite" (trig_019sU5qsMofK5S3oLvwmLQ5r) is a one-time run on Wed 2026-12-23, 1:17 PM ET.
 - After every move to Meta Business Suite: reset that reminder to about 4 days before the new last scheduled post, and update the date inside its message.
+
+## Google native scheduler test (2026-11-28)
+- Nov 29 "About page" post (image 2026-11/gbp-about.jpg) scheduled directly in Google Business Profile for Nov 29 10:00 AM; shows "Scheduled Nov 29". Not copied to the Chase N Tails profile.
+- Removed that one entry from gbp-queue.json so the daily 10:30 task can't double post. All other dates still run through the daily task.
+- Google's date picker allows scheduling up to about a year out (through Nov 28, 2027).
