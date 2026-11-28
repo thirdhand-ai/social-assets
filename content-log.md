@@ -231,3 +231,12 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S10 (Mon 11-23): Pick your size (three packages). Media: 2026-11/ig-story-10.jpg. Design: light blue slanted top over white, three columns (blue, green raised, black).
 - S11 (Tue 11-24): Arena build, From no website to this. Media: 2026-11/ig-story-11.jpg. Design: light blue bg with thin inset frame, browser mock, green Built from scratch pill.
 - S12 (Wed 11-25): Let's talk about your business (CTA). Media: 2026-11/ig-story-12.jpg. Design: blue bg with subtle plus pattern, tilted white logo card.
+
+### Stories batch 2, approved by Tyler 2026-11-28 (scheduled in Meta Business Suite, Instagram only, all 10:00 AM ET)
+- S13 (Fri 12-04): Happy Hanukkah, first night tonight. Media: 2026-12/ig-story-13.jpg. Design: blue night sky with sparkles, shaded gold menorah (helper candle plus one far-right candle), wood table, white logo.
+- S14 (Sat 12-05): Who's your favorite local spot? Media: 2026-12/ig-story-14.jpg. Design: light sky, brick storefront with blue/white awning, sidewalk, white reply card.
+- S15 (Mon 12-07): Quiz, how old is your website? Media: 2026-12/ig-story-15.jpg. Design: green gradient with checker texture, hourglass, four staggered answer tiles (white, amber, light blue, black).
+- S16 (Tue 12-08): Missed calls? Voicemail script. Media: 2026-12/ig-story-16.jpg. Design: grey/slanted blue, spiral notepad with amber highlights, coiled cord and white handset.
+- S17 (Thu 12-10): Are you on Apple Maps? Media: 2026-12/ig-story-17.jpg. Design: illustrated street map, blue store pin, white title card and 01-03 steps card.
+- S18 (Fri 12-11): This or that, call or text. Media: 2026-12/ig-story-18.jpg. Design: diagonal blue/amber split, ringing phone vs chat bubbles.
+- S19 (Sat 12-12): Free website idea (reply with business type; promises one free idea). Media: 2026-12/ig-story-19.jpg. Design: cream bg, light bulb, tilted business tags, green wave.
