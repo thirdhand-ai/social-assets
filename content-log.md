@@ -272,3 +272,8 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
   - GBP 2026-12-27 (Sun): Keep a recent backup. Media: 2026-12/gbp-dec-27-backup.jpg. Design: solid blue bg; stacked saved-copy disks (gold, green, black) with gold restore arrow to a site window; white pill.
   - GBP 2026-12-28 (Mon): Take down old holiday deals. Media: 2026-12/gbp-dec-28-oldpromos.jpg. Design: white bg; drooping red holiday sale banner with snapped cord and black X; blue pill.
   - GBP 2026-12-30 (Wed): Update the footer year. Media: 2026-12/gbp-dec-30-footer.jpg. Design: light green bg; browser footer under a green magnifying glass, 2026 struck to 2027; black pill.
+
+## Meta Business Suite reminder (set 2026-11-28)
+- Meta posts run through Sun 2026-12-27 10:00 AM ET (Stories through Dec 26), checked in Meta Business Suite.
+- Reminder "Reminder: move next month's posts to Meta Business Suite" (trig_019sU5qsMofK5S3oLvwmLQ5r) is a one-time run on Wed 2026-12-23, 1:17 PM ET.
+- After every move to Meta Business Suite: reset that reminder to about 4 days before the new last scheduled post, and update the date inside its message.
