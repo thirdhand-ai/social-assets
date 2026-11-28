@@ -260,3 +260,15 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - GBP 2026-12-10 (Thu): Gift cards, easy to find. Media: 2026-12/gbp-r1-giftcards.jpg. Design: deep green gradient bg; two layered gift cards with red ribbon and bow, gold Buy a gift card button with cursor; white pill.
 - GBP 2026-12-12 (Sat): Test your contact form. Media: 2026-12/gbp-r2-formtest.jpg. Design: grey bg; contact form card, paper plane on dotted loop, green inbox tray with envelope and red 1 badge; blue pill.
 - GBP 2026-12-17 (Thu): Post holiday cutoff dates. Media: 2026-12/gbp-r3-cutoff.jpg. Design: white bg; 3D shipping box with red tape and Last day to order hang tag; blue/green/black chips; red pill.
+- GBP December fill-in (open days, about 10:30 AM ET via daily task, approved by Tyler 2026-11-28):
+  - GBP 2026-12-06 (Sun): Happy Hanukkah (greeting, no CTA). Media: 2026-12/gbp-dec-06-hanukkah.jpg. Design: deep blue gradient; gold menorah, helper candle plus three lit on the right (third night), gold sparkles; white logo.
+  - GBP 2026-12-11 (Fri): Menu still a PDF?. Media: 2026-12/gbp-dec-11-pdfmenu.jpg. Design: light blue bg; two tilted phones, tiny PDF with red X vs readable menu with green check; blue pill.
+  - GBP 2026-12-16 (Wed): Does your address start with https?. Media: 2026-12/gbp-dec-16-https.jpg. Design: green gradient; large shield with check, giant address bar with https highlighted; white pill.
+  - GBP 2026-12-18 (Fri): List the areas you serve. Media: 2026-12/gbp-dec-18-servicearea.jpg. Design: blue gradient; radar rings with gold Your shop pin and four town pins; white pill.
+  - GBP 2026-12-21 (Mon): Don't let your domain lapse. Media: 2026-12/gbp-dec-21-domain.jpg. Design: white bg; blue and green renewal arrows around a domain card with auto-renew ON; green pill.
+  - GBP 2026-12-23 (Wed): Take deposits on bookings. Media: 2026-12/gbp-dec-23-deposit.jpg. Design: grey bg; tilted booking slip with Deposit Paid stamp and blue payment card; blue pill.
+  - GBP 2026-12-25 (Fri): Merry Christmas (greeting, no CTA). Media: 2026-12/gbp-dec-25-christmas.jpg. Design: snowy light blue scene; decorated tree, side trees and gifts; color logo.
+  - GBP 2026-12-26 (Sat): Joyous Kwanzaa (greeting, no CTA). Media: 2026-12/gbp-dec-26-kwanzaa.jpg. Design: sand bg; kinara on woven mat, black candle lit (day one, Umoja); color logo.
+  - GBP 2026-12-27 (Sun): Keep a recent backup. Media: 2026-12/gbp-dec-27-backup.jpg. Design: solid blue bg; stacked saved-copy disks (gold, green, black) with gold restore arrow to a site window; white pill.
+  - GBP 2026-12-28 (Mon): Take down old holiday deals. Media: 2026-12/gbp-dec-28-oldpromos.jpg. Design: white bg; drooping red holiday sale banner with snapped cord and black X; blue pill.
+  - GBP 2026-12-30 (Wed): Update the footer year. Media: 2026-12/gbp-dec-30-footer.jpg. Design: light green bg; browser footer under a green magnifying glass, 2026 struck to 2027; black pill.
