@@ -252,3 +252,8 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S27 (Thu 12-24): Christmas Eve, still working today?. Media: 2026-12/ig-story-27.jpg. Design: Pine green, string lights, cocoa mug on wood counter, candy cane.
 - S28 (Fri 12-25): Merry Christmas. Media: 2026-12/ig-story-28.jpg. Design: Striped wall, brick fireplace, stockings, garland, red framed title card.
 - S29 (Sat 12-26): Joyous Kwanzaa (Day one: Umoja). Media: 2026-12/ig-story-29.jpg. Design: Cream with woven red/black/green borders, wooden kinara on straw mat, only black center candle lit.
+
+## Google Business Profile publishing (checked 2026-11-28)
+- Google posts publish from gbp-queue.json through the "Daily Google Business Profile post" scheduled task (10:30 AM ET, via Windsor). Metricool Google copies are drafts only.
+- Nov 7-28: every queued post from Nov 14 on is live once with matching text. Nov 9 (local businesses) and Nov 13 (5 must-haves) never published; they are queued again for Dec 3 and Dec 5.
+- Dec 10, 12 and 17 repeat the Nov 14, 15 and 21 posts; replacements drafted, waiting on Tyler.
