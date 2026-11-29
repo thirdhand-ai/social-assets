@@ -362,3 +362,17 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S63 (Fri 01-22 2027, 11:00 ET): Teaser: bakery pre-orders (#65). Media: 2027-01/ig-story-63.jpg. Metricool id 446924943. Design: Cream tile wall, steel oven with cover in window.
 - S64 (Sat 01-23 2027, 10:00 ET): Back up your photos. Media: 2027-01/ig-story-64.jpg. Metricool id 446924956. Design: Sky, cloud upload, photos, laptop on desk.
 - S65 (Sun 01-24 2027, 11:00 ET): Teaser: photographers (#70). Media: 2027-01/ig-story-65.jpg. Metricool id 446924966. Design: Amber, vertical film strip.
+
+### Stories batch 7, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S66 (Mon 01-25 2027, 10:00 ET): Monday mood. Media: 2027-01/ig-story-66.jpg. Metricool id 446938293. Design: Lilac, four drawn face tiles.
+- S67 (Tue 01-26 2027, 10:00 ET): Word of the day: Hosting. Media: 2027-01/ig-story-67.jpg. Metricool id 446938308. Design: Green, server rack cabled to a laptop.
+- S68 (Wed 01-27 2027, 10:00 ET): How do new customers find you. Media: 2027-01/ig-story-68.jpg. Metricool id 446938325. Design: Light blue, shop linked to four icon tiles.
+- S69 (Thu 01-28 2027, 11:00 ET): Teaser: 404 pages (#71). Media: 2027-01/ig-story-69.jpg. Metricool id 446938338. Design: Sky and road, cover as billboard, two cones.
+- S70 (Fri 01-29 2027, 10:00 ET): Safety tip: two-step sign-in. Media: 2027-01/ig-story-70.jpg. Metricool id 446938351. Design: Navy, gold and green padlocks.
+- S71 (Sat 01-30 2027, 10:00 ET): Would you rather: calls or reviews. Media: 2027-01/ig-story-71.jpg. Metricool id 446938365. Design: Blue/yellow diagonal split, phone tile and stars.
+- S72 (Sun 01-31 2027, 10:00 ET): Goodbye January. Media: 2027-01/ig-story-72.jpg. Metricool id 446938386. Design: Coral, February calendar with torn January page.
+- S73 (Mon 02-01 2027, 11:00 ET): Teaser: tutors (#72). Media: 2027-02/ig-story-73.jpg. Metricool id 446938407. Design: Notebook paper, taped cover, pencil.
+- S74 (Tue 02-02 2027, 10:00 ET): Groundhog Day. Media: 2027-02/ig-story-74.jpg. Metricool id 446938425. Design: Winter/spring split, groundhog in burrow.
+- S75 (Wed 02-03 2027, 11:00 ET): Teaser: AI myth #4 (#73). Media: 2027-02/ig-story-75.jpg. Metricool id 446938441. Design: Purple, cover rising from open cardboard box.
+- S76 (Thu 02-04 2027, 11:00 ET): Teaser: fitness studios (#84). Media: 2027-02/ig-story-76.jpg. Metricool id 446938462. Design: Red running track, cover on infield.
+- S77 (Fri 02-05 2027, 11:00 ET): Teaser: restaurant specials (#74). Media: 2027-02/ig-story-77.jpg. Metricool id 446938477. Design: Blue gingham table, fork and knife.
