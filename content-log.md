@@ -376,3 +376,17 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S75 (Wed 02-03 2027, 11:00 ET): Teaser: AI myth #4 (#73). Media: 2027-02/ig-story-75.jpg. Metricool id 446938441. Design: Purple, cover rising from open cardboard box.
 - S76 (Thu 02-04 2027, 11:00 ET): Teaser: fitness studios (#84). Media: 2027-02/ig-story-76.jpg. Metricool id 446938462. Design: Red running track, cover on infield.
 - S77 (Fri 02-05 2027, 11:00 ET): Teaser: restaurant specials (#74). Media: 2027-02/ig-story-77.jpg. Metricool id 446938477. Design: Blue gingham table, fork and knife.
+
+### Stories batch 8, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S78 (Sat 02-06 2027, 10:00 ET): Where's your office today. Media: 2027-02/ig-story-78.jpg. Metricool id 446960217. Design: cream, four stacked color bands with drawn icons.
+- S79 (Sun 02-07 2027, 11:00 ET): New post teaser, reviews (#85). Media: 2027-02/ig-story-79.jpg. Metricool id 446960231. Design: red curtain, theater marquee with bulbs.
+- S80 (Mon 02-08 2027, 10:00 ET): Word of the day, Alt text. Media: 2027-02/ig-story-80.jpg. Metricool id 446960246. Design: plum, framed cake photo, gold alt text bubble.
+- S81 (Tue 02-09 2027, 10:00 ET): Your best seller. Media: 2027-02/ig-story-81.jpg. Metricool id 446960266. Design: mustard, wood shelf with jar, ribbon tin, bottle.
+- S82 (Wed 02-10 2027, 11:00 ET): New post teaser, blogs (#76). Media: 2027-02/ig-story-82.jpg. Metricool id 446960282. Design: newspaper page with columns.
+- S83 (Thu 02-11 2027, 10:00 ET): Your first job. Media: 2027-02/ig-story-83.jpg. Metricool id 446960298. Design: teal wall, apron on hook with name card.
+- S84 (Fri 02-12 2027, 11:00 ET): New post teaser, florists (#77). Media: 2027-02/ig-story-84.jpg. Metricool id 446960311. Design: mint shopfront, striped awning, flower pots, brick floor.
+- S85 (Sat 02-13 2027, 10:00 ET): Do you sell gift cards. Media: 2027-02/ig-story-85.jpg. Metricool id 446960323. Design: navy, tilted green gift card with gold bow.
+- S86 (Sun 02-14 2027, 10:00 ET): Valentine's Day candy hearts. Media: 2027-02/ig-story-86.jpg. Metricool id 446960336. Design: pink, six candy hearts.
+- S87 (Mon 02-15 2027, 10:00 ET): Presidents' Day. Media: 2027-02/ig-story-87.jpg. Metricool id 446960354. Design: cream with bunting, three stars, navy base.
+- S88 (Tue 02-16 2027, 11:00 ET): New post teaser, pop-ups (#87). Media: 2027-02/ig-story-88.jpg. Metricool id 446960368. Design: mint, browser window with close button, confetti.
+- S89 (Wed 02-17 2027, 11:00 ET): New post teaser, 5-second test (#79). Media: 2027-02/ig-story-89.jpg. Metricool id 446960381. Design: orange, 5 to 1 countdown tiles.
