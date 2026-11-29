@@ -312,3 +312,10 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
   - #43 Christmas checklist (IG Dec 25 10:00 AM, FB Dec 25 12:00 PM). Design: red cover with tree and gifts; 01 gift tags on garland; 02 old vs new photo prints with camera; 03 clock, bunting and event ticket beside strikethroughs; 04 January 2027 desk calendar; CTA cream present with checklist.
   - #57 Auto repair (IG Dec 26 10:00 AM). Design: light grey cover with blue car, hood up, and dashboard lights; 01 red tool chest; 02 winding road with three stops; 03 windshield badge stickers; 04 dashboard-mounted phone; CTA dark navy with yellow car.
   - #28 Matching business info (IG Dec 27 10:00 AM). Design: cream cover with signpost; 01 two clocks with not-equal; 02 rotary phone vs smartphone; 03 town map; 04 fix flow with alarm clock; CTA green update card.
+
+## Caption style change (Tyler, 2026-11-29)
+- Captions are short and sweet: hook plus one short line, CTA, hashtags. No numbered 1-4 lists. IG CTA "Tap the link in bio for a free quote."; FB CTA "Free quote at thirdhandai.com."
+- Shortened in Metricool and verified: 104 scheduled posts with numbered lists, Dec 29 2026 through Mar 31 2027. Dates, media and alt text unchanged. Non-numbered captions left as they were.
+- Slides for the fictional example businesses carry a "(fictional)" label, so short captions don't repeat it (#32 Sunny Side keeps "made-up sample" in the caption).
+- STILL TO DO: 21 Meta Business Suite posts (Nov 30 to Dec 26) with numbered captions: #41, #42, #54, #32, #24, #55, #33, #56, #34 (IG), #35 (IG), #43, #57 (IG). Needs Chrome. #41 publishes Nov 30 and #42 Dec 1.
+- When IG posts are moved from Metricool into Meta Business Suite, schedule each to Facebook too (FB CTA), including #112 to #115; make the Metricool copies inactive so nothing posts twice.
