@@ -315,7 +315,8 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 
 ## Caption style change (Tyler, 2026-11-29)
 - Captions are short and sweet: hook plus one short line, CTA, hashtags. No numbered 1-4 lists. IG CTA "Tap the link in bio for a free quote."; FB CTA "Free quote at thirdhandai.com."
-- Shortened in Metricool and verified: 104 scheduled posts with numbered lists, Dec 29 2026 through Mar 31 2027. Dates, media and alt text unchanged. Non-numbered captions left as they were.
+- Shortened in Metricool and verified: 104 scheduled posts with numbered lists, Dec 29 2026 through Mar 31 2027. Dates, media and alt text unchanged. 
 - Slides for the fictional example businesses carry a "(fictional)" label, so short captions don't repeat it (#32 Sunny Side keeps "made-up sample" in the caption).
-- STILL TO DO: 21 Meta Business Suite posts (Nov 30 to Dec 26) with numbered captions: #41, #42, #54, #32, #24, #55, #33, #56, #34 (IG), #35 (IG), #43, #57 (IG). Needs Chrome. #41 publishes Nov 30 and #42 Dec 1.
+- Also shortened 2026-11-29: the long paragraph captions in Metricool (#29 bingo IG+FB, #37 Meet round 2 IG+FB, #47 AI myths #3 IG+FB). Every scheduled Metricool Instagram and Facebook caption through Apr 6 2027 is now short.
+- Posts already in Meta Business Suite (Nov 30 to Dec 27) keep their original captions; Tyler said not to worry about them (2026-11-29).
 - When IG posts are moved from Metricool into Meta Business Suite, schedule each to Facebook too (FB CTA), including #112 to #115; make the Metricool copies inactive so nothing posts twice.
