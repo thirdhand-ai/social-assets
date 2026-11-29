@@ -390,3 +390,17 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S87 (Mon 02-15 2027, 10:00 ET): Presidents' Day. Media: 2027-02/ig-story-87.jpg. Metricool id 446960354. Design: cream with bunting, three stars, navy base.
 - S88 (Tue 02-16 2027, 11:00 ET): New post teaser, pop-ups (#87). Media: 2027-02/ig-story-88.jpg. Metricool id 446960368. Design: mint, browser window with close button, confetti.
 - S89 (Wed 02-17 2027, 11:00 ET): New post teaser, 5-second test (#79). Media: 2027-02/ig-story-89.jpg. Metricool id 446960381. Design: orange, 5 to 1 countdown tiles.
+
+### Stories batch 9, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S90 (Thu 02-18 2027, 10:00 ET): What's playing at your shop. Media: 2027-02/ig-story-90.jpg. Metricool id 446965622. Design: indigo, vinyl record with tonearm and music notes.
+- S91 (Fri 02-19 2027, 11:00 ET): New post teaser, AC tune-ups (#80). Media: 2027-02/ig-story-91.jpg. Metricool id 446965636. Design: red sunburst.
+- S92 (Sat 02-20 2027, 10:00 ET): Love Your Pet Day. Media: 2027-02/ig-story-92.jpg. Metricool id 446965648. Design: peach wall, wood floor, treat bowl, framed paw print.
+- S93 (Sun 02-21 2027, 10:00 ET): Which task would you hand off. Media: 2027-02/ig-story-93.jpg. Metricool id 446965658. Design: slate, four switch tiles.
+- S94 (Mon 02-22 2027, 11:00 ET): New post teaser, dog trainers (#81). Media: 2027-02/ig-story-94.jpg. Metricool id 446965666. Design: green chalkboard with tape and chalk tray.
+- S95 (Tue 02-23 2027, 10:00 ET): Word of the day, Responsive design. Media: 2027-02/ig-story-95.jpg. Metricool id 446965682. Design: light blue, monitor, tablet and phone layouts.
+- S96 (Wed 02-24 2027, 11:00 ET): New post teaser, browser tab icon (#82). Media: 2027-02/ig-story-96.jpg. Metricool id 446965689. Design: deep blue, ribbon bookmark and bookmarks bar.
+- S97 (Thu 02-25 2027, 10:00 ET): How long in business. Media: 2027-02/ig-story-97.jpg. Metricool id 446965701. Design: cream, four potted plants on a shelf.
+- S98 (Fri 02-26 2027, 11:00 ET): New post teaser, real estate (#83). Media: 2027-02/ig-story-98.jpg. Metricool id 446965713. Design: blue sky, wooden yard sign post.
+- S99 (Sat 02-27 2027, 10:00 ET): How customers pay. Media: 2027-02/ig-story-99.jpg. Metricool id 446965723. Design: green, card terminal on wood counter.
+- S100 (Sun 02-28 2027, 11:00 ET): New post teaser, website backups (#90). Media: 2027-02/ig-story-100.jpg. Metricool id 446965734. Design: teal, manila folder and paperclip.
+- S101 (Mon 03-01 2027, 10:00 ET): Hello, March. Media: 2027-03/ig-story-101.jpg. Metricool id 446965749. Design: sky, kite over green hills.
