@@ -320,3 +320,17 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - Also shortened 2026-11-29: the long paragraph captions in Metricool (#29 bingo IG+FB, #37 Meet round 2 IG+FB, #47 AI myths #3 IG+FB). Every scheduled Metricool Instagram and Facebook caption through Apr 6 2027 is now short.
 - Posts already in Meta Business Suite (Nov 30 to Dec 27) keep their original captions; Tyler said not to worry about them (2026-11-29).
 - When IG posts are moved from Metricool into Meta Business Suite, schedule each to Facebook too (FB CTA), including #112 to #115; make the Metricool copies inactive so nothing posts twice.
+
+### Stories batch 4, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Chrome was not connected, Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S30 (Wed 12-02, 10:00 ET): What's your busiest day. Media: 2026-12/ig-story-30.jpg. Metricool id 446810998. Design: Amber, week planner with colored day tiles, blue coffee mug on wood.
+- S31 (Sun 12-06, 11:00 ET): Teaser: who owns your website (#23). Media: 2026-12/ig-story-31.jpg. Metricool id 446811015. Design: Blue, phone mockup showing the post cover, sparkles.
+- S32 (Wed 12-09, 11:00 ET): Teaser: AI myth #2 (#31). Media: 2026-12/ig-story-32.jpg. Metricool id 446811030. Design: Dark green, fanned cards with post cover, red myth badge.
+- S33 (Sun 12-13, 10:00 ET): What kind of owner are you. Media: 2026-12/ig-story-33.jpg. Metricool id 446811045. Design: Grey, four illustrated tiles (sunrise, owl, calendar, stacked hats).
+- S34 (Wed 12-16, 10:00 ET): Word of the day: CTA. Media: 2026-12/ig-story-34.jpg. Metricool id 446811065. Design: Purple, stacked flashcards, big green button with cursor.
+- S35 (Sun 12-20, 11:00 ET): Teaser: 3-page website (#27). Media: 2026-12/ig-story-35.jpg. Metricool id 446811082. Design: Sky and grass, billboard on posts with lamps.
+- S36 (Wed 12-23, 10:00 ET): Holiday auto-reply template. Media: 2026-12/ig-story-36.jpg. Metricool id 446811105. Design: Light blue snowflakes, email card, red envelope.
+- S37 (Sun 12-27, 11:00 ET): Teaser: matching info (#28). Media: 2026-12/ig-story-37.jpg. Metricool id 446811128. Design: Gallery wall, gold frame under spotlight, potted plants.
+- S38 (Mon 12-28, 10:00 ET): Best win of 2026. Media: 2026-12/ig-story-38.jpg. Metricool id 446811147. Design: Navy, gold trophy on blue podium, confetti.
+- S39 (Tue 12-29, 10:00 ET): In or out for 2027. Media: 2026-12/ig-story-39.jpg. Metricool id 446811158. Design: Green/pink diagonal split, check and X list rows, thumbs.
+- S40 (Wed 12-30, 10:00 ET): Pick one word for 2027. Media: 2026-12/ig-story-40.jpg. Metricool id 446811181. Design: Sky, four hot air balloons with word cards.
+- S41 (Thu 12-31, 11:00 ET): Website bingo. Media: 2026-12/ig-story-41.jpg. Metricool id 446811205. Design: Night sky fireworks, 3x3 pastel bingo card.
