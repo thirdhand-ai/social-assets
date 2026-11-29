@@ -334,3 +334,17 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S39 (Tue 12-29, 10:00 ET): In or out for 2027. Media: 2026-12/ig-story-39.jpg. Metricool id 446811158. Design: Green/pink diagonal split, check and X list rows, thumbs.
 - S40 (Wed 12-30, 10:00 ET): Pick one word for 2027. Media: 2026-12/ig-story-40.jpg. Metricool id 446811181. Design: Sky, four hot air balloons with word cards.
 - S41 (Thu 12-31, 11:00 ET): Website bingo. Media: 2026-12/ig-story-41.jpg. Metricool id 446811205. Design: Night sky fireworks, 3x3 pastel bingo card.
+
+### Stories batch 5, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S42 (Fri 01-01 2027, 10:00 ET): Happy New Year. Media: 2027-01/ig-story-42.jpg. Metricool id 446823847. Design: Dawn gradient, sunrise over water with 2027 on the sun, birds.
+- S43 (Sat 01-02 2027, 10:00 ET): Coffee or tea. Media: 2027-01/ig-story-43.jpg. Metricool id 446823942. Design: Cream, split brown/green panels, mug and teacup.
+- S44 (Sun 01-03 2027, 11:00 ET): Teaser: meet us (#37). Media: 2027-01/ig-story-44.jpg. Metricool id 446824033. Design: Stage with red curtains, spotlight, wood floor.
+- S45 (Mon 01-04 2027, 11:00 ET): Teaser: tap to call (#66). Media: 2027-01/ig-story-45.jpg. Metricool id 446824053. Design: Dark teal incoming call screen, decline/answer buttons.
+- S46 (Tue 01-05 2027, 11:00 ET): Photo challenge (#46 day). Media: 2027-01/ig-story-46.jpg. Metricool id 446824068. Design: Camera viewfinder, window and plant, shutter button.
+- S47 (Wed 01-06 2027, 10:00 ET): How is week one going. Media: 2027-01/ig-story-47.jpg. Metricool id 446824078. Design: Mint, 1-10 gauge green to red.
+- S48 (Thu 01-07 2027, 11:00 ET): Teaser: AI myth #3 (#47). Media: 2027-01/ig-story-48.jpg. Metricool id 446824090. Design: Orange stripes, retro wood TV.
+- S49 (Fri 01-08 2027, 10:00 ET): Word of the day: Domain. Media: 2027-01/ig-story-49.jpg. Metricool id 446824103. Design: Sky, street sign, shop, tree.
+- S50 (Sat 01-09 2027, 10:00 ET): What do customers ask most. Media: 2027-01/ig-story-50.jpg. Metricool id 446824157. Design: Peach, glass jar of question notes.
+- S51 (Sun 01-10 2027, 11:00 ET): Teaser: barbershop (#48). Media: 2027-01/ig-story-51.jpg. Metricool id 446824186. Design: Navy painted brick, taped poster, two barber poles.
+- S52 (Mon 01-11 2027, 10:00 ET): Pick one fix this week. Media: 2027-01/ig-story-52.jpg. Metricool id 446824204. Design: Wood desk clipboard with A/B/C rows.
+- S53 (Tue 01-12 2027, 11:00 ET): Teaser: Google listing (#49). Media: 2027-01/ig-story-53.jpg. Metricool id 446824224. Design: Green map lines, search bar, cover card with pin.
