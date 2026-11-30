@@ -423,7 +423,7 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S114 (Sun 03-14 2027, 11:00 ET): New post today: Spring forward. Media: 2027-03/ig-story-114.jpg. Metricool id 447011402. Design: post over sunrise.
 - S115 (Mon 03-15 2027, 11:00 ET): New post today: Fresh off the rack. Media: 2027-03/ig-story-115.jpg. Metricool id 447011413. Design: post on hanger and rail.
 - S116 (Tue 03-16 2027, 10:00 ET): Website word of the day: Backlink, a link on another website that goes to yours. Media: 2027-03/ig-story-116.jpg. Metricool id 447011426. Design: mint, two browser windows linked by arrow.
-- S117 (Wed 03-17 2027, 10:00 ET): Happy St. Media: 2027-03/ig-story-117.jpg. Metricool id 447011436. Design: green, silver horseshoe and four leaf clover.
+- S117 (Wed 03-17 2027, 10:00 ET): Happy St. Patrick's Day. What's your lucky charm? Media: 2027-03/ig-story-117.jpg. Metricool id 447011436. Design: green, silver horseshoe and four leaf clover.
 - S118 (Thu 03-18 2027, 11:00 ET): New post today: Hot off the keys. Media: 2027-03/ig-story-118.jpg. Metricool id 447011446. Design: post coming out of typewriter.
 - S119 (Fri 03-19 2027, 10:00 ET): Caption this desk. Media: 2027-03/ig-story-119.jpg. Metricool id 447011459. Design: monitor with sticky notes and red mug.
 - S120 (Sat 03-20 2027, 10:00 ET): Saturday, March 20. Happy first day of spring! What's new at your shop? A branch with pink blossoms. Media: 2027-03/ig-story-120.jpg. Metricool id 447011480. Design: blue sky, blossom branch, grass.
