@@ -404,3 +404,45 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - S99 (Sat 02-27 2027, 10:00 ET): How customers pay. Media: 2027-02/ig-story-99.jpg. Metricool id 446965723. Design: green, card terminal on wood counter.
 - S100 (Sun 02-28 2027, 11:00 ET): New post teaser, website backups (#90). Media: 2027-02/ig-story-100.jpg. Metricool id 446965734. Design: teal, manila folder and paperclip.
 - S101 (Mon 03-01 2027, 10:00 ET): Hello, March. Media: 2027-03/ig-story-101.jpg. Metricool id 446965749. Design: sky, kite over green hills.
+
+### Stories batch 10, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S102 (Tue 03-02 2027, 10:00 ET): What's the best advice you got? A brass pocket compass resting on a folded map. Media: 2027-03/ig-story-102.jpg. Metricool id 447011234. Design: navy, folded map, brass compass.
+- S103 (Wed 03-03 2027, 11:00 ET): New post today: Greetings from your town. Media: 2027-03/ig-story-103.jpg. Metricool id 447011251. Design: tan, airmail stripes, post as postcard with pin stamp.
+- S104 (Thu 03-04 2027, 10:00 ET): Website word of the day: Cache, a saved copy that helps pages load faster next time. Media: 2027-03/ig-story-104.jpg. Metricool id 447011263. Design: cream, shelf with three labeled jars.
+- S105 (Fri 03-05 2027, 10:00 ET): Friday, March 5. Employee Appreciation Day. Media: 2027-03/ig-story-105.jpg. Metricool id 447011287. Design: navy rays, gold trophy.
+- S106 (Sat 03-06 2027, 10:00 ET): Make a wish for your business. Media: 2027-03/ig-story-106.jpg. Metricool id 447011303. Design: stone wishing well with red roof and sign.
+- S107 (Sun 03-07 2027, 11:00 ET): New post today: Pick your type. Media: 2027-03/ig-story-107.jpg. Metricool id 447011320. Design: post above letter magnets.
+- S108 (Mon 03-08 2027, 10:00 ET): Monday, March 8. Happy International Women's Day! A purple vase of flowers. Media: 2027-03/ig-story-108.jpg. Metricool id 447011337. Design: lilac, purple vase of flowers.
+- S109 (Tue 03-09 2027, 11:00 ET): New post today: Show and tell. Media: 2027-03/ig-story-109.jpg. Metricool id 447011346. Design: post in crayon frame, four crayons.
+- S110 (Wed 03-10 2027, 10:00 ET): Paper planner or phone calendar? A paper planner with a pencil next to a phone calendar. Media: 2027-03/ig-story-110.jpg. Metricool id 447011357. Design: split cards, paper planner and phone calendar.
+- S111 (Thu 03-11 2027, 10:00 ET): 30-second check: Are your hours right online? Three boxes to check: website, Google profile and social pages. Media: 2027-03/ig-story-111.jpg. Metricool id 447011368. Design: three-box online hours checklist.
+- S112 (Fri 03-12 2027, 11:00 ET): New post today: Bug-free zone. Media: 2027-03/ig-story-112.jpg. Metricool id 447011380. Design: post with caution tape.
+- S113 (Sat 03-13 2027, 10:00 ET): Pi Day is tomorrow. Media: 2027-03/ig-story-113.jpg. Metricool id 447011388. Design: maroon, pi symbol, three pie slices.
+
+### Stories batch 11, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S114 (Sun 03-14 2027, 11:00 ET): New post today: Spring forward. Media: 2027-03/ig-story-114.jpg. Metricool id 447011402. Design: post over sunrise.
+- S115 (Mon 03-15 2027, 11:00 ET): New post today: Fresh off the rack. Media: 2027-03/ig-story-115.jpg. Metricool id 447011413. Design: post on hanger and rail.
+- S116 (Tue 03-16 2027, 10:00 ET): Website word of the day: Backlink, a link on another website that goes to yours. Media: 2027-03/ig-story-116.jpg. Metricool id 447011426. Design: mint, two browser windows linked by arrow.
+- S117 (Wed 03-17 2027, 10:00 ET): Happy St. Media: 2027-03/ig-story-117.jpg. Metricool id 447011436. Design: green, silver horseshoe and four leaf clover.
+- S118 (Thu 03-18 2027, 11:00 ET): New post today: Hot off the keys. Media: 2027-03/ig-story-118.jpg. Metricool id 447011446. Design: post coming out of typewriter.
+- S119 (Fri 03-19 2027, 10:00 ET): Caption this desk. Media: 2027-03/ig-story-119.jpg. Metricool id 447011459. Design: monitor with sticky notes and red mug.
+- S120 (Sat 03-20 2027, 10:00 ET): Saturday, March 20. Happy first day of spring! What's new at your shop? A branch with pink blossoms. Media: 2027-03/ig-story-120.jpg. Metricool id 447011480. Design: blue sky, blossom branch, grass.
+- S121 (Sun 03-21 2027, 10:00 ET): What are your top 3 this week? A podium with flags for task 1, 2 and 3. Media: 2027-03/ig-story-121.jpg. Metricool id 447011497. Design: three-step podium with flags.
+- S122 (Mon 03-22 2027, 11:00 ET): New post today: Order up. Media: 2027-03/ig-story-122.jpg. Metricool id 447011521. Design: teal wall, post above service bell on counter.
+- S123 (Tue 03-23 2027, 10:00 ET): How many tabs are open right now? A browser packed with tabs. Media: 2027-03/ig-story-123.jpg. Metricool id 447011531. Design: browser packed with tabs, three choices.
+- S124 (Wed 03-24 2027, 11:00 ET): New post today: Sent in minutes. Media: 2027-03/ig-story-124.jpg. Metricool id 447011544. Design: post with paper airplanes.
+- S125 (Thu 03-25 2027, 10:00 ET): Who would you team up with? Two puzzle pieces, one labeled your shop and one with a question mark. Media: 2027-03/ig-story-125.jpg. Metricool id 447011554. Design: two puzzle pieces.
+
+### Stories batch 12, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
+- S126 (Fri 03-26 2027, 11:00 ET): New post today: Take a breath. Media: 2027-03/ig-story-126.jpg. Metricool id 447011566. Design: post over water ripples and stacked stones.
+- S127 (Sat 03-27 2027, 10:00 ET): What did you want to be as a kid? A toy rocket flying among stars. Media: 2027-03/ig-story-127.jpg. Metricool id 447011577. Design: toy rocket among stars.
+- S128 (Sun 03-28 2027, 10:00 ET): Sunday, March 28. Happy Easter! How are you spending today? A decorated purple egg in a white egg cup. Media: 2027-03/ig-story-128.jpg. Metricool id 447011596. Design: sage, decorated purple egg in white cup.
+- S129 (Mon 03-29 2027, 11:00 ET): New post today: Can you read it? The accessibility post on an eye chart. Media: 2027-03/ig-story-129.jpg. Metricool id 447011615. Design: post on eye chart.
+- S130 (Tue 03-30 2027, 11:00 ET): New post today: Fresh coat. Media: 2027-03/ig-story-130.jpg. Metricool id 447011633. Design: post on teal paint stripe with roller.
+- S131 (Wed 03-31 2027, 10:00 ET): Wednesday, March 31. Last day of Q1. Media: 2027-03/ig-story-131.jpg. Metricool id 447011643. Design: report card grading four areas.
+- S132 (Thu 04-01 2027, 11:00 ET): New post today: No joke: check first. Media: 2027-04/ig-story-132.jpg. Metricool id 447011657. Design: post sliding out of envelope.
+- S133 (Fri 04-02 2027, 11:00 ET): New post today: Help wanted? The hiring post as a badge on a blue lanyard. Media: 2027-04/ig-story-133.jpg. Metricool id 447011667. Design: post as badge on lanyard.
+- S134 (Sat 04-03 2027, 10:00 ET): What's your brand color? Four paint cans in blue, green, orange and purple. Media: 2027-04/ig-story-134.jpg. Metricool id 447011680. Design: four paint cans.
+- S135 (Sun 04-04 2027, 10:00 ET): What do you do on slow days? A yellow umbrella in the rain. Media: 2027-04/ig-story-135.jpg. Metricool id 447011690. Design: yellow umbrella in rain.
+- S136 (Mon 04-05 2027, 11:00 ET): New post today: Pass it on. Media: 2027-04/ig-story-136.jpg. Metricool id 447011708. Design: post above tin can telephone.
+- S137 (Tue 04-06 2027, 10:00 ET): What should we post next? A suggestion box with choices: websites, Google, social media or AI tools. Media: 2027-04/ig-story-137.jpg. Metricool id 447011721. Design: mint, green suggestion box, four choice tiles.
