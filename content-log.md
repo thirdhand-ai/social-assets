@@ -435,7 +435,8 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 ### Meta move (Tyler, 2026-12-01)
 - Facebook added in Meta for #34 (Dec 22), #35 (Dec 23), #57 (Dec 26) and #28 (Dec 27); #36 (Dec 29) and #126 (Dec 30) scheduled in Meta on Instagram and Facebook. Metricool copies set to draft. New Facebook copies use the short caption.
 - Stories S30 to S40 (Dec 2 to Dec 30) scheduled in Meta, Instagram only; Metricool copies set to draft.
-- Checked: 88 scheduled feed rows (Dec 1 6 PM to Dec 30 10 AM), every time has one Instagram and one Facebook copy, no clashes; 28 Stories scheduled.
+- Checked: 88 scheduled feed rows (Dec 1 6 PM to Dec 30 10 AM), every time has one Instagram and one Facebook copy, no clashes; 29 Stories scheduled (one a day Dec 2 to Dec 30).
+- The S09 re-run on Thu Dec 3 10:00 AM (tap to call) was still only in Metricool; moved to Meta Business Suite 2026-12-01, Metricool copy set to draft (id 449563350).
 - Still in Metricool until Meta accepts them (29 day limit): #207 Wed 12-30 6 PM (opens Dec 1 after 6 PM); #29 Thu 12-31 10 AM and S41 Thu 12-31 11 AM (open Dec 2 after 11 AM); #58 and S42 Fri 01-01 10 AM (open Dec 3 after 10 AM). #207, #29 and #58 need Facebook in Meta too (#29 and #58 have Metricool Facebook copies to set to draft).
 
 ## Google native scheduler test (2026-11-28)
