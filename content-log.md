@@ -478,7 +478,7 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - When IG posts are moved from Metricool into Meta Business Suite, schedule each to Facebook too (FB CTA), including #112 to #115; make the Metricool copies inactive so nothing posts twice.
 
 ### Stories batch 4, approved by Tyler 2026-11-29 (scheduled in Metricool, Instagram only; Chrome was not connected, Tyler will move them to Meta Business Suite closer to the dates; delete or deactivate the Metricool copy when moving)
-- S30 (Wed 12-02, 10:00 ET): What's your busiest day. Media: 2026-12/ig-story-30.jpg. Metricool id 446810998. Design: Amber, week planner with colored day tiles, blue coffee mug on wood.
+- S30 (Wed 12-02, 10:00 ET): What's your busiest day. Media: 2026-12/ig-story-30.jpg. Moved to Meta Business Suite 2026-12-01 (scheduled there Wed 12-02 10:00 ET, Instagram only); Metricool copy set to draft (id 448906285). Design: Amber, week planner with colored day tiles, blue coffee mug on wood.
 - S31 (Sun 12-06, 11:00 ET): Teaser: who owns your website (#23). Media: 2026-12/ig-story-31.jpg. Metricool id 446811015. Design: Blue, phone mockup showing the post cover, sparkles.
 - S32 (Wed 12-09, 11:00 ET): Teaser: AI myth #2 (#31). Media: 2026-12/ig-story-32.jpg. Metricool id 446811030. Design: Dark green, fanned cards with post cover, red myth badge.
 - S33 (Sun 12-13, 10:00 ET): What kind of owner are you. Media: 2026-12/ig-story-33.jpg. Metricool id 446811045. Design: Grey, four illustrated tiles (sunrise, owl, calendar, stacked hats).
