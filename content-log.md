@@ -575,3 +575,4 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 ## Redrawn sedans (approved by Tyler 2026-11-30)
 - Cars with a clear front and back, no side mirrors, swapped into #48 (IG Jan 10 and FB copy Jan 16, Metricool), #57 (Dec 26, Meta Business Suite, IG only, alt text re-added), #115, #127, #141, #148 (Metricool). Same captions and times.
 - New car art lives in the design workspace (batch16/sedan.py); use it for any future sedan.
+- 2026-11-30 (Tyler approved): fresh Instagram copies with the new art scheduled in Meta Business Suite for #42 (Dec 1), #22 (Dec 3), #54 (Dec 5), #118 (Dec 7), #55 (Dec 11), #120 (Dec 14), all 10:00 AM, 6 slides with alt text. The six old Instagram copies were moved to Drafts (nothing deleted). MBS still lists a "Failed to publish" row for each old copy in the Scheduled tab; do not delete without Tyler's OK. #54 slide 01 added back to the Facebook copy (Dec 7, now 6 slides).
