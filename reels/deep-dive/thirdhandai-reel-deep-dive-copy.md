@@ -33,3 +33,15 @@ A clean, fast site plus a filled-out Google profile gives locals a reason to fin
 - thirdhandai-reel-deep-dive-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/ (build.py renders the frames, music.py makes the music bed)
+
+## Alt text
+
+Reel: Illustrated deep sea dive filmed like a submarine log. A small shop is sunk on page 5 of Google, where nobody dives, so a searcher calls a shop up top. A clean, fast site and a filled-in Google profile bring it back to the surface. Kelp, coral, fish and a crab move along the sea floor at the bottom of every frame.
+
+1. Dark water with jellyfish and an anglerfish. A sunken shop labeled "Your shop" sits under the title "Buried on page 5 of Google?" Caption: "Nobody dives this deep."
+2. Sonar rings around a phone running an example search for "plumber near me" with three top results. Caption: "Someone nearby searches for what you do."
+3. A fishing hook dangles over the top results at "Page 1", while depth markers run down to "Page 5" where your shop rests. Caption: "They pick from the top. Nobody dives to page 5."
+4. "Lost signal". A phone card reads "Calling... Shop up top" while your shop sits alone on the sea floor. Caption: "So they call someone else."
+5. "Rescue dive". A yellow submarine shines a light on your shop and a clean website card with a "Call now" button and a "Fast" tag. Caption: "The fix starts with a clean, fast site."
+6. "Ascending". Your shop rises toward the surface on three lines tied to Photos, Hours and Reviews bubbles. Caption: "Then fill your Google profile with photos, hours, reviews."
+7. End card where the sea meets a sunny sky, with the submarine surfacing, the Third Hand AI logo, "Come up where locals look.", a yellow "Send me a DM" button and thirdhandai.com.

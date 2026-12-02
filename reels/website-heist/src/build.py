@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "The Website Heist" (heist movie, website accessibility).
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts live in /usr/local/share/fonts/heist."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: made by fonts.py."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/heist/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 INK = '#141218'; GOLD = '#F2B33D'; GOLDL = '#FFD77A'; LASER = '#FF2E4D'; CREAM = '#FFF4DD'
 BLUE = '#2A73D9'; GREEN = '#1A845C'; GREENL = '#2BB37D'; WHITE = '#FFFFFF'

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "Now Departing: Your Customers" (airport terminal).
 Story: a 20-field quote form makes customers 'depart' to other businesses; a short quote form gets them on board.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/air (AMont*, AMono, ABarlow*)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (AMont*, AMono, ABarlow*)."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -9,7 +9,9 @@ from people import figure, shade, limb
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/air/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; BOARD = '#1B1F27'; TILE = '#2B303C'; TILE2 = '#232733'

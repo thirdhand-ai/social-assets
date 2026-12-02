@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "Buried on page 5?" (deep sea dive).
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts live in /usr/local/share/fonts/deep."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: made by fonts.py."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/deep/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 INK = '#0B1B2E'; WHITE = '#FFFFFF'; YEL = '#FFD23F'; YELD = '#E0A800'; CORAL = '#FF7A59'; PINK = '#FF8FB1'
 AQUA = '#3CC6D8'; FOAM = '#BFF3F7'; SAND = '#E2C48C'; SANDD = '#BF9D62'; ROCK = '#33465C'; ROCKL = '#4A6280'

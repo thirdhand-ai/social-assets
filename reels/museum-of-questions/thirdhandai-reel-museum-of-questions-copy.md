@@ -34,3 +34,15 @@ Want help setting it up? Send me a DM or tap the link in bio.
 - thirdhandai-reel-museum-of-questions-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py and src/music.py (source)
+
+## Alt text
+
+Reel: Illustrated art museum, "The Museum of Questions You've Answered 1,000 Times". A guide in a suit and a business owner tour galleries of the same customer questions, then open new wings: an FAQ page and auto-replies. Velvet ropes on gold stands and a small floor-cleaning robot move along the bottom of every frame.
+
+1. "Now open". The guide points at a framed sign, "The Museum of Questions You've Answered 1,000 Times", next to a pedestal holding a question mark labeled "The classic". Caption: "Step inside. You've seen every exhibit before."
+2. "Gallery 1: The classics". Framed questions ("Do you take walk-ins?", "Is there parking?", "Are you open Sunday?") with museum labels for Instagram DM, email and voicemail, on view daily, all week and on repeat. Caption: "Same questions. Every single day. By DM, email and phone."
+3. "Gallery 2: The price wing". The business owner stands beside a painting of "How much for a basic cleaning?" labeled "Untitled (Price check). Asked by email, DM and phone. Answered by hand. Again." and a glass case of questions labeled "Inbox, on repeat". Caption: "Each answer takes a minute. Then it's asked again."
+4. "Gallery 3: Lost time". A clock painting labeled "Still replying, 9:47 PM. Medium: your evening" beside an hourglass labeled "The minutes. They add up." Caption: "Those minutes add up to your whole evening."
+5. "New wing: The FAQ". An example site's FAQ page, "Questions? Answered.", answers walk-ins, parking, Sunday hours and cleaning prices, labeled "New acquisition: The FAQ. Your top 10 questions, answered once." Caption: "Write down your top 10 questions. Then answer them on your site."
+6. "New wing: Auto-replies". A DM asking "Is there parking?" gets an auto-reply, "Yes! Free lot out back.", while an email asking "Can you fit a group of 12 on Saturday?" is tagged "Needs you". Caption: "Auto-replies take the easy ones. You get the ones that need you."
+7. "Exit this way" end card on a blue background with the Third Hand AI logo, "Want your evenings back?", a yellow "Send me a DM" button, thirdhandai.com, and the guide and owner waving.

@@ -7,7 +7,9 @@ from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/west/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMES = os.environ.get('FRAMES_DIR', os.path.join(HERE, 'frames'))
 
 CREAM = '#FFF3D6'; GOLD = '#FFC145'; WOOD = '#5B3420'; WOOD_D = '#3B2013'; WOOD_L = '#7A4A2C'

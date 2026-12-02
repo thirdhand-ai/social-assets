@@ -3,7 +3,7 @@
 Story: an example electrician (Ortiz Electric) lists every job in one paragraph on a single Services page.
 A customer searching for an EV charger hits a wall of text and backs out. The blueprint redraws the site
 with a page per main service: what it is, area served, job photos, a typical timeline and a quote button.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/bp (BMont*, BArch, BMono*)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (BMont*, BArch, BMono*)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -11,7 +11,9 @@ from people import figure, shade
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/bp/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; WHITE = '#FFFFFF'; GREY = '#5F5C58'; PALE = '#F4F3F1'

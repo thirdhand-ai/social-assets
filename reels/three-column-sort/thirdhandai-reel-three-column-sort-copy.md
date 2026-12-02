@@ -45,3 +45,15 @@ Reel, Design: sticky-note whiteboard, bunting + ticking clock + flipping week ca
 - thirdhandai-reel-three-column-sort-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py, src/people.py and src/music.py (source)
+
+## Alt text
+
+Reel: Office whiteboard covered in sticky notes for an example dog grooming business. The same weekly to-do list goes back up every Monday, so the owner splits the board into three columns: AI can draft it, automate it, and only you. A groomer, a dog and a desk with a laptop sit in the room below, and a strip of colorful sticky notes, later checkmarks, slides along the bottom of every frame.
+
+1. "Monday, week 12". Sticky notes with bell, chat, dollar, camera, star and mail icons surround the title "Your week runs on sticky notes? Try the 3-column sort." Caption: "One whiteboard exercise for a lighter week."
+2. "Monday, 8 AM". "This week" notes: send appointment reminders, write the Instagram post, groom today's dogs, answer "are you open?" texts, call the upset client, ask happy clients for reviews, set new prices, chase unpaid invoices, draft the monthly email. The laptop pings "Are you open today?" Caption: "Every Monday, the same sticky notes go back up."
+3. "Next Monday, week 13". The board reads "Same list" with tally marks for 13 weeks in a row. Caption: "Done by hand Friday. Back on the board Monday."
+4. "The sort". The board is split into three columns: "AI can draft it" for things that need words you approve, "Automate it" for things that repeat on a schedule, and "Only you" for things that need your judgment, each with space for your notes. Caption: "Try this: split the board into 3 columns."
+5. "Sorting". The notes land in columns: Instagram post, review asks and monthly email under AI can draft it; reminders, "are you open?" texts and unpaid invoices under automate it; grooming, the upset client and new prices under only you. An "Auto-reply sent" tag appears by the laptop. Caption: "Repeats on a schedule? Automate it. Needs words? AI drafts it, you approve."
+6. "Cleared". The first two columns are checked off, drafts wait for your OK and runs on its own, leaving grooming, the upset client call and new prices under only you, as the groomer cheers. Caption: "What's left is the work only you can do."
+7. "Your turn" end card on a blue background with the Third Hand AI logo, "Want help sorting your board?", a yellow "Send me a DM" button, thirdhandai.com, and three notes reading AI drafts, Automate and Only you.

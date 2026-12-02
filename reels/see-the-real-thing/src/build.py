@@ -1,14 +1,16 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "See the Real Thing" (vintage travel posters).
 Story: stock photos make a local business look like anywhere; real photos of the storefront, team and work make people want to visit.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/travel (VMont*, VAbril, VBebas, VDeco)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (VMont*, VAbril, VBebas, VDeco)."""
 import math, random, base64, os, sys, io, subprocess
 from multiprocessing import Pool
 from PIL import Image, ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/travel/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 NAVY = '#1E2F4D'; NAVYD = '#14213A'; TEAL = '#2B7A78'; TEALD = '#1F5C5A'; CORAL = '#E0603F'; CORALD = '#B8462C'

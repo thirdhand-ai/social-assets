@@ -63,3 +63,15 @@ I build websites for the phone in your customer's hand. Want these on your site?
 - src/ (build.py, people.py, music.py, fonts.py, logo)
 
 If approved, content-log Design line: spy gadget lab briefing, radar scope + TOP SECRET plate + typewriter ticker top, conveyor of gadgets with spinning rollers and a control panel bottom, manila folder captions with FILE tabs, brand blue CTA with an open briefcase and yellow DM button.
+
+## Alt text
+
+Reel: Spy gadget lab with a mission briefing. A scientist in a lab coat issues three phone gadgets that turn phone visitors into customers, shown on an example auto shop site: tap to call, tap for directions and a sticky Book now button. A radar screen sits in the header, and a conveyor belt of gadgets, dials and a control panel move along the bottom of every frame.
+
+1. "Gadget Lab, brief 01 of 07: Mission". The scientist points at a "Top secret" folder reading "For: local businesses. Goal: more calls. Gear: 3 phone gadgets." under the title "Mission briefing". Caption: "Turn phone visitors into customers."
+2. "The problem". A woman squints at a phone where a number is highlighted for copy and paste, thinking "Copy, switch apps, paste... ugh." Caption: "She found you. Now she has to copy your number."
+3. "Gadget 01". A phone screen shows "Calling... Maple St. Auto". Caption: "Gadget 1: a tap-to-call number up top."
+4. "Gadget 02". A phone map shows "Route ready, Maple St. Auto" with a Start button. Caption: "Gadget 2: tap your address, get directions."
+5. "Gadget 03". A phone page listing batteries, detailing and oil changes keeps a red "Book now" button pinned at the bottom, with a note: "Stays put while she scrolls." Caption: "Gadget 3: a Book now button that sticks."
+6. "Debrief". A "Mission complete" checklist ticks tap-to-call up top, tap for directions and sticky Book now, while the woman calls: "Hi! Can you fit me in Thursday?" Caption: "Mission complete: one tap and she calls."
+7. "Your move" end card on a blue background with the Third Hand AI logo, "Want these gadgets on your site?", "Websites built for the phone in their hand.", a red gadget case holding call, map and calendar icons, a yellow "Send me a DM" button and thirdhandai.com.

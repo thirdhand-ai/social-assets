@@ -60,3 +60,15 @@ That's how I set up sites for local businesses at Third Hand AI. Want your websi
 - frame-01.png to frame-07.png
 - thirdhandai-reel-express-line-contact-sheet.jpg
 - src/ (build.py, people.py, music.py, fonts.py, logo)
+
+## Alt text
+
+Reel: Illustrated subway map comparing two routes from your website to a quote request. The Local line takes 9 stops, while the Express line takes 3: a quote button up top, a starting price with a 3-field form, and an instant reply. A subway train with passengers rolls along the platform at the bottom of every frame.
+
+1. "Route to a quote: 3 or 9?" A subway map shows the green Express line with 3 stops and the red Local line with 9 stops between "Your site" and "Quote request". Caption: "How many stops between your site and a quote request?"
+2. "Local to Quote request, stop 7 of 9". A woman thinks "I just want a pool quote!" beside the 9 local stops: homepage, scroll, menu, services, scroll again, contact page, find the form, fill 12 fields, wait and wonder. Caption: "She wants a pool quote. The Local line: 9 stops."
+3. "Express, stop 1 of 3". A phone shows "Get a quote" and "Call now" buttons at the top and a sticky "Get a quote" bar at the bottom, tagged "Seen without scrolling" and "Sticky on mobile". Caption: "Stop 1: a Get a quote button up top. Sticky on mobile."
+4. "Express, stop 2 of 3". An example Clearwater Pool Care form shows "Weekly cleaning from $40 a visit" and three filled fields (name, phone, what you need) with a "Send request" button. Caption: "Stop 2: a starting price and a 3-field form."
+5. "Express, stop 3 of 3". An automatic text from Clearwater Pool Care reads "Thanks, Maria! Got your request. We'll call you by 3 PM today.", tagged "Sent automatically, day or night" and "Arrived: Quote request". Caption: "Stop 3: an instant reply that says when you'll call."
+6. "Arrived". The Express line shows 3 stops to a quote request, arrived, while the Local line is still on stop 3 of 9. Caption: "Fewer stops, fewer chances to get off the train."
+7. "Express by Third Hand AI, now boarding" end card with the Third Hand AI logo, "Put your website on the express line." over a yellow line with stops for button, 3 fields and reply, a yellow "Send me a DM" button and thirdhandai.com. Caption: "Fewer stops between hello and a quote request."

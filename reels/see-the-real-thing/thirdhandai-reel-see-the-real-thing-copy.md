@@ -64,3 +64,15 @@ Phone photos in good light work great. Want a website that actually looks like y
 - src/ (build.py, music.py, fonts.py, logo)
 
 If approved, content-log Design line: vintage travel posters, biplane banner over sunset rays top, steam train through scrolling hills bottom, cream ticket-stub captions with coral badge, framed grain posters per scene, luggage-tag checklist, brand blue sunburst CTA with storefront postage stamp and mustard DM button.
+
+## Alt text
+
+Reel: Vintage travel posters on a journey from stock photos to real ones. A small plane tows a banner naming each stop, with a sunrise at the top, and a steam train rolls past green hills along the bottom of every frame. An example bakery shows its real storefront, team and baked goods instead of stock photos.
+
+1. "Now departing". A poster reading "Welcome to Anywhere, USA" shows three identical men in suits labeled "Stock photo" and "Looks like every other website". Caption: "Are stock photos keeping customers away?"
+2. "Stop 1: Stock City". A "Visit Maple St. Bakery" poster shows the same three men in suits, stamped "Seen it before?" and "Who are they?", with "Wait, is this a bakery or an office?" Caption: "Stock photos show people who don't work there."
+3. "Stop 2: Maple St." A "Visit 14 Maple Street" poster shows the bakery's red storefront with a striped awning and an open sign, and "Look for the striped awning." Caption: "Show your real storefront so people know where to go."
+4. "Stop 3: The team". A "Meet the bakers: Dana, Rosa and Marcus" poster shows three bakers in aprons, "The faces behind the counter." Caption: "Show the real team your customers will meet."
+5. "Stop 4: The goods". A "Taste the real thing" poster shows shelves of fresh bread, pastries and a cake, "Baked here this morning." Caption: "Show your real work, not a stock cupcake."
+6. "Stop 5: Your website". A photo packing list, all checked: your storefront so they can find you, your team they'll meet, your real work, keep them current by swapping out old photos, and compress them so pages load fast. Caption: "Before your next site update, pack these five."
+7. "Last stop: Your DMs" end card on a blue background with the Third Hand AI logo, "Let them see the real you.", "Real photos. Fast pages. Your business.", a postage stamp of the storefront, a yellow "Send me a DM" button and thirdhandai.com.

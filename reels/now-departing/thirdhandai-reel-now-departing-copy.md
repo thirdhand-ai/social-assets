@@ -59,3 +59,15 @@ That's what I set up for local businesses at Third Hand AI. Want your customers 
 - src/ (build.py, people.py, music.py, logo)
 
 If approved, content-log Design line: airport terminal, split-flap departures board + ticker top, terminal window with taxiing plane and moving walkway bottom, yellow wayfinding-sign captions, brand blue CTA with boarding pass and yellow DM button.
+
+## Alt text
+
+Reel: Illustrated airport. A traveler trying to request a roof quote hits a 20-step form asking for a fax number, a password and a CAPTCHA, so she leaves for the roofer down the street. The fix is a 4-field quote form with an instant confirmation. A split-flap departures board runs at the top and a plane taxis down the runway at the bottom of every frame.
+
+1. A departures board lists "Your customer, departing" and "Next customer, departing". A big board reads "Your customers are departing" beside a sign pointing to "Other businesses, Gates B1 to B20" and a traveler with a red suitcase. Caption: "Is your quote form sending customers away?"
+2. A kiosk shows an example Hillside Roofing "Request a quote" form on step 1 of 20, next to a bubble asking "1 minute?" Caption: "She needs a roof quote. Should take a minute."
+3. The form is on field 15 of 20, asking for a fax number, how she heard about us, a password and a picture CAPTCHA. The traveler throws up her hands. Caption: "A fax number? A password? A CAPTCHA?"
+4. A gate board for Hillside Roofing (example) shows quote form, field 15 of 20 and CAPTCHA delayed, and her patience cancelled. A PA notice says "Attention passengers: please have your fax number ready." Caption: "Every extra field is one more reason to quit."
+5. Gate B2, "Roofer down the street", shows Departed, while gate A1, Hillside Roofing, shows Gate closed. Caption: "So she called the roofer down the street."
+6. A "Quick quote" form with just name, phone, what she needs and an optional photo, a green "Get my quote" button and "Sent! We'll text you soon." The board shows "Quick quote, boarding" and "Confirmed, on time." Caption: "The fix: 4 quick fields and an instant confirmation."
+7. Blue end card with the Third Hand AI logo, "Get your customers on board. Short quote forms people actually finish.", a boarding pass for "Your next customer, Gate A1, Boarding, Quote 4 fields", a yellow "Send me a DM" button and thirdhandai.com.

@@ -31,3 +31,15 @@ Send me a DM or tap the link in bio for a free quote.
 - thirdhandai-reel-missed-call-forecast-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/ (build.py renders the frames, music.py makes the music bed)
+
+## Alt text
+
+Reel: Illustrated TV weather report. A forecaster in a suit tracks a week of missed calls: after-hours calls, calls that hit mid-job, and callers who hang up and book the next business. The forecast clears when every missed call gets an instant text back. A weather alert ticker and a five-day forecast run along the bottom of every frame.
+
+1. "Live, Forecast desk, 5:58 PM" with a "Breaking forecast" banner. A map reads "Today's forecast: Missed calls" while the forecaster points at a storm cloud of phone icons. Caption: "Heavy missed calls all week, with no relief in sight."
+2. Night sky and an "After-hours front" banner. A radar map shows ringing phone icons swirling around "Your shop", marked Closed, with a "Call radar: busy" key. Caption: "Calls pour in after hours while the shop is closed."
+3. "Storm warning" banner. A "Live cam: on a job" shows a painter on a ladder, roller in hand, while a phone rings with "Incoming call, new caller". Caption: "And they hit mid-job, when your hands are full."
+4. "Voicemail fog" banner. An example caller on "Caller cam" looks annoyed, with a bubble saying "Voicemail. Never mind." and a "Call ended, no voicemail" notice. Caption: "Nobody picks up. The caller hangs up."
+5. "Winds shifting" banner. On the map, arrows move a customer pin from "You" to "Next business", tagged "Booked!" Caption: "So they call someone else and book with them."
+6. "Clearing up" banner with a rainbow. An example phone shows "Missed call, 2:15 PM", an instant auto text ("Sorry we missed you! What can we help you with?") and the reply "Need a quote for Thursday!" The forecast row turns all sunny. Caption: "Fix: every missed call gets an instant text back."
+7. Blue end card with a smiling sun, the Third Hand AI logo, "Turn missed calls into booked jobs?", a yellow "Send me a DM" button, thirdhandai.com, and a check mark reading "every missed call gets a text".

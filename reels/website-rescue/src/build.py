@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "Website Rescue" (superhero comic book).
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts live in /usr/local/share/fonts/comic."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: made by fonts.py."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/comic/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#161616'; YEL = '#FFD23F'; RED = '#E63946'; REDD = '#B3202D'; BLUE = '#2A73D9'; BLUED = '#1B4FA0'

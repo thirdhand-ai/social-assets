@@ -7,7 +7,9 @@ from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/reel/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 NAVY = '#0B1033'; CREAM = '#FFF3D6'; AMBER = '#FFC145'; CYAN = '#5CE1E6'
 BLUE = '#2A73D9'; GREEN = '#1A845C'; RED = '#FF5A5F'; ORANGE = '#FF8A3D'

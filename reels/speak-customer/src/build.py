@@ -3,7 +3,7 @@
 June (customer puppet) has a leaky faucet and searches "fix leaky faucet". Pat's Plumbing (an example
 business) says "comprehensive solutions", so she clicks back. Pat rewrites the site in plain words; June calls.
 One SVG per pose (15 a second) -> rsvg-convert -> felt fiber grain -> ffmpeg.
-Fonts live in /usr/local/share/fonts/puppet (PFred, PFredM, PNun, PNunB, PMontXB, PMontB)."""
+Fonts (made by fonts.py) (PFred, PFredM, PNun, PNunB, PMontXB, PMontB)."""
 import math, os, sys, zlib, base64, subprocess
 from multiprocessing import Pool
 import numpy as np
@@ -12,7 +12,9 @@ from PIL import Image, ImageFont, ImageFilter
 W, H = 1080, 1920
 FPS = 15
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/puppet/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 SCENES = [(0.0, 3.0), (3.0, 6.2), (6.2, 9.6), (9.6, 12.6), (12.6, 18.2), (18.2, 21.8), (21.8, 24.6)]
 DUR = SCENES[-1][1]

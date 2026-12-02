@@ -9,7 +9,9 @@ from people import figure
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/sport/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMES = os.environ.get('FRAMES_DIR', os.path.join(HERE, 'frames'))
 
 NAVY = '#0D1B3D'; NAVY2 = '#16295A'; INK = '#1B1F33'

@@ -2,7 +2,7 @@
 """Third Hand AI reel: "Will AI recommend your business?" (fortune teller booth).
 Story: a friendly fortune teller reads four cards for an example taco truck (Lupe's Tacos) so AI assistants
 can read it clearly: matching info everywhere, plain-word answers, menu as real text, fresh reviews.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/ft (see fonts.py)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (see fonts.py)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -10,7 +10,9 @@ from people_base import figure
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/ft/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; WHITE = '#FFFFFF'; CREAM = '#FFF3DC'; CREAM2 = '#F6E3BC'; GREY = '#6B6157'

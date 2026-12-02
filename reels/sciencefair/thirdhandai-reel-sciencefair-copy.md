@@ -45,3 +45,15 @@ If any of these failed, that's a customer who gave up before they got to you. Se
 - thirdhandai-reel-sciencefair-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/ (build.py renders the frames, kid.py draws the kid scientist, people.py draws the judge, music.py makes the music bed)
+
+## Alt text
+
+Reel: School science fair. A kid in a lab coat and goggles runs four quick tests on Mom's example bakery website, each on a tri-fold board with a hypothesis and a result, and wins a blue ribbon plus a to-do list for Mom. A lab table with a beaker, pinwheel, pendulum, potato battery and Newton's cradle, and a rolling toy car, move along the bottom of every frame.
+
+1. "Science fair". The kid presents a board titled "Is my mom's bakery site working?" with "Mom's bakery (example bakery)" and "4 tests, 2 min each". Caption: "4 quick tests for your website, science fair style."
+2. "Test 1 of 4: Form test". Hypothesis: messages reach Mom. A "Contact us" form says "Sent!" but Mom's inbox shows 0 new. Result: fail, it never showed up. Caption: "Test 1: send yourself a message through your form."
+3. "Test 2 of 4: Tap test". Hypothesis: tap it and it calls. The phone number on a Sunny Side page is only part of a picture. Result: fail, it's just a picture. Caption: "Test 2: on your phone, try to tap your number."
+4. "Test 3 of 4: 5-second test". Hypothesis: people get it fast. After 5 seconds on a "Fresh bread and cakes" homepage with an Order button, a friend says "A bakery!" Result: pass. Caption: "Test 3: 5 seconds on your homepage. Can a friend tell what you sell?"
+5. "Test 4 of 4: Hours test". Hypothesis: the hours match. The website says Sunday closed, the search result says Sunday 8 to 2. Result: fail, Sunday is different. Caption: "Test 4: search your name. Do the hours match?"
+6. "Judging". A judge with a clipboard awards a first-place blue ribbon beside a to-do list for Mom: fix the form, tap-to-call, homepage (checked), update hours. Caption: "Blue ribbon for the kid. A to-do list for Mom."
+7. End card on a blue background with the Third Hand AI logo, "Did a test fail? Let's fix it.", a yellow "Send me a DM" button, thirdhandai.com, and the kid beside a board marked "All pass".

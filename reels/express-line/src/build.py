@@ -2,7 +2,7 @@
 """Third Hand AI reel: "Take the Express Line" (subway map).
 Story: the Local line to a quote request has 9 stops; the Express line has 3 (button up top + sticky on mobile,
 starting price + 3-field form, instant reply). Example business: Clearwater Pool Care (labelled example).
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/sm (SMont*, SBarlow*, SMono)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (SMont*, SBarlow*, SMono)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -10,7 +10,9 @@ from people import figure, shade, limb
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/sm/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; NAVY = '#1B2340'; NAVY2 = '#283257'; NAVYL = '#3A4466'

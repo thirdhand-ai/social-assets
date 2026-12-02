@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "NOT SECURE" (playful horror movie trailer).
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/horror."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py)."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/horror/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 BONE = '#F1E8D4'; INK = '#15121F'; SLIME = '#9BE15D'; PUMPKIN = '#FF8A2B'; BLOOD = '#E5484D'

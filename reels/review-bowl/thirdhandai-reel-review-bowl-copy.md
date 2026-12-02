@@ -31,3 +31,15 @@ Send me a DM or tap the link in bio for a free quote.
 - thirdhandai-reel-review-bowl-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/ (build.py renders the frames, people.py draws the characters, music.py makes the music bed)
+
+## Alt text
+
+Reel: Football broadcast called the Review Bowl. Your shop trails a rival 3 to 48 on reviews in the fourth quarter because nobody asks happy customers for one. An automatic text after every job asks for a review, and the shop comes back to win 61 to 48. A scoreboard runs at the top and a cheering crowd in the stands fills the bottom of every frame.
+
+1. "Game night". The Review Bowl scoreboard shows your shop 3, Rival Co. 48 (example), with a banner "You're losing on reviews." Caption: "Fourth quarter, and you're way behind on reviews."
+2. "In the booth". Two announcers at a desk look at a board reading happy customers "Lots", reviews "3", and "Great work. Zero reviews!" Caption: "You do great work, but happy customers rarely leave reviews."
+3. "Sideline cam". A woman checks her phone, where an example search shows Rival Co. at 4.8 stars with 212 reviews above your shop at 5.0 with 3 reviews, and "More reviews, more trust." Caption: "New customers check reviews, then call the shop with more."
+4. "Instant replay, slow-mo". Outside your shop two happy customers wave ("Thanks, see ya!", "Loved it, thanks!"), and one is circled and tagged "Never asked". Caption: "The missed play? Nobody asked for a review."
+5. "The new play". A chalkboard play runs from "Job done" to "Auto text" to "Tap link" to "Review!", skipping "Busy", "Awkward" and "Forgot", above an example text: "Thanks for choosing us today! Mind leaving a quick review?" Caption: "New play: an auto text after every job asks for a review."
+6. "Comeback". The scoreboard reads your shop 61, Rival Co. 48, under "Takes the lead!" with three new five-star reviews and confetti. Caption: "Every happy customer gets asked, and reviews pile up."
+7. Final score 61 to 48 on a stadium screen showing the Third Hand AI logo, "Want this play run for you?", a yellow "Send me a DM" button, thirdhandai.com and a check reading "a review ask after every job".

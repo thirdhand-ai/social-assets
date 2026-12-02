@@ -30,3 +30,15 @@ Send me a DM or tap the link in bio for a free quote.
 - thirdhandai-reel-lost-in-space-silent.mp4 (no audio, if you'd rather add your own voice and music in Instagram)
 - thirdhandai-reel-lost-in-space-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
+
+## Alt text
+
+Reel: Illustrated space mission. An astronaut customer sends a quote request that drifts through space unanswered, so she goes with the company that replies first. The fix is an instant auto-reply for her and a text alert for the owner. A rover drives across the moon ground at the bottom of every frame.
+
+1. Starry purple sky with a ringed orange planet and a satellite. A "Mission log 9:14 PM" tag sits above the title "Is anyone out there?" and an astronaut holding a phone, with question marks around her. Caption: "A customer just filled out your contact form."
+2. A phone shows an example "Request a quote" form from Maya asking "Can you come out this week?" with a green Send button marked Sent. An envelope flies off into space beside a "Status: in orbit, reply: none" panel. Caption: "She hits send. Her message launches into space."
+3. A radar screen reads "No signal" under an "Awaiting reply" tag, with a clock showing 8:03 AM. Caption: "No reply. Not that night. Not the next morning."
+4. A large envelope stamped "Unread" floats past a small asteroid labeled "old inbox", with smaller envelopes drifting nearby. Caption: "It landed in an inbox nobody was checking."
+5. A red "Abort." title. The astronaut flies toward a green planet with a house, where a speech bubble says "Hi Maya! We can. How's Thursday?" Caption: "So she went with the company that answered first."
+6. Two example phones under "Mission control": hers shows an instant auto-reply ("Thanks, Maya! Got your request. We'll call you by 10 AM."), and yours shows a "New lead" alert at 9:15. Caption: "Fix: an instant reply for her, a text alert for you."
+7. Blue end card with the Third Hand AI logo, "Want every message to land?", a yellow "Send me a DM" button, thirdhandai.com, and the astronaut waving above the rover.

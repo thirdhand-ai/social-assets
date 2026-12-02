@@ -2,7 +2,7 @@
 """Third Hand AI reel: "Which Line Brings Your Customers?" (vintage train station).
 Each train line is a way customers find a small business. The owner pays for every line but can't tell which
 trains bring passengers; the fixes show where customers come from. One SVG per frame -> rsvg-convert -> ffmpeg.
-Fonts: /usr/local/share/fonts/train (TMontSemi/Bold/XB/Black, TAbril, TKalam, TKalamR, TBebas)."""
+Fonts (made by fonts.py) (TMontSemi/Bold/XB/Black, TAbril, TKalam, TKalamR, TBebas)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -10,7 +10,9 @@ from people import figure
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/train/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1B1F33'; BLUE = '#2A73D9'; BLUED = '#1450A8'; GREEN = '#1A845C'; YEL = '#FFC72C'; WHITE = '#FFFFFF'

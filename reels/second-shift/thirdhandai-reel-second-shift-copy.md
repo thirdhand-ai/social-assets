@@ -45,3 +45,15 @@ Want your evenings back? Send me a DM and I'll show you what that looks like for
 - thirdhandai-reel-second-shift-contact-sheet.jpg
 - frame-01.png to frame-07.png
 - src/ (build.py, music.py, logo)
+
+## Alt text
+
+Reel: Claymation style. A handyman in a green shirt and blue cap finishes jobs at 6, then spends the night copying texts into a spreadsheet and doing invoices by hand. Simple automations take over the busywork, and the next evening he eats dinner at 7. A dog naps on a rug and a cat plays near a ball of yarn at the bottom of every frame.
+
+1. "Admin tip" sign: "Still doing paperwork at midnight?" A tired handyman sits at a table with coffee and a tall stack of papers while the clock nears midnight. Caption: "Here's how to get your evenings back."
+2. "6:00 PM". Sunset in the window, a board of finished jobs on sticky notes, and the handyman standing with his phone showing new texts. Caption: "The jobs wrap up at 6. Then shift two starts."
+3. "8:30 PM". He types at a laptop while a phone of customer texts sits next to a "Customers" spreadsheet with name, street and day columns. Caption: "Copying texts into a spreadsheet. Same info, typed twice."
+4. "11:50 PM". A moon in the window, sticky notes asking "Paid?" and "??", and him writing invoices by hand next to a stack of paper. Caption: "Invoices by hand. Who paid? Hello, midnight."
+5. "The fix". Three flows: a new booking is added to your customer list, a job marked done sends an invoice by itself, and a payment due sends a friendly reminder. He relaxes at the laptop. Caption: "Simple automations do the busywork for you."
+6. "Next day, 7 PM". Sticky notes all read "Paid" and he eats dinner at the table while the dog sits up. Caption: "Tip: if you type it twice, it can probably be automated."
+7. Blue end card with the Third Hand AI logo, "Get your evenings back.", a yellow "Send me a DM" button, thirdhandai.com, and icons for a list, a sent message and a bell.

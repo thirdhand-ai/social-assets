@@ -39,3 +39,15 @@ Want to be Shop 2? Send me a DM or check out thirdhandai.com.
 - frame-01.png to frame-07.png
 - thirdhandai-reel-who-gets-the-booking-contact-sheet.jpg
 - src/ (build.py, music.py, logo)
+
+## Alt text
+
+Reel: TV game show "Who gets the booking?" Two example barbershops compete for one customer. Shop 1 only takes calls 9 to 5 and plays phone tag, while Shop 2 books her online in three taps, day or night. Stage lights and a cheering audience in silhouette move along the bottom of every frame.
+
+1. "Game night". A host in a red jacket points at the title "Who gets the booking?" beside two contestant podiums: Shop 1, "Call 9 to 5", and Shop 2, "Book 24/7". Caption: "Two local shops. One customer. Let's play!"
+2. "Meet the shops". A customer says "Need a haircut!" between the two barbers at their podiums, labeled example shops and customer. Caption: "Two barbershops. Same street. Same great cuts."
+3. "Round 1". At 9:40 PM her call gets Shop 1's voicemail, "We're closed. Call back 9 to 5", and a big red X. Caption: "It's 9:40 PM. Shop 1 says call back tomorrow."
+4. "Round 2". Three red X's and two "Missed call" tags as she and the Shop 1 barber keep missing each other. Caption: "Next day? Phone tag. Missed call after missed call."
+5. "Round 3". A phone reads "Booked! Thu, 10:00 AM" next to Shop 2's podium, with a "Taps: 3" counter and a "Ding!" Caption: "Shop 2? Three taps and booked. Day or night."
+6. "Winner!" Confetti falls as Shop 2's barber cheers and her phone shows an auto text from Shop 2: "You're booked! Thu, 10:00 AM." Caption: "Booked, with a confirmation text. The customer went with Shop 2."
+7. "Your turn" end card with the Third Hand AI logo, "Be Shop 2. Online booking that works while you sleep.", a yellow "Send me a DM" button, thirdhandai.com, the host, and a "Your shop, Book 24/7" podium.

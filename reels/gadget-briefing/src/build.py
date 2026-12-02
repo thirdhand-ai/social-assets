@@ -2,7 +2,7 @@
 """Third Hand AI reel: "Gadget Briefing" (spy gadget lab).
 A lab quartermaster briefs the viewer (the business owner, 'agent') on three phone gadgets for a website:
 a tap-to-call number up top, a tap-for-directions address, and a sticky Book now button.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/spy (XMont*, XOps, XType, XTypeB)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (XMont*, XOps, XType, XTypeB)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -10,7 +10,9 @@ from people import figure, QUARTER, CUSTOMER, _shade as shade
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/spy/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1B1F33'; NAVY = '#14232B'; PANEL = '#1D303A'; PANEL2 = '#24404C'

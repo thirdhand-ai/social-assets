@@ -33,3 +33,15 @@ Need a hero for your site? Send me a DM or tap the link in bio for a free quote.
 - thirdhandai-reel-website-rescue-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py and src/music.py (source)
+
+## Alt text
+
+Reel: Comic book called "Website Rescue". An outdated website villain with tiny text, dead links and no call button makes a customer book someone else, until a superhero redesign punches it out. A main street of shops with passing cars moves along the bottom of every frame.
+
+1. Comic cover "Third Hand Comics presents Website Rescue, issue 1". An old browser window with angry eyes and a jagged grin looms over a city shop, with an "Uh-oh!" burst. Title: "Is your website the villain?"
+2. "Meanwhile, on your homepage..." The villain site laughs "Mwahaha!" with labels for tiny text, dead links and no call button. Caption: "Meet the villain: the outdated site."
+3. An example customer squints at his phone, which shows a "404 page not found" screen with a "Klunk!" sound effect. Caption: "Tiny text. A dead link. He squints, taps... nothing."
+4. He wonders "Where's the call button?" while the villain laughs "Ha ha!" and a phone shows "Booked! With another business." Caption: "No call button? So he booked someone else."
+5. A superhero in a blue suit and green cape shouts "Not on my watch!" and throws a punch with a big "Pow!" Caption: "Then a fresh redesign stepped in."
+6. "The next day..." The customer smiles at an example site for Oakline Plumbing that reads "Leaky pipe? Fixed today." with a big "Call now" button. Caption: "Big text. Links that work. A big Call button. He called."
+7. Blue end card with the Third Hand AI logo, "Need a hero for your website?", a yellow "Send me a DM" button, thirdhandai.com, and the hero standing proud.

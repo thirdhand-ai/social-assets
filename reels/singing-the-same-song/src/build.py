@@ -3,7 +3,7 @@
 An example nail studio owner answers the same DMs all day ("Are you open Sunday?", "How much for a gel fill?",
 "Do you take walk-ins?", "Where do I park?"), typing each one from scratch. Fix 1: saved replies with shortcuts.
 Fix 2: AI drafts the odd ones and she approves before anything sends.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts live in /usr/local/share/fonts/karaoke."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: made by fonts.py."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -12,7 +12,9 @@ from people import figure
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/karaoke/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#14152B'; WHITE = '#FFFFFF'; BLUE = '#2A73D9'; BLUED = '#1D5BB5'; GREEN = '#1A845C'; GREENL = '#2BB37D'

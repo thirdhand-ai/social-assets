@@ -62,3 +62,15 @@ Want a site that speaks customer? Send me a DM.
 - frame-01.png to frame-07.png (stills)
 - thirdhandai-reel-speak-customer-contact-sheet.jpg
 - src/ (build.py, music.py, logo)
+
+## Alt text
+
+Reel: Felt puppet show on a theater stage with red curtains. A customer named June searches "fix leaky faucet", but Pat's Plumbing's example site talks in jargon like "comprehensive solutions", so she clicks back. Rewriting it the way customers talk gets the call. Strings of lights and a row of puppet audience members in theater seats move along the bottom of every frame.
+
+1. "Website tip". Pat the plumber waves beside a confused June under a sign reading "Does your website speak customer?" Caption: "Write your site the way customers talk."
+2. "Act 1". June holds her phone next to a dripping faucet and a search for "fix leaky faucet". Caption: "June's faucet won't quit. She searches fix leaky faucet."
+3. "Act 2". Pat's Plumbing's site reads "Comprehensive solutions. Synergistic service offerings for every fluid-based need. Full-spectrum pipe paradigms." while June scratches her head among question marks. Caption: "Pat's site says comprehensive solutions."
+4. "Act 3". June taps a Back button while Pat waits at his laptop. Caption: "No faucets. No leaks. So she clicks back."
+5. "The fix". "Comprehensive solutions" is crossed out and replaced with "Leaky faucet? We fix that.", with tips: say it the way they ask it, name the problems you solve, use words people type into Google, keep sentences short. Caption: "Say what you do the way customers ask for it."
+6. "The test". The new site reads "Leaky faucet? We fix that." and June calls Pat, both smiling. Caption: "Tip: read it out loud. Would a customer say it?"
+7. "The end" card on a blue background with the Third Hand AI logo, "Make your site speak customer.", a yellow "Send me a DM" button, thirdhandai.com, and Pat and June peeking up from below.

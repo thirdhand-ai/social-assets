@@ -45,3 +45,15 @@ Want this set up for your business? Send me a DM.
 - src/ (build.py renders the frames, people.py draws the people, music.py makes the music, fonts.py sets up the fonts)
 
 Site note (thirdhandai.com/book-and-quote, read Dec 2): it lists automatic texts that confirm the appointment and remind people. It doesn't mention map links or parking notes, so the reel presents those as tips and only asks for a DM.
+
+## Alt text
+
+Reel: Illustrated road trip with highway signs and a street map. A patient books at an example physical therapy clinic but the confirmation text only says "See you Thursday", so they get lost and arrive late. A confirmation with directions, parking and what to bring gets them there early. A red car drives along a road with roadside signs at the bottom of every frame.
+
+1. "Third Hand AI road trip tip". A dotted route wanders across a map to a pin with a question mark under the title "They booked. Can they find you?" Caption: "The booking is step one. Getting there is step two."
+2. "Stop 1: Booked!" with a calendar reading Thu 10:00 AM. A text from Juniper PT says only "You're booked! See you Thursday.", surrounded by questions: Address? Parking? Which door? Caption: "Their confirmation text says: See you Thursday. That's it."
+3. "Stop 2: Lost" at 9:56. The car circles a block of three identical buildings between Oak St and Oak Ave, each marked with a question mark. Caption: "No address. No map link. So they drive in circles."
+4. "Stop 3: Parking?" with the clock showing 10:08, late. Juniper PT has doors A and B and a lot full of reserved, staff only, tow zone and permit only spaces. Caption: "Where to park? Which door? And what do they bring?"
+5. "The fix: Shortcut", auto-sent. An example Juniper PT text reads "You're booked! Thu, 10:00 AM" with "Tap for directions", "Free parking out back", "Side door, Suite B", "Bring ID and insurance card" and "Questions? Reply here." Caption: "The fix: a confirmation that does the navigating for them."
+6. "Stop 4: Arrived" at 9:50, early. The route ends at a parking spot by Juniper PT, where a staff member waves "Welcome!" at the Suite B door. Caption: "They show up early, relaxed and ready to go."
+7. "Next exit: Third Hand AI" end card with a checkered flag, the Third Hand AI logo, "Let's get them there on time.", a yellow "Send me a DM" button, thirdhandai.com and a dashed route from home to the finish line.

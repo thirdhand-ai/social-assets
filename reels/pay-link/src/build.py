@@ -3,7 +3,7 @@
 Story: an example piano teacher's paper invoices pile up and "I'll bring a check" runs late; she spends
 Sunday night chasing. The fix: text the invoice with a Pay now link, a friendly reminder goes out on its
 own, and paid invoices fold into paper cranes and fly off (and land in the books).
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/origami (OMont*, OFred*)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (OMont*, OFred*)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -11,7 +11,9 @@ from people import person, shade, poly, octo, P
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/origami/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#22223A'; GREY = '#5B5A66'; PAPER = '#FFFDF7'; WHITE = '#FFFFFF'

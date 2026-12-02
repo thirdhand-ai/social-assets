@@ -3,7 +3,7 @@
 Story: Jordan still needs a gift for Sam at 11 PM on Dec 22. Sam loves escape rooms, but the example escape room
 (Lockbox Escape Rooms) only sells gift cards at its front desk, which is closed. The fix: a Gift cards button on the
 site and in the bio, pick an amount, add a note, pay, and the card is emailed in seconds with a printable copy.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/sb (see fonts.py)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (see fonts.py)."""
 import math, base64, os, sys, subprocess, random
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -11,7 +11,9 @@ from people import figure, shade
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/sb/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; WHITE = '#FFFFFF'; GREY = '#5F5C58'; PEN = '#33261A'

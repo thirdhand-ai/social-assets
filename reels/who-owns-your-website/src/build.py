@@ -2,7 +2,7 @@
 """Third Hand AI reel: "Who Owns Your Website?" (tabletop board game).
 Story: an example dog groomer's piece lands on bad squares (web guy stopped answering, domain expired,
 who has the password, no backup -> back to start), then the safe square: keep the keys in your name.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/board (GMont*, GTitan, GHand)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (GMont*, GTitan, GHand)."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -10,7 +10,9 @@ from people import figure, shade
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/board/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; WHITE = '#FFFFFF'; GREY = '#5F5C58'; PALE = '#F4F3F1'

@@ -2,7 +2,7 @@
 """Third Hand AI reel: "Where does your link in bio go?" (late-night talk show).
 Example business on the guest couch: Bluebird Hair Studio. Their bio link goes to a dead page, an old homepage or an ended promo,
 so followers back out. Fix: one simple page with booking, calling and this month's offer, kept up to date.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/talkshow (see fonts.py).
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (see fonts.py).
 `python3 build.py check` builds every frame and asserts text fits its shape and moving bits stay clear of other objects."""
 import math, base64, os, sys, subprocess, random
 from multiprocessing import Pool
@@ -11,7 +11,9 @@ from people import figure, _shade
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/talkshow/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 INK = '#14172B'; WHITE = '#FFFFFF'; BLUE = '#2A73D9'; BLUED = '#1D56A8'; GREEN = '#1A845C'; GREEND = '#126645'
 RED = '#E5484D'; GOLD = '#FFC93C'; GOLDD = '#E0A812'; PINK = '#FF4FA3'; CYAN = '#4FE3FF'; NAVY = '#232A5C'

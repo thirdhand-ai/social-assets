@@ -44,3 +44,15 @@ Reel, Design: front view of a neon 1980s arcade cabinet in clean vector (not pix
 - thirdhandai-reel-keep-the-high-score-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py, src/music.py, src/fonts.py (source; run fonts.py first in a fresh container)
+
+## Alt text
+
+Reel: Neon 80s arcade cabinet called "Site Keeper". A small business website left alone for two years hits Game Over, then levels back up with five monthly chores: updates, a test message, renewal dates with auto-renew, fixing broken links and a fresh photo. The marquee bulbs chase at the top, and the joystick, buttons, lights and coin slots move at the bottom of every frame.
+
+1. The cabinet screen says "Insert coin. Your website: Keep the high score" over five chore icons and "Press start". Caption: "5 quick monthly chores keep your website in the game."
+2. "2 years later": an example bakery site shows plugins with 14 updates waiting, a contact form that isn't sending and an order page not found, then "Game over, continue?" Caption: "Leave a site alone for 2 years: old plugins, a dead form, broken links."
+3. "Level 1: Updates" lists site software, contact form plugin, gallery plugin and theme, each checked off for +500 points. Caption: "Level 1: update your site and its plugins every month."
+4. "Level 2: Test form" shows a contact form sent with "Just checking!" and the test landing in your inbox with a check mark. Caption: "Level 2: send yourself a test message. Did it land?"
+5. "Level 3: Renewals" shows domain name, hosting plan and paid plugins renewal dates with auto-renew switched on and a reminder set 2 weeks before. Caption: "Level 3: check renewal dates and turn on auto-renew."
+6. "Bonus round": a link check passes for menu, order online and hours, and a new cupcake homepage photo is tagged "This month". Caption: "Bonus: fix broken links and swap in a fresh photo."
+7. "New high score!" end screen with the Third Hand AI logo, "Want a hand keeping your site in the game?", thirdhandai.com and a yellow "Send me a DM" button.

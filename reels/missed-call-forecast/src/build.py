@@ -8,7 +8,9 @@ from people import figure, FORECASTER, PAINTER, CALLER
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/reel/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMES = os.environ.get('FRAMES_DIR', os.path.join(HERE, 'frames'))
 
 NAVY = '#0E2350'; INK = '#1B1F33'; YELLOW = '#FFD23F'; RED = '#E63946'

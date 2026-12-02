@@ -42,3 +42,15 @@ Reel, Design: 3D-cartoon video game boss fight, fighting-game HUD top (portraits
 - thirdhandai-reel-final-boss-no-show-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py and src/music.py (source)
+
+## Alt text
+
+Reel: Retro video game boss fight. A barber (the owner) takes on a purple monster called The No-Show, which empties chairs with forgotten appointments, last-minute cancels and double bookings. Power-ups (text reminders, one-tap confirm or reschedule, and a waitlist) knock it out. Health bars run across the top and a neon grid floor with bouncing coins moves at the bottom of every frame.
+
+1. "Boss incoming" warning stripes and the title "Final boss: The no-show". The barber in a green apron faces a purple horned monster holding a clock. Caption: "The final boss of every appointment book."
+2. "Stage 1: Monday". The barber waves next to a full Monday book for Fade Factory (example): Jordan, Sam, Priya, Marcus and Leah, all checked. Caption: "Monday's book looks full. Then the boss shows up."
+3. "Attack 1: Forgot". Two slots now read "No-show, minus 1 hr" and a box says "Time lost: minus 2 hrs" as the monster grins. Caption: "Attack 1: people forget. The chair sits empty for an hour."
+4. "Attack 2: Combo". A paper book shows Leah and Dev at 2:00, stamped "Double booked", next to Priya's text "So sorry, can't make it today!" marked "Last-minute cancel", and a "3 hit combo!" banner. Caption: "Attack 2: last-minute cancels and double bookings on paper."
+5. "Power-ups". A phone shows a reminder text to Sam ("your cut is tomorrow at 10 AM. Tap to confirm.") with Confirmed and Reschedule buttons, next to power-up cards for Reminder 24 hrs before, Confirm or reschedule, and Waitlist. Caption: "Power-up: a text reminder 24 hours before, with a one-tap confirm or reschedule link."
+6. "Finisher". Monday's book is full again with Dev filling the 1:00 slot from the waitlist, and a big "K.O.!" burst. Caption: "Someone cancels? The waitlist fills the slot. Boss down."
+7. "Stage clear" end card with the Third Hand AI logo, "Ready to beat the no-show?", a yellow "Send me a DM" button, thirdhandai.com, and the barber and a customer cheering with a "You win!" tag.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "Nobody watered them." (garden through the seasons).
 One customer is a seed. No follow-up and it dries up; automatic follow-ups water it into a regular.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts live in /usr/local/share/fonts/garden."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: made by fonts.py."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -9,7 +9,9 @@ from people import figure
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/garden/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 INK = '#1E2B22'; WHITE = '#FFFFFF'; GREEN = '#1A845C'; GREEND = '#126645'; BLUE = '#2A73D9'
 LEAF = '#58B24A'; LEAFD = '#3A8A34'; LEAFL = '#8ED36F'; DRY = '#B59A4A'; DRYD = '#8C7432'; BROWN = '#9A6B3C'

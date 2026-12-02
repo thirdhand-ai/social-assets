@@ -1,13 +1,15 @@
 #!/usr/bin/env python3
 """Third Hand AI reel: "The recipe for a website that gets calls" (cooking show).
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts live in /usr/local/share/fonts/reel."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: made by fonts.py."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/reel/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 CREAM = '#FFF6E6'; BUTTER = '#FFD166'; TOMATO = '#E4572E'; TOMD = '#B83A1C'; COCOA = '#3B2416'
 TEAL = '#2F8F83'; TEALD = '#246F66'; BRASS = '#E8B04A'; WOOD = '#D49A5C'; WOODD = '#A8683A'

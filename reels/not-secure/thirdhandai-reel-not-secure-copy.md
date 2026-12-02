@@ -38,3 +38,15 @@ Send me a DM or tap the link in bio and I'll take a look at yours.
 
 ## Design note for the content log (when approved)
 Reel, horror movie trailer: night skies rotating purple, teal, plum, swamp green, violet, then dawn for the cure; moon, drifting clouds, flapping bats and lightning on top; graveyard hill, tombstones, iron fence, rolling fog and a walking black cat on the bottom; bone-white typewriter title cards; black trailer caption boxes with slime-green highlights; dripping "NOT SECURE" title and haunted house cover; brand blue CTA with amber button.
+
+## Alt text
+
+Reel: Horror movie trailer set by a haunted house under a full moon. A customer looking for a cake opens an example bakery's site, gets a "Not secure" warning and runs to the next bakery. A secure, up-to-date site is the cure. Bats fly overhead, and a graveyard fence, fog and a black cat move along the bottom of every frame.
+
+1. "Now showing". Title "Not secure" in dripping green letters over a haunted house, with "Coming soon to a browser near you." Caption: "Is your website scaring customers away?"
+2. "It's late...". A woman in a red jacket holds her phone while it searches "cake near me" and opens a site. Caption: "She needs a cake by tomorrow, so she opens your site."
+3. "The warning". The address bar shows "Not secure" next to maplestreetbakery.com, an example site, and she gasps beside a big red warning sign. Caption: "Then her browser warns her: Not secure."
+4. "She escapes". "Back to results" shows Maple Street Bakery crossed out as not secure, with example bakeries Oak Lane Bakery and Sweet Crumb Cafe below and a padlock on oaklanebakery.com. Caption: "She taps back and goes with the next bakery instead."
+5. "More scares". Two haunted portraits labeled "The ancient footer", a cobwebbed "Copyright 2014", and "The endless load", a page stuck loading at 4%. Caption: "More scares: an old footer and a page that never loads."
+6. "The cure". The fixed Maple Street Bakery site with a padlock, a "Call to order" button and "2026, Updated this month", checked off for "Padlock (HTTPS)" and "Kept up to date", while she calls. Caption: "Fix: a secure site with a padlock, kept up to date. She calls."
+7. End card on a blue background with the moon, bats and graveyard, the Third Hand AI logo, "Is your website scaring people off?", a yellow "Send me a DM" button and thirdhandai.com.

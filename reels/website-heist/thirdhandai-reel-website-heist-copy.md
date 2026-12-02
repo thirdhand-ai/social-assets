@@ -33,3 +33,15 @@ Want me to take a look at yours? Send me a DM or tap the link in bio.
 - thirdhandai-reel-website-heist-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py and src/music.py (source)
+
+## Alt text
+
+Reel: Heist movie told through security camera footage. Three customers try to "break in" to an example salon website to reach the Book button, but accessibility traps lock them out until four simple fixes open the vault. A countdown timer runs at the top and red laser beams with a small patrol robot move along the bottom of every frame.
+
+1. "Tonight's job". Title "The website heist" over three customers: one wearing headphones, one reading a tablet and one holding a phone. Caption: "Your customers are trying to break in to your website."
+2. "Act 1: The target". A blueprint of the Oak and Ivy Salon example site traces a path from Home to a vault marked "The goal" with a "Book now" button. Caption: "The goal: get to the Book button. Should be easy, right?"
+3. "Trap 1: The lasers". A faint "Book your visit" page marked "Can't read it" and photos marked "No alt text", while a screen reader tells the customer in headphones only "IMG_4821.jpg". Caption: "Trap 1: text too faint to read. Photos with no alt text."
+4. "Trap 2: The locks". A "Book now" button that the Tab and Enter keys can't reach, and a fingerprint dwarfing a tiny tap target on a phone. Caption: "Trap 2: buttons that need a mouse. And tap targets way too tiny."
+5. "Alarm: Locked out". Red alarm lights flash over a vault door stamped "Locked" as the three customers stand outside. Caption: "So real people get locked out. And they book somewhere else."
+6. "The inside job". Checkmarks for readable text, alt text on photos, keyboard friendly and bigger tap targets as the vault swings open to a gold "Book now" button, and the timer changes to "Open". Caption: "Four simple fixes crack it open. Now everyone gets in and books."
+7. "Open for everyone" end card with the Third Hand AI logo, "Is your site locking people out?", a yellow "Send me a DM" button, thirdhandai.com and the three customers celebrating.

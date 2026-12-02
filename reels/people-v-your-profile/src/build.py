@@ -2,7 +2,7 @@
 """Third Hand AI reel: "The People v. Your Google Profile" (courtroom drama).
 Story: an example bike shop's half-empty Google Business Profile goes on trial; exhibits show what's missing;
 the verdict is the fix list. One SVG per video frame -> rsvg-convert -> ffmpeg.
-Fonts: /usr/local/share/fonts/court (CMont6/7/8/9, CPlay7/9, CPlayI, CMono)."""
+Fonts (made by fonts.py) (CMont6/7/8/9, CPlay7/9, CPlayI, CMono)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -10,7 +10,9 @@ from people import figure, shade, limb, gavel_head
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/court/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; BLUE = '#2A73D9'; BLUED = '#1450A8'; GREEN = '#1A845C'; GREENL = '#2BBF7F'

@@ -6,7 +6,7 @@ then serves it: locals and out-of-towners both get a quick answer.
 Top: kitchen shelf (swinging utensils, recipe tin, four spice jars that fill per ingredient, chalkboard).
 Middle: caption box + an index card on a butcher-block counter. Bottom: stove with steam, a flipping
 pancake, flickering burners, turning knobs and a glowing oven.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/recipe (see fonts.py)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (see fonts.py)."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -14,7 +14,9 @@ from people import figure, shade
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/recipe/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 INK = '#1A1D26'; WHITE = '#FFFFFF'; GREY = '#6B6660'; CREAM = '#FFF8E7'; PEN = '#22356E'

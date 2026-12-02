@@ -2,14 +2,16 @@
 """Third Hand AI reel: "Keep the High Score" (glowing 1980s arcade cabinet, clean vector neon, no pixel art).
 Topic: a simple monthly website upkeep routine: updates, test the contact form, renewal dates,
 broken links, a fresh photo. A site left alone for 2 years = GAME OVER.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts live in /usr/local/share/fonts/arcade (fonts.py)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (fonts.py)."""
 import math, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/arcade/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 MAG = '#FF3EA5'; CYAN = '#2EF2FF'; YEL = '#FFE14D'; LIME = '#3DFF9A'; ORANGE = '#FF8A3D'; PURP = '#9B5CFF'

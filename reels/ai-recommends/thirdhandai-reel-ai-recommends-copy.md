@@ -48,3 +48,15 @@ None of this guarantees a recommendation, but it gives AI a much clearer picture
 (Lupe's Tacos is a made-up example business.)
 
 #ThirdHandAI #SmallBusinessTips #LocalBusiness #AIforSmallBusiness #FoodTruck
+
+## Alt text
+
+Reel: Fortune teller's tent called "The AI Oracle". A fortune teller with a crystal ball gives a reading on whether AI assistants will recommend your business, with four tarot card steps shown on an example taco truck. Candles, a swinging pendulum, an hourglass and tarot cards move along the bottom of every frame.
+
+1. "A reading for your business". The fortune teller sits behind a crystal ball marked AI between two tarot cards. Title: "Will AI recommend your business? 4 steps that help."
+2. "The question". An AI assistant chat asks "Best taco truck near me open late?" while a customer checks her phone next to the fortune teller. Caption: "More people now ask AI who is good near them."
+3. "Card I: The mirror". For Lupe's Tacos, an example food truck, the website, Google and social cards all show the same name, area and hours (Eastside, 5 PM to 1 AM), with "Mixed info" crossed out and "Same info" checked. Caption: "Make your name, area, phone and hours match everywhere."
+4. "Card II: The scroll". A scroll of Lupe's Tacos questions and answers: vegan tacos, where they park on Fridays, catering parties, and whether they take cards. Caption: "Answer real customer questions in plain words on your site."
+5. "Card III: The menu". A photo-only chalkboard menu marked "AI sees: a picture" next to a typed menu marked "AI reads it all", with the banner "Keep the photo. Add the text." Caption: "Type your menu and services out as real text, not just photos."
+6. "Card IV: The crowd". Three five-star reviews and an example AI answer: "Lupe's Tacos on the Eastside is open till 1 AM, and recent reviews mention fast service. Example answer. Not a guarantee." Caption: "Keep fresh reviews coming. More to read, better odds."
+7. "Book your reading" end card with the Third Hand AI logo, "Want AI to read your business right?", a checklist of the four cards (matching info, plain answers, menu as text, review requests), a yellow "Send me a DM" button and thirdhandai.com.

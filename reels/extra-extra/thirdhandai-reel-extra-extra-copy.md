@@ -38,3 +38,15 @@ Want one less thing to remember? I keep sites up to date for local businesses. S
 
 ## Design note for the content log (when approved)
 Reel, old-timey newspaper: "The Daily Customer" blackletter masthead with weather and EXTRA ears, dateline clock and scrolling tip ticker on top; brick street with a waving newsboy, speech bubble, wall clock, newsstand and passing car and delivery van on the bottom; sepia halftone illustrations, Playfair headlines, dashed clipping captions with blue highlights; spinning-page reveals on the cover and the "now in color" fix; brand blue CTA with a newsprint tip-of-the-day clipping and yellow button.
+
+## Alt text
+
+Reel: Vintage newspaper called The Daily Customer. On a holiday Monday a man drives 20 minutes to an example coffee shop because its site and Google listing said open, but the door says closed. Keeping the same hours everywhere fixes it. A newsboy shouting headlines, a clock, a one-cent newsstand and passing cars move along the bottom of every frame.
+
+1. Headline "Extra! Extra! Local man drives 20 minutes to closed shop" with the subhead "Website said open. Google said open. The door said otherwise." He stands outside Corner Coffee Co. (example), whose sign says open daily 8 to 6 but the door says closed.
+2. "Holiday Monday: He checks the hours". He looks at his phone beside a search listing and the website for Corner Coffee Co., both saying open Monday 8 to 6. Caption: "He looked it up. Site and Google both said open."
+3. "20-minute drive for one coffee". A street map traces a red route from home to the shop, with a "Drive time: 20 min" tag. Caption: "So he drove 20 minutes across town."
+4. "Door locked. Sign says closed." He stares at a locked door with a sign reading "Closed for the holiday, back Tuesday." Caption: "Closed for the holiday. Nobody updated the hours online."
+5. "The hours don't match anywhere". The website and Google both say holiday Monday 8 to 6, marked wrong, while social says closed, the real hours, under a stamp reading "They don't match". Caption: "Social said closed. Site and Google never got the memo."
+6. "Customers arrive to open doors". An open door beside checkmarks showing the website, Google and social all with holiday hours of 9 to 2, plus a "Text us first" button. Caption: "Same hours everywhere, checked before every holiday."
+7. End card on a blue background with the Third Hand AI logo, "Keep your hours honest.", "I keep your site's info up to date, so customers show up to open doors.", a tip of the day ("Check your hours before every holiday. Keep them the same on your site, Google and socials."), a yellow "Send me a DM" button and thirdhandai.com.

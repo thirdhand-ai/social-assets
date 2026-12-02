@@ -3,7 +3,7 @@
 A lawn care owner (example) finishes the jobs, then does admin at the kitchen table until midnight.
 Simple automations take the busywork; next night she's eating dinner at 7.
 One SVG per pose (12 poses a second, held like stop-motion) -> rsvg-convert -> clay grain -> ffmpeg.
-Fonts live in /usr/local/share/fonts/clay (KMont*, KBaloo, KBalooB, KLilita, KHand)."""
+Fonts (made by fonts.py) (KMont*, KBaloo, KBalooB, KLilita, KHand)."""
 import math, os, sys, zlib, base64, subprocess
 from multiprocessing import Pool
 import numpy as np
@@ -12,7 +12,9 @@ from PIL import Image, ImageFont, ImageFilter
 W, H = 1080, 1920
 FPS = 12                       # pose rate (stop-motion "on twos"); video is encoded at 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/clay/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 
 SCENES = [(0.0, 3.0), (3.0, 5.8), (5.8, 9.2), (9.2, 12.8), (12.8, 18.6), (18.6, 21.8), (21.8, 24.5)]
 DUR = SCENES[-1][1]

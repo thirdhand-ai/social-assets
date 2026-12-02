@@ -8,7 +8,9 @@ from people import figure, COBBLER, SHOPPER, SHOPPER2, RIVAL
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/story/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMES = os.environ.get('FRAMES_DIR', os.path.join(HERE, 'frames'))
 
 INK = '#3B2A1E'; PARCH = '#F5E9CF'; PARCH2 = '#EAD9B5'; GOLD = '#B8913A'; GOLD2 = '#D9B65E'

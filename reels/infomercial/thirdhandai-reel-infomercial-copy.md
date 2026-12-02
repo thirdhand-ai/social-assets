@@ -31,3 +31,15 @@ Want one on your site? Send me a DM or tap the link in bio.
 - thirdhandai-reel-infomercial-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py and src/music.py (source)
+
+## Alt text
+
+Reel: Retro 80s TV infomercial with a VHS play counter and a neon grid floor. An example salon owner is tired of answering the same questions all day and late at night, so the "24/7 Website Chat Assistant" answers for her, plus online booking and text reminders. A scrolling ticker reading "No more repeat questions, online booking, text reminders, thirdhandai.com, answers around the clock" runs along the bottom of every frame.
+
+1. "Are you tired of the same questions?" An example salon owner on the phone is surrounded by bubbles: "Open Sunday?", "How much?", "Walk-ins okay?" Caption: "Same questions, all day long."
+2. In black and white, she clutches her head at 11:42 PM under a red banner, "There's got to be a better way!", surrounded by questions about Sunday hours, color, walk-ins, prices and whether they're still open. Caption: "Still answering at 11:42 PM?"
+3. "Introducing" a product box, marked new, labeled "24/7 Website Chat Assistant for your website". Caption: "A chat assistant for your website."
+4. At 11:42 PM a chat for Shear Magic, an example salon, answers "Are you open Sunday?" with "Yes! Sundays 10 to 4", "How much for a cut?" with "Cuts start at $35" and "Walk-ins okay?" with "Yes! Come on in." Caption: "It answers in seconds, using what's on your site."
+5. "But wait... there's more!" An example online booking widget for Sun Dec 13 with time slots and a text reminder, "haircut tomorrow at 10:30 AM". Caption: "Plus online booking and text reminders."
+6. The salon owner relaxes with a cup at night beside a "Booked overnight" list of five appointments across an example week, all checked. Caption: "You get your evenings back."
+7. End card on a blue background with the Third Hand AI logo, "Want one on your site?", a yellow "Send me a DM" button, thirdhandai.com, a chat bubble reading "Hi! How can I help?" and a 24/7 starburst.

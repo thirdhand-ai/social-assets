@@ -36,3 +36,15 @@ Want this set up for your business? Send me a DM or tap the link in bio.
 - thirdhandai-reel-garden-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/ (build.py renders the frames, people.py draws the gardener, music.py makes the music bed)
+
+## Alt text
+
+Reel: Illustrated backyard garden told through the seasons. A new customer is a seed that gets planted and then never watered, so they book someone else. Automatic follow-up texts water every customer until they grow into regulars. A raised garden bed with sprouting plants, a ladybug and a snail moves along the bottom of every frame.
+
+1. "Garden tip". A seed packet labeled "Seeds for regulars, just add water" sits by a watering can under the title "Why don't customers come back?" Caption: "Short answer: nobody watered them."
+2. "Spring". A gardener in a straw hat waves "Thanks! See you!" next to a fresh sprout labeled "New customer". Caption: "Great work, happy customer. A new seed is planted."
+3. "Summer". The sprout wilts and dozes next to a calendar reading "Week 12 since the visit" and an unused watering can. Caption: "Then... no follow-up. No thank-you. No check-in."
+4. "Fall". Leaves fall as the wilted sprout under a "Your shop" sign sits beside a healthy one under an "Other shop" sign. Caption: "Next time they need you, they book someone else."
+5. "The fix". Example texts sent on day 1, week 3 and month 3 ("Thanks for coming in today!", "How's everything holding up?", "Time for your next visit!") drip from an "Auto follow-ups" sprinkler onto the sprout. Caption: "The fix: automatic follow-ups that water every customer."
+6. "Full bloom". The sprout has grown into a tall flower that measures past "1st visit" and "2nd visit" to "Regular" on a ruler, with a new sprout beside it. Caption: "They come back as regulars, and bring their friends."
+7. End card on a green background with the Third Hand AI logo, "Let's grow your regulars.", a yellow "Send me a DM" button, thirdhandai.com, the waving gardener and a flower.

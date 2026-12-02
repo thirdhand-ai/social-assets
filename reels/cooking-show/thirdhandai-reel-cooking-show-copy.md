@@ -31,3 +31,15 @@ Want me to do the cooking? Send me a DM or tap the link in bio for a free quote.
 - thirdhandai-reel-cooking-show-contact-sheet.jpg
 - frame-01.png to frame-07.png (stills; frame-01 works as the cover)
 - src/build.py and src/music.py (source)
+
+## Alt text
+
+Reel: Illustrated TV cooking show set in a bright kitchen. A chef shares the five-ingredient recipe for a website that gets calls: your services, real photos, hours and location, reviews, and a big Call button. Pots, a cutting board and a timer sit on the counter at the bottom of every frame.
+
+1. Kitchen with hanging pans and an "On air" sign for "Third Hand Kitchen". The title reads "Today's special: A website that gets calls." A chef holds up a wooden spoon. Caption: "Here's the recipe. Just five ingredients."
+2. A taped recipe card, "Recipe: a site that gets calls", with five checked items: your services up top, real photos of your work, hours and location, reviews, and a big Call button. Caption: "Write these down. You need every one."
+3. "Step 1: mix". The chef stirs a big blue bowl while a sticky note checks off services, real photos, and hours and map. Caption: "Say what you do. Use real photos. Then your hours and location."
+4. "Step 2: top it". A layer cake topped with a green "Call now" button, with the chef beside it. Caption: "Sprinkle in reviews. Then top it with a big Call button."
+5. "Uh oh". A flat, smoking cake labeled "no Call button" while an example customer on her phone says "Calling the next place." Caption: "Skip one and it flops. She called someone else."
+6. "Order up". A phone shows an example breakfast spot site with hours, address, five-star reviews and a "Call now" button, ringing, as the chef and customer smile. Caption: "All five in? Now she calls you."
+7. Green end card with the Third Hand AI logo, "Let me do the cooking.", a yellow "Send me a DM" button, thirdhandai.com, and the chef by the stove.

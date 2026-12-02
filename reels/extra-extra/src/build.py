@@ -2,7 +2,7 @@
 """Third Hand AI reel: "Extra! Extra! Local man drives 20 minutes to closed shop" (old-timey newspaper).
 Story: holiday hours never got updated online, so a customer drives to a locked door; the fix is matching
 hours, phone and address everywhere, checked before every holiday, plus a quick way to text first.
-One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts: /usr/local/share/fonts/news (NMont*, NPlay*, NFrak, NOld*, NOsw*)."""
+One SVG per video frame -> rsvg-convert -> ffmpeg. Fonts (made by fonts.py) (NMont*, NPlay*, NFrak, NOld*, NOsw*)."""
 import math, random, base64, os, sys, subprocess
 from multiprocessing import Pool
 from PIL import ImageFont
@@ -10,7 +10,9 @@ from people import figure
 
 W, H, FPS = 1080, 1920, 30
 HERE = os.path.dirname(os.path.abspath(__file__))
-FONTDIR = '/usr/local/share/fonts/news/'
+# Fonts: fonts.py makes them in src/fonts/ (or $FONTDIR) on first run and points rsvg-convert at them.
+import fonts as _fonts
+FONTDIR = _fonts.setup()
 FRAMEDIR = os.environ.get('FRAMEDIR', os.path.join(HERE, 'frames'))
 
 PAPER = '#EFE6D2'; PAPER2 = '#E3D7BC'; CARD = '#FBF7EC'; INK = '#24211C'; INK2 = '#4A443B'

@@ -1,0 +1,8 @@
+frames/
+fonts/
+.fontsource/
+node_modules/
+out/
+music.wav
+still_*.png
+__pycache__/
