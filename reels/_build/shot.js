@@ -1,6 +1,6 @@
 // node shot.js <slug>            -> key frames + out/<slug>/lines.json
 // node shot.js <slug> --video    -> silent mp4 (uses src/<slug>.timing.json if present)
-const { chromium } = require('/opt/npm-tools/node_modules/playwright');
+const { launch } = require('./browser.js');
 const fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const root = __dirname, slug = process.argv[2], video = process.argv.includes('--video');
 (async () => {
@@ -8,7 +8,7 @@ const root = __dirname, slug = process.argv[2], video = process.argv.includes('-
   const tf = `${root}/src/${slug}.timing.json`;
   const timing = fs.existsSync(tf) ? `<script>window.TIMING=${fs.readFileSync(tf)}</script>` : '';
   fs.writeFileSync(`${root}/lib/_${slug}.html`, `<!doctype html><meta charset="utf-8"><style>${font}body{margin:0}</style><body><svg id="stage" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg"></svg>${timing}<script src="engine.js"></script><script src="life.js"></script><script src="../src/${slug}.js"></script>`);
-  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell', args: ['--allow-file-access-from-files'] });
+  const b = await launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto(`file://${root}/lib/_${slug}.html`);

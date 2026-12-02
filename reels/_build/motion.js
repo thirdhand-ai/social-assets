@@ -1,7 +1,7 @@
 // node motion.js : checks the area below the captions keeps changing, inside scenes and between neighbouring scenes
-const { chromium } = require('/opt/npm-tools/node_modules/playwright');
+const { launch } = require('./browser.js');
 (async () => {
-  const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell', args: ['--allow-file-access-from-files'] });
+  const b = await launch();
   const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   const rows = [];
