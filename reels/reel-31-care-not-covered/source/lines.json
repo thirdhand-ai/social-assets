@@ -1,0 +1,44 @@
+{
+ "n": 31,
+ "title": "What Care doesn't cover",
+ "service": "Third Hand Care: what's in and out",
+ "caption": "Better to know this before you sign up, not after.\nCare covers upkeep and small changes. Bigger work is separate. Questions? Send me a DM.\n\n#websitecare #websitemaintenance #smallbusinessowner #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.7,
+   "say": "Here's what my website care plan *doesn't* cover.",
+   "note": ""
+  },
+  {
+   "start": 3.7,
+   "dur": 4.5,
+   "say": "It *does* cover hosting, small updates, and watching your *forms.*",
+   "note": ""
+  },
+  {
+   "start": 8.2,
+   "dur": 3.7,
+   "say": "It *doesn't* cover new pages or major *redesigns.*",
+   "note": ""
+  },
+  {
+   "start": 11.899999999999999,
+   "dur": 4.1,
+   "say": "Or logos, *photography,* or writing lots of new *copy.*",
+   "note": ""
+  },
+  {
+   "start": 15.999999999999998,
+   "dur": 4.5,
+   "say": "Need a new page? That's an *add-on* at *seventy-five* dollars.",
+   "note": ""
+  },
+  {
+   "start": 20.5,
+   "dur": 4.5,
+   "say": "Want to know what *fits* you? Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

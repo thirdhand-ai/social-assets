@@ -1,0 +1,44 @@
+{
+ "n": 6,
+ "title": "Phone tag",
+ "service": "Book & Quote: booking page",
+ "caption": "Mowing, missing calls, calling back, missing them again.\nA booking page lets people pick an open time while you keep working. Send me a DM.\n\n#lawncare #landscapingbusiness #onlinebooking #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.1,
+   "say": "You can't answer the *phone* with a *mower* running.",
+   "note": ""
+  },
+  {
+   "start": 4.1,
+   "dur": 4.5,
+   "say": "So you call back *later.* Now *they* can't pick up.",
+   "note": ""
+  },
+  {
+   "start": 8.6,
+   "dur": 5.3,
+   "say": "A *booking page* lets them see your *open times* and pick one.",
+   "note": ""
+  },
+  {
+   "start": 13.899999999999999,
+   "dur": 5.3,
+   "say": "You can ask for a *deposit* and a few *questions* up front.",
+   "note": ""
+  },
+  {
+   "start": 19.2,
+   "dur": 4.5,
+   "say": "You *finish the yard.* The job's already on your *calendar.*",
+   "note": ""
+  },
+  {
+   "start": 23.7,
+   "dur": 4.9,
+   "say": "Want a booking page for *your business?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

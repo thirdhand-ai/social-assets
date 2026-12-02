@@ -1,0 +1,44 @@
+{
+ "n": 15,
+ "title": "Can everyone read it?",
+ "service": "Accessibility help",
+ "caption": "If someone can't read your menu or flyer, they can't say yes to it.\nI check websites, PDFs and Office files, explain what to change in plain English, and help fix it. Send me a DM.\n\n#accessibility #a11y #smallbusinesstips #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.1,
+   "say": "Can *everyone* actually *read* your website and your *flyers?*",
+   "note": ""
+  },
+  {
+   "start": 4.1,
+   "dur": 4.5,
+   "say": "Tiny *gray text* is hard on a lot of *eyes.*",
+   "note": ""
+  },
+  {
+   "start": 8.6,
+   "dur": 5.7,
+   "say": "And a *photo* of a menu can be *silent* to a *screen reader.*",
+   "note": ""
+  },
+  {
+   "start": 14.3,
+   "dur": 5.7,
+   "say": "I check *websites,* *PDFs,* and *Office files,* and explain it in *plain English.*",
+   "note": ""
+  },
+  {
+   "start": 20,
+   "dur": 4.9,
+   "say": "You get a *report,* and *hands-on help* with the harder *fixes.*",
+   "note": ""
+  },
+  {
+   "start": 24.9,
+   "dur": 3.3,
+   "say": "Want yours *checked?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

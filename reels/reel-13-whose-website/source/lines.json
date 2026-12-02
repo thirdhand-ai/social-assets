@@ -1,0 +1,44 @@
+{
+ "n": 13,
+ "title": "Whose website is it?",
+ "service": "Ownership and Third Hand Care",
+ "caption": "Before anyone builds your website, ask who owns it.\nWith Third Hand AI, the finished site is yours after final payment. Send me a DM.\n\n#websitetips #smallbusinessowner #floridabusiness #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 5.3,
+   "say": "Before you pay for a *website,* ask one thing. Who *owns* it?",
+   "note": ""
+  },
+  {
+   "start": 5.3,
+   "dur": 4.5,
+   "say": "With me, the *finished website* is *yours* after *final payment.*",
+   "note": ""
+  },
+  {
+   "start": 9.8,
+   "dur": 4.1,
+   "say": "Payment is simple. *Half* up front, *half* on *delivery.*",
+   "note": ""
+  },
+  {
+   "start": 13.9,
+   "dur": 4.1,
+   "say": "After your included months, *Care* is *seventy-five* a month.",
+   "note": ""
+  },
+  {
+   "start": 18,
+   "dur": 4.9,
+   "say": "It covers *hosting* and *small updates,* and you can *cancel* it.",
+   "note": ""
+  },
+  {
+   "start": 22.9,
+   "dur": 4.1,
+   "say": "Got *questions* before you start? Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

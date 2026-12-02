@@ -1,0 +1,44 @@
+{
+ "n": 20,
+ "title": "Weren't we due?",
+ "service": "Text reminders: rebooking nudge (opt-in)",
+ "caption": "Happy client, great haircut, then twelve weeks of nothing.\nFor customers who opted in, an automatic text can nudge them to book the next visit. Send me a DM.\n\n#doggroomer #petgrooming #rebooking #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.3,
+   "say": "Great visit. Happy customer. *\"We'll be back!\"*",
+   "note": ""
+  },
+  {
+   "start": 3.3,
+   "dur": 3.3,
+   "say": "Then *weeks* go by, and nobody *books.*",
+   "note": ""
+  },
+  {
+   "start": 6.6,
+   "dur": 4.1,
+   "say": "A *rebooking text* can nudge them when it's *time.*",
+   "note": ""
+  },
+  {
+   "start": 10.7,
+   "dur": 4.9,
+   "say": "It only goes to people who *said yes* to those *texts.*",
+   "note": ""
+  },
+  {
+   "start": 15.6,
+   "dur": 4.9,
+   "say": "They tap, pick a time, and your *calendar* fills back in.",
+   "note": ""
+  },
+  {
+   "start": 20.5,
+   "dur": 3.7,
+   "say": "Want customers nudged *back?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

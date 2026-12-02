@@ -1,0 +1,44 @@
+{
+ "n": 24,
+ "title": "New year website check",
+ "service": "Third Hand Care: yearly checkup",
+ "caption": "Save this for January. Four quick checks: hours, prices, contact form, phone view.\nWould rather not do it yourself? Send me a DM.\n\n#newyear #websitetips #smallbusinesstips #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.1,
+   "say": "New year. When did you last *check* your *website?*",
+   "note": ""
+  },
+  {
+   "start": 4.1,
+   "dur": 3.3,
+   "say": "One. Are your *hours* and *holidays* right?",
+   "note": ""
+  },
+  {
+   "start": 7.3999999999999995,
+   "dur": 3.7,
+   "say": "Two. Do your *prices* and *services* still match?",
+   "note": ""
+  },
+  {
+   "start": 11.1,
+   "dur": 3.7,
+   "say": "Three. Send a test through your *contact form.*",
+   "note": ""
+  },
+  {
+   "start": 14.8,
+   "dur": 4.5,
+   "say": "Four. Open it on your *phone* and tap *every button.*",
+   "note": ""
+  },
+  {
+   "start": 19.3,
+   "dur": 3.7,
+   "say": "Rather hand that off? Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "n": 12,
+ "title": "The 10 PM inbox",
+ "service": "AI automation: inbox sorting",
+ "caption": "The workday ended. The inbox didn't get the memo.\nAutomation can sort what comes in and flag what needs a real person. Send me a DM.\n\n#smallbusinessowner #aiautomation #worklifebalance #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.1,
+   "say": "It's *ten PM* and you're still digging through *email.*",
+   "note": ""
+  },
+  {
+   "start": 4.1,
+   "dur": 4.9,
+   "say": "Somewhere in there is a *new customer* asking for a *quote.*",
+   "note": ""
+  },
+  {
+   "start": 9,
+   "dur": 3.3,
+   "say": "Automation can *sort* it as it *arrives.*",
+   "note": ""
+  },
+  {
+   "start": 12.3,
+   "dur": 4.9,
+   "say": "New leads go *up top.* Junk gets *out of the way.*",
+   "note": ""
+  },
+  {
+   "start": 17.200000000000003,
+   "dur": 4.9,
+   "say": "And anything that needs a *real person* gets *flagged* for you.",
+   "note": ""
+  },
+  {
+   "start": 22.1,
+   "dur": 3.7,
+   "say": "Want your evenings *back?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

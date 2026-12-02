@@ -1,0 +1,44 @@
+{
+ "n": 16,
+ "title": "Can you send a photo?",
+ "service": "Quote Calculator with photo upload",
+ "caption": "Half of quoting is just trying to picture the job.\nA quote tool can collect photos and details with the request. Send me a DM.\n\n#handyman #contractorlife #quotes #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.7,
+   "say": "\"How much to *fix* this?\" Fix *what,* exactly?",
+   "note": ""
+  },
+  {
+   "start": 3.7,
+   "dur": 4.5,
+   "say": "Then comes the *back and forth* for *photos* and *details.*",
+   "note": ""
+  },
+  {
+   "start": 8.2,
+   "dur": 4.9,
+   "say": "A *quote form* can ask for a *photo* right *up front.*",
+   "note": ""
+  },
+  {
+   "start": 13.1,
+   "dur": 4.1,
+   "say": "It asks your *questions,* and can offer *add-ons* too.",
+   "note": ""
+  },
+  {
+   "start": 17.2,
+   "dur": 4.9,
+   "say": "The request lands *with you,* and they get an *auto reply.*",
+   "note": ""
+  },
+  {
+   "start": 22.1,
+   "dur": 4.5,
+   "say": "Want quote requests that come *complete?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

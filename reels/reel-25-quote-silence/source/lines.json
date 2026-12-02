@@ -1,0 +1,44 @@
+{
+ "n": 25,
+ "title": "Quote sent. Then silence.",
+ "service": "AI automation: quote follow-up",
+ "caption": "You did the site visit, sent the quote, and heard nothing back.\nAn automatic follow-up can check in for you, and stop when they answer. Send me a DM.\n\n#housepainter #contractorlife #followup #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 2.9,
+   "say": "You sent the quote. Then... *silence.*",
+   "note": ""
+  },
+  {
+   "start": 2.9,
+   "dur": 4.9,
+   "say": "You meant to *follow up.* Then you had *walls* to paint.",
+   "note": ""
+  },
+  {
+   "start": 7.800000000000001,
+   "dur": 3.7,
+   "say": "An *automatic follow-up* can check in *for you.*",
+   "note": ""
+  },
+  {
+   "start": 11.5,
+   "dur": 4.1,
+   "say": "When they *reply,* it stops, and *you* take over.",
+   "note": ""
+  },
+  {
+   "start": 15.6,
+   "dur": 3.7,
+   "say": "Same friendly *words,* on the *schedule* you choose.",
+   "note": ""
+  },
+  {
+   "start": 19.3,
+   "dur": 4.1,
+   "say": "Want your quotes *followed up?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

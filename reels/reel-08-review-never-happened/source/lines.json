@@ -1,0 +1,44 @@
+{
+ "n": 8,
+ "title": "The review that never happened",
+ "service": "AI automation: review requests",
+ "caption": "Great job, happy customer, zero review.\nAn automatic request after the job gives them an easy link while it's still fresh. Send me a DM.\n\n#pressurewashing #googlereviews #smallbusinessowner #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.7,
+   "say": "You just made this driveway look *brand new.*",
+   "note": ""
+  },
+  {
+   "start": 3.7,
+   "dur": 5.3,
+   "say": "Your customer *loves* it. Then you both *get on with your day.*",
+   "note": ""
+  },
+  {
+   "start": 9,
+   "dur": 3.7,
+   "say": "A week later, that *review* still isn't *written.*",
+   "note": ""
+  },
+  {
+   "start": 12.7,
+   "dur": 5.3,
+   "say": "So set up an *automatic request* that goes out *after the job.*",
+   "note": ""
+  },
+  {
+   "start": 18,
+   "dur": 4.9,
+   "say": "One *simple link.* They tap, leave a *review,* and that's it.",
+   "note": ""
+  },
+  {
+   "start": 22.9,
+   "dur": 4.5,
+   "say": "Want that running for *your business?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

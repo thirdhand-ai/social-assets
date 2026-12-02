@@ -1,0 +1,44 @@
+{
+ "n": 26,
+ "title": "How long does a website take?",
+ "service": "Website packages: delivery times",
+ "caption": "Starter is about 2 weeks, Growth about 2 to 3, Premium about 3 to 4.\nHave a date in mind? Send me a DM.\n\n#websitedesign #smallbusinesswebsite #smallbusinesstips #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.3,
+   "say": "How *long* does a new *website* take?",
+   "note": ""
+  },
+  {
+   "start": 3.3,
+   "dur": 4.1,
+   "say": "*Starter,* up to three pages, is about *two weeks.*",
+   "note": ""
+  },
+  {
+   "start": 7.3999999999999995,
+   "dur": 4.9,
+   "say": "*Growth,* up to six pages, is about *two to three weeks.*",
+   "note": ""
+  },
+  {
+   "start": 12.3,
+   "dur": 4.5,
+   "say": "*Premium,* up to ten pages, is about *three to four.*",
+   "note": ""
+  },
+  {
+   "start": 16.8,
+   "dur": 3.7,
+   "say": "In a *hurry?* There's a *rush* option too.",
+   "note": ""
+  },
+  {
+   "start": 20.5,
+   "dur": 4.1,
+   "say": "Have a *date* in mind? Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

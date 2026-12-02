@@ -1,0 +1,44 @@
+{
+ "n": 21,
+ "title": "Booked, then gone",
+ "service": "Booking page: deposits and intake questions",
+ "caption": "You blocked off the whole afternoon and they never showed.\nA booking page can collect a deposit and your questions before the date is held. Send me a DM.\n\n#photographer #photographybusiness #onlinebooking #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.7,
+   "say": "You held *Saturday* for them. They *never* showed.",
+   "note": ""
+  },
+  {
+   "start": 3.7,
+   "dur": 4.9,
+   "say": "A *booking page* can ask for a *deposit* when they book.",
+   "note": ""
+  },
+  {
+   "start": 8.600000000000001,
+   "dur": 4.1,
+   "say": "It can ask your *questions* before you ever *meet.*",
+   "note": ""
+  },
+  {
+   "start": 12.700000000000001,
+   "dur": 4.9,
+   "say": "And it can *sync* with your *calendar,* so times don't *collide.*",
+   "note": ""
+  },
+  {
+   "start": 17.6,
+   "dur": 3.7,
+   "say": "You show up knowing *who,* *what,* and *when.*",
+   "note": ""
+  },
+  {
+   "start": 21.3,
+   "dur": 4.5,
+   "say": "Want a booking page like *this?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

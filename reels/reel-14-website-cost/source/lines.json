@@ -1,0 +1,44 @@
+{
+ "n": 14,
+ "title": "What does a website cost?",
+ "service": "Website packages (starting prices)",
+ "caption": "Nobody should have to book a sales call just to hear a price.\nPackages start at $500, $900 and $1,500. Send me a DM and I'll help you pick.\n\n#websitecost #smallbusinesswebsite #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.9,
+   "say": "What does a *website* actually *cost?* Here are my *starting prices.*",
+   "note": ""
+  },
+  {
+   "start": 4.9,
+   "dur": 4.5,
+   "say": "*Starter* begins at *five hundred* for up to *three pages.*",
+   "note": ""
+  },
+  {
+   "start": 9.4,
+   "dur": 4.5,
+   "say": "*Growth* begins at *nine hundred* for up to *six pages.*",
+   "note": ""
+  },
+  {
+   "start": 13.9,
+   "dur": 4.5,
+   "say": "*Premium* begins at *fifteen hundred* for up to *ten pages.*",
+   "note": ""
+  },
+  {
+   "start": 18.4,
+   "dur": 4.1,
+   "say": "Every package includes some *Third Hand Care* to *start.*",
+   "note": ""
+  },
+  {
+   "start": 22.5,
+   "dur": 3.7,
+   "say": "Not sure which *fits?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

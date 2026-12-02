@@ -1,0 +1,44 @@
+{
+ "n": 17,
+ "title": "Pinch, zoom, give up",
+ "service": "Website redesign (mobile friendly)",
+ "caption": "Pull up your own website on your phone. Be honest, would you stay?\nI rebuild outdated sites so people can find what they need fast. Send me a DM.\n\n#websiteredesign #dinerlife #smallbusinesswebsite #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.9,
+   "say": "Open your website on your *phone.* Can you actually *read* it?",
+   "note": ""
+  },
+  {
+   "start": 4.9,
+   "dur": 3.7,
+   "say": "*Pinch. Zoom. Scroll* sideways. Hunt for the *number.*",
+   "note": ""
+  },
+  {
+   "start": 8.600000000000001,
+   "dur": 3.3,
+   "say": "A hungry customer *won't* work that hard.",
+   "note": ""
+  },
+  {
+   "start": 11.900000000000002,
+   "dur": 4.9,
+   "say": "A *rebuilt* site puts *call, menu,* and *directions* right up front.",
+   "note": ""
+  },
+  {
+   "start": 16.800000000000004,
+   "dur": 2.9,
+   "say": "*Big* text. *Big* buttons. *No* zooming.",
+   "note": ""
+  },
+  {
+   "start": 19.700000000000003,
+   "dur": 3.7,
+   "say": "Ready for a *refresh?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

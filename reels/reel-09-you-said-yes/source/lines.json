@@ -1,0 +1,44 @@
+{
+ "n": 9,
+ "title": "You said yes. Now what?",
+ "service": "The Third Hand website process",
+ "caption": "Getting a website built shouldn't feel like a mystery.\nDiscovery, content, design, your review, launch, then Care. Send me a DM to start at step one.\n\n#webdesignprocess #smallbusinesswebsite #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.1,
+   "say": "You want a *new website.* Here's what *happens next.*",
+   "note": ""
+  },
+  {
+   "start": 4.1,
+   "dur": 4.9,
+   "say": "First, *discovery.* I learn your business and what you *actually need.*",
+   "note": ""
+  },
+  {
+   "start": 9,
+   "dur": 3.7,
+   "say": "Then we gather your *photos,* *services,* and *details.*",
+   "note": ""
+  },
+  {
+   "start": 12.7,
+   "dur": 5.3,
+   "say": "I *design* and *build* it, and you tell me what to *change.*",
+   "note": ""
+  },
+  {
+   "start": 18,
+   "dur": 4.5,
+   "say": "We *launch.* Then *Third Hand Care* keeps it *looked after.*",
+   "note": ""
+  },
+  {
+   "start": 22.5,
+   "dur": 3.7,
+   "say": "Ready for *step one?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

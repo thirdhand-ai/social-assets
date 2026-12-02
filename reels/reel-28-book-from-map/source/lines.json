@@ -1,0 +1,44 @@
+{
+ "n": 28,
+ "title": "Book me from the map",
+ "service": "Booking page: Google Business Profile link",
+ "caption": "Someone finds you on the map. Make the next step easy.\nI can set up a booking page and link it from your Google Business Profile. Send me a DM.\n\n#barbershop #googlebusinessprofile #onlinebooking #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.7,
+   "say": "Someone just *found you* on the *map.* Nice.",
+   "note": ""
+  },
+  {
+   "start": 3.7,
+   "dur": 4.5,
+   "say": "But to *book,* they have to *call* during your hours.",
+   "note": ""
+  },
+  {
+   "start": 8.2,
+   "dur": 4.9,
+   "say": "A *booking link* on your profile lets them *pick a time.*",
+   "note": ""
+  },
+  {
+   "start": 13.1,
+   "dur": 3.7,
+   "say": "They see your *open slots* and choose *one.*",
+   "note": ""
+  },
+  {
+   "start": 16.8,
+   "dur": 4.1,
+   "say": "Even when you're *closed,* the request can come *in.*",
+   "note": ""
+  },
+  {
+   "start": 20.9,
+   "dur": 4.1,
+   "say": "Want that *link* set up? Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "n": 5,
+ "title": "The empty chair",
+ "service": "Book & Quote: text reminders",
+ "caption": "An empty chair at 2:00 hurts.\nAutomatic texts confirm the appointment and remind your customer before it, so fewer slots go empty. Send me a DM.\n\n#salonowner #nailtech #appointmentreminders #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.5,
+   "say": "It's *two o'clock.* Your chair is ready. Where's your *client?*",
+   "note": ""
+  },
+  {
+   "start": 4.5,
+   "dur": 3.7,
+   "say": "No call. No text. Just an *empty chair.*",
+   "note": ""
+  },
+  {
+   "start": 8.2,
+   "dur": 4.5,
+   "say": "Lots of people don't mean to skip. They just *forget.*",
+   "note": ""
+  },
+  {
+   "start": 12.7,
+   "dur": 4.9,
+   "say": "Text reminders can *confirm* the booking, then *remind* them before it.",
+   "note": ""
+  },
+  {
+   "start": 17.6,
+   "dur": 4.5,
+   "say": "They can *reply* right back, and fewer slots go *empty.*",
+   "note": ""
+  },
+  {
+   "start": 22.1,
+   "dur": 4.1,
+   "say": "Want reminders for *your business?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "n": 27,
+ "title": "What do I need to send?",
+ "service": "Website process: content collection",
+ "caption": "You don't need everything perfect to get started.\nPhotos, services and prices, hours and contact info are a great start. Send me a DM.\n\n#websitedesign #smallbusinesswebsite #smallbusinesstips #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.5,
+   "say": "Want a new website but not sure what to *send?*",
+   "note": ""
+  },
+  {
+   "start": 4.5,
+   "dur": 4.5,
+   "say": "One. *Photos* of your work, your space, or your *team.*",
+   "note": ""
+  },
+  {
+   "start": 9,
+   "dur": 4.1,
+   "say": "Two. Your *services,* and *prices* if you share them.",
+   "note": ""
+  },
+  {
+   "start": 13.1,
+   "dur": 4.1,
+   "say": "Three. *Hours,* phone, email, and the *area* you cover.",
+   "note": ""
+  },
+  {
+   "start": 17.2,
+   "dur": 4.1,
+   "say": "Four. Your *logo* and *colors,* if you have them.",
+   "note": ""
+  },
+  {
+   "start": 21.299999999999997,
+   "dur": 3.7,
+   "say": "Ready to start *packing?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

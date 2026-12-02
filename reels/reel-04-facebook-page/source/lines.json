@@ -1,0 +1,44 @@
+{
+ "n": 4,
+ "title": "Just a Facebook page?",
+ "service": "Custom websites",
+ "caption": "\"What time do you close?\" shouldn't take a five-minute scroll.\nKeep your page for updates and let a website handle the answers. Send me a DM and let's build yours.\n\n#smallbusinesswebsite #foodtruck #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.1,
+   "say": "Is your *whole business* living on a *Facebook page?*",
+   "note": ""
+  },
+  {
+   "start": 4.1,
+   "dur": 4.1,
+   "say": "A new customer wants your *menu* and your *hours.*",
+   "note": ""
+  },
+  {
+   "start": 8.2,
+   "dur": 5.7,
+   "say": "So they *scroll.* Past old posts, old photos, and a *flyer from spring.*",
+   "note": ""
+  },
+  {
+   "start": 13.899999999999999,
+   "dur": 3.7,
+   "say": "A *website* puts the answers *right up front.*",
+   "note": ""
+  },
+  {
+   "start": 17.599999999999998,
+   "dur": 4.9,
+   "say": "Keep the page for *updates.* Let your site do the *explaining.*",
+   "note": ""
+  },
+  {
+   "start": 22.5,
+   "dur": 4.1,
+   "say": "Want one for *your business?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

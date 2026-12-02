@@ -1,0 +1,44 @@
+{
+ "n": 22,
+ "title": "You need a third hand",
+ "service": "Brand intro: AI automation for small businesses",
+ "caption": "Calls, texts, posts, quotes. You only have two hands.\nI build websites and automations that take some of it off your plate. Send me a DM.\n\n#smallbusinessowner #aiautomation #solopreneur #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.7,
+   "say": "Running a small business can feel like *juggling.*",
+   "note": ""
+  },
+  {
+   "start": 3.7,
+   "dur": 4.1,
+   "say": "Calls, texts, email, posts, quotes, *bookings.* All at *once.*",
+   "note": ""
+  },
+  {
+   "start": 7.8,
+   "dur": 2.8,
+   "say": "You only have *two hands.*",
+   "note": ""
+  },
+  {
+   "start": 10.6,
+   "dur": 3.3,
+   "say": "That's where a *third hand* comes in.",
+   "note": ""
+  },
+  {
+   "start": 13.899999999999999,
+   "dur": 5.7,
+   "say": "I build *websites* and *automations* that take some of it *off your plate.*",
+   "note": ""
+  },
+  {
+   "start": 19.599999999999998,
+   "dur": 4.5,
+   "say": "What would you hand off *first?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

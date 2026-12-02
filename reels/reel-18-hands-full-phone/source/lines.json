@@ -1,0 +1,44 @@
+{
+ "n": 18,
+ "title": "Hands full, phone ringing",
+ "service": "AI voice receptionist",
+ "caption": "Both hands under a sink and the phone starts ringing.\nAn AI voice receptionist can pick up, answer common questions and take a message. Try the Claire voice demo on my site, or send me a DM.\n\n#plumberlife #aivoice #smallbusinessowner #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.5,
+   "say": "*Both hands* are busy, and your phone *won't stop ringing.*",
+   "note": ""
+  },
+  {
+   "start": 4.5,
+   "dur": 4.5,
+   "say": "Let it ring, and that caller may *try someone else.*",
+   "note": ""
+  },
+  {
+   "start": 9,
+   "dur": 4.1,
+   "say": "An *AI voice receptionist* can *pick up* for you.",
+   "note": ""
+  },
+  {
+   "start": 13.1,
+   "dur": 4.1,
+   "say": "It can *answer* common questions and *take a message.*",
+   "note": ""
+  },
+  {
+   "start": 17.2,
+   "dur": 4.5,
+   "say": "You finish the job, then *call back* with the *details.*",
+   "note": ""
+  },
+  {
+   "start": 21.7,
+   "dur": 4.9,
+   "say": "Want to *hear it?* Try the demo. Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

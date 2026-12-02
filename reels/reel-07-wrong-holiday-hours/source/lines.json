@@ -1,0 +1,44 @@
+{
+ "n": 7,
+ "title": "Wrong holiday hours",
+ "service": "Third Hand Care (website updates)",
+ "caption": "Your website said open. Your door said otherwise.\nWith Third Hand Care, text updates like holiday hours are covered. Send me a DM.\n\n#holidayhours #shoplocal #websitecare #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.3,
+   "say": "Your website says you're open till *eight.*",
+   "note": ""
+  },
+  {
+   "start": 3.3,
+   "dur": 5.3,
+   "say": "Your customer drives over in the *cold* and finds a *locked door.*",
+   "note": ""
+  },
+  {
+   "start": 8.6,
+   "dur": 2.8,
+   "say": "Nobody *updated* the *hours.*",
+   "note": ""
+  },
+  {
+   "start": 11.399999999999999,
+   "dur": 5.7,
+   "say": "With *Third Hand Care,* you send me the change and I *update it.*",
+   "note": ""
+  },
+  {
+   "start": 17.099999999999998,
+   "dur": 5.3,
+   "say": "It also covers *hosting,* *security,* and keeping an eye on your *forms.*",
+   "note": ""
+  },
+  {
+   "start": 22.4,
+   "dur": 4.5,
+   "say": "Want someone looking after *your site?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

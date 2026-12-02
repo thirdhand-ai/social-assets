@@ -1,0 +1,44 @@
+{
+ "n": 19,
+ "title": "Did they get my message?",
+ "service": "Automation: contact form auto-reply",
+ "caption": "Someone fills out your form and hears nothing. Now they're wondering if it even sent.\nAn automatic reply confirms it right away and pings you with the details. Send me a DM.\n\n#florist #weddingvendor #smallbusinessautomation #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.1,
+   "say": "Someone just filled out your *contact form.* Now *what?*",
+   "note": ""
+  },
+  {
+   "start": 4.1,
+   "dur": 3.7,
+   "say": "You're *elbow deep* in flowers. They're left *wondering.*",
+   "note": ""
+  },
+  {
+   "start": 7.8,
+   "dur": 3.7,
+   "say": "An *automatic reply* can answer them *right away.*",
+   "note": ""
+  },
+  {
+   "start": 11.5,
+   "dur": 4.1,
+   "say": "And *you* get the *details* sent straight to you.",
+   "note": ""
+  },
+  {
+   "start": 15.6,
+   "dur": 3.7,
+   "say": "You reply *properly* when your hands are *free.*",
+   "note": ""
+  },
+  {
+   "start": 19.3,
+   "dur": 4.5,
+   "say": "Want your form to *answer back?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

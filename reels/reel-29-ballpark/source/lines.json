@@ -1,0 +1,44 @@
+{
+ "n": 29,
+ "title": "Ballpark, please",
+ "service": "Quote Calculator: instant estimate",
+ "caption": "\"Can you just give me a rough price?\"\nA quote calculator can show an estimate based on your rates, so people know before they message. Send me a DM.\n\n#cleaningbusiness #housecleaning #quotecalculator #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.3,
+   "say": "\"Can you just give me a *ballpark?*\"",
+   "note": ""
+  },
+  {
+   "start": 3.3,
+   "dur": 5.3,
+   "say": "You get asked all week, and you *type it out* every time.",
+   "note": ""
+  },
+  {
+   "start": 8.6,
+   "dur": 4.5,
+   "say": "A *quote calculator* can show an estimate from *your rates.*",
+   "note": ""
+  },
+  {
+   "start": 13.1,
+   "dur": 3.3,
+   "say": "They add *extras,* and the estimate *updates.*",
+   "note": ""
+  },
+  {
+   "start": 16.4,
+   "dur": 5.7,
+   "say": "By the time they *message* you, they have an *idea* of the price.",
+   "note": ""
+  },
+  {
+   "start": 22.099999999999998,
+   "dur": 4.5,
+   "say": "Want a calculator on *your site?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "n": 11,
+ "title": "The oat milk question",
+ "service": "AI chat assistant",
+ "caption": "\"Do you have oat milk?\" Again.\nA chat assistant on your website can answer the common stuff and pass the rest to you. Send me a DM.\n\n#coffeeshop #cafeowner #aiautomation #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.5,
+   "say": "How many times today did someone ask the *same question?*",
+   "note": ""
+  },
+  {
+   "start": 4.5,
+   "dur": 4.9,
+   "say": "You're making *drinks,* there's a *line,* and the messages keep *coming.*",
+   "note": ""
+  },
+  {
+   "start": 9.4,
+   "dur": 4.9,
+   "say": "A *chat assistant* on your website can *answer* the common ones.",
+   "note": ""
+  },
+  {
+   "start": 14.3,
+   "dur": 4.1,
+   "say": "It uses *your* hours, *your* menu, and *your* answers.",
+   "note": ""
+  },
+  {
+   "start": 18.4,
+   "dur": 4.9,
+   "say": "And when it *shouldn't guess,* it passes the question *to you.*",
+   "note": ""
+  },
+  {
+   "start": 23.299999999999997,
+   "dur": 4.1,
+   "say": "Want one on *your site?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

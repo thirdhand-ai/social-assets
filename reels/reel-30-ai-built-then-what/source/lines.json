@@ -1,0 +1,44 @@
+{
+ "n": 30,
+ "title": "AI built it? Then what?",
+ "service": "AI-built websites: how it works",
+ "caption": "AI helps me build faster. It doesn't get the final say.\nI shape the site around your business, check it, and you review it before launch. Send me a DM.\n\n#aiwebsite #webdesign #smallbusinessowner #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 4.5,
+   "say": "An *AI-built* website? Does a *person* even look at it?",
+   "note": ""
+  },
+  {
+   "start": 4.5,
+   "dur": 3.3,
+   "say": "*AI* helps me build the pages *faster.*",
+   "note": ""
+  },
+  {
+   "start": 7.8,
+   "dur": 4.5,
+   "say": "*I* shape it around your *business* and check the *details.*",
+   "note": ""
+  },
+  {
+   "start": 12.3,
+   "dur": 4.1,
+   "say": "*You* review it and tell me what to *change.*",
+   "note": ""
+  },
+  {
+   "start": 16.4,
+   "dur": 5.3,
+   "say": "Then we *launch,* and the finished site is yours after *final payment.*",
+   "note": ""
+  },
+  {
+   "start": 21.7,
+   "dur": 3.7,
+   "say": "Have *questions* about it? Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

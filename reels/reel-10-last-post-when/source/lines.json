@@ -1,0 +1,44 @@
+{
+ "n": 10,
+ "title": "Your last post was when?",
+ "service": "Social media management",
+ "caption": "You've got great stuff to show. Posting it is the part that slips.\nI design the posts, write the captions and schedule them, and you approve first. Plans start at $249 a month. Send me a DM.\n\n#bakery #socialmediamanagement #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.3,
+   "say": "When was your *last post?* Be *honest.*",
+   "note": ""
+  },
+  {
+   "start": 3.3,
+   "dur": 4.5,
+   "say": "You're up early *baking.* Nobody has time to *plan content.*",
+   "note": ""
+  },
+  {
+   "start": 7.8,
+   "dur": 4.5,
+   "say": "I *design* the posts, *write* the captions, and *schedule* them.",
+   "note": ""
+  },
+  {
+   "start": 12.3,
+   "dur": 3.3,
+   "say": "Nothing goes live until *you approve* it.",
+   "note": ""
+  },
+  {
+   "start": 15.600000000000001,
+   "dur": 4.5,
+   "say": "Plans start at *two forty-nine* a month. You keep *baking.*",
+   "note": ""
+  },
+  {
+   "start": 20.1,
+   "dur": 3.7,
+   "say": "Want your page *handled?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}

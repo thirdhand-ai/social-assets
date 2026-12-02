@@ -1,0 +1,44 @@
+{
+ "n": 23,
+ "title": "Who do you call first?",
+ "service": "AI automation: lead scoring",
+ "caption": "Three new messages, one free minute. Who gets it?\nLead scoring can flag who looks ready to buy so you start there. You still make the call. Send me a DM.\n\n#bikeshop #leadgeneration #aiautomation #gainesvillefl #thirdhandai",
+ "scenes": [
+  {
+   "start": 0,
+   "dur": 3.7,
+   "say": "Three new *messages.* You have time for *one.*",
+   "note": ""
+  },
+  {
+   "start": 3.7,
+   "dur": 4.5,
+   "say": "Answer them in order, and the *ready buyer* might *wait.*",
+   "note": ""
+  },
+  {
+   "start": 8.2,
+   "dur": 4.1,
+   "say": "*Lead scoring* can flag who sounds *ready to buy.*",
+   "note": ""
+  },
+  {
+   "start": 12.299999999999999,
+   "dur": 4.9,
+   "say": "You pick the *signals,* like timing and what they *asked for.*",
+   "note": ""
+  },
+  {
+   "start": 17.2,
+   "dur": 3.7,
+   "say": "It sorts. *You* still decide who to *call.*",
+   "note": ""
+  },
+  {
+   "start": 20.9,
+   "dur": 4.5,
+   "say": "Want help knowing where to *start?* Send me a *DM.*",
+   "note": ""
+  }
+ ]
+}
