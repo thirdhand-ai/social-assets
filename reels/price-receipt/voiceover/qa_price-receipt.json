@@ -1,0 +1,368 @@
+{
+ "1": {
+  "cands": [
+   {
+    "utmos": 4.188,
+    "sim": 0.887,
+    "match": 0.909,
+    "hyp": "What is a website actually cost? Here are my starting prices.",
+    "pauses": [
+     0.2
+    ],
+    "dur": 3.6,
+    "file": "vo/price-receipt_1a_1.wav",
+    "text": "What does a website actually cost? Here are my starting prices.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.287999999999999
+   },
+   {
+    "utmos": 4.183,
+    "sim": 0.872,
+    "match": 1.0,
+    "hyp": "What does a website actually cost? Here are my starting prices.",
+    "pauses": [
+     0.52
+    ],
+    "dur": 4.24,
+    "file": "vo/price-receipt_1a_2.wav",
+    "text": "What does a website actually cost? Here are my starting prices.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.2829999999999995
+   },
+   {
+    "utmos": 4.039,
+    "sim": 0.876,
+    "match": 0.909,
+    "hyp": "What is a website actually cost?  Here are my starting prices.",
+    "pauses": [
+     0.57
+    ],
+    "dur": 3.92,
+    "file": "vo/price-receipt_1b_1.wav",
+    "text": "What does a website actually cost? Here are my starting prices...",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.039
+   }
+  ],
+  "pick": "vo/price-receipt_1a_1.wav",
+  "flag": "",
+  "alt": "vo/price-receipt_1b_1.wav"
+ },
+ "2": {
+  "cands": [
+   {
+    "utmos": 4.09,
+    "sim": 0.896,
+    "match": 1.0,
+    "hyp": "Starter begins at $500 for up to three pages.",
+    "pauses": [],
+    "dur": 3.76,
+    "file": "vo/price-receipt_2a_1.wav",
+    "text": "Starter begins at five hundred dollars... for up to three pages.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.1899999999999995
+   },
+   {
+    "utmos": 4.15,
+    "sim": 0.893,
+    "match": 1.0,
+    "hyp": "Starter begins at $500 for up to three pages.",
+    "pauses": [],
+    "dur": 4.0,
+    "file": "vo/price-receipt_2a_2.wav",
+    "text": "Starter begins at five hundred dollars... for up to three pages.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.25
+   },
+   {
+    "utmos": 4.168,
+    "sim": 0.929,
+    "match": 1.0,
+    "hyp": "starter begins at 500 for up to three pages.",
+    "pauses": [
+     0.41
+    ],
+    "dur": 3.84,
+    "file": "vo/price-receipt_2b_1.wav",
+    "text": "Starter begins at five hundred... for up to three pages.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.168
+   },
+   {
+    "utmos": 4.101,
+    "sim": 0.91,
+    "match": 1.0,
+    "hyp": "Starter begins at 500 for up to three pages.",
+    "pauses": [
+     0.41
+    ],
+    "dur": 3.52,
+    "file": "vo/price-receipt_2b_2.wav",
+    "text": "Starter begins at five hundred... for up to three pages.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.101
+   }
+  ],
+  "pick": "vo/price-receipt_2a_2.wav",
+  "flag": "",
+  "alt": "vo/price-receipt_2b_1.wav"
+ },
+ "3": {
+  "cands": [
+   {
+    "utmos": 4.082,
+    "sim": 0.858,
+    "match": 1.0,
+    "hyp": "Growth begins at $900 for up to six pages.",
+    "pauses": [
+     0.22
+    ],
+    "dur": 3.52,
+    "file": "vo/price-receipt_3a_1.wav",
+    "text": "Growth begins at nine hundred dollars... for up to six pages.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.1819999999999995
+   },
+   {
+    "utmos": 4.158,
+    "sim": 0.919,
+    "match": 1.0,
+    "hyp": "Growth begins at $900 for up to six pages.",
+    "pauses": [],
+    "dur": 4.24,
+    "file": "vo/price-receipt_3a_2.wav",
+    "text": "Growth begins at nine hundred dollars... for up to six pages.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.258
+   },
+   {
+    "utmos": 4.11,
+    "sim": 0.914,
+    "match": 1.0,
+    "hyp": "Growth begins at 900 for up to 6 pages.",
+    "pauses": [
+     0.25
+    ],
+    "dur": 3.2,
+    "file": "vo/price-receipt_3b_1.wav",
+    "text": "Growth begins at nine hundred... for up to six pages.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.11
+   },
+   {
+    "utmos": 4.12,
+    "sim": 0.876,
+    "match": 1.0,
+    "hyp": "Growth begins at 900 for up to 6 pages.",
+    "pauses": [
+     0.27
+    ],
+    "dur": 3.92,
+    "file": "vo/price-receipt_3b_2.wav",
+    "text": "Growth begins at nine hundred... for up to six pages.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.12
+   }
+  ],
+  "pick": "vo/price-receipt_3a_2.wav",
+  "flag": "",
+  "alt": "vo/price-receipt_3b_2.wav"
+ },
+ "4": {
+  "cands": [
+   {
+    "utmos": 3.961,
+    "sim": 0.892,
+    "match": 0.692,
+    "hyp": "Premium begins at $1,500 for up to 10 pages.  Premium begins at $1,500 for up to $1,500.",
+    "pauses": [],
+    "dur": 3.52,
+    "file": "vo/price-receipt_4a_1.wav",
+    "text": "Premium begins at fifteen hundred dollars... for up to ten pages.",
+    "variant": "a",
+    "ok": false,
+    "rank": 4.061
+   },
+   {
+    "utmos": 4.115,
+    "sim": 0.908,
+    "match": 1.0,
+    "hyp": "Premium begins at $1,500 for up to 10 pages.",
+    "pauses": [],
+    "dur": 3.2,
+    "file": "vo/price-receipt_4a_2.wav",
+    "text": "Premium begins at fifteen hundred dollars... for up to ten pages.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.215
+   },
+   {
+    "utmos": 4.236,
+    "sim": 0.889,
+    "match": 1.0,
+    "hyp": "Premium begins at 1500 for up to 10 pages.",
+    "pauses": [
+     0.35
+    ],
+    "dur": 4.0,
+    "file": "vo/price-receipt_4b_1.wav",
+    "text": "Premium begins at fifteen hundred... for up to ten pages.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.236
+   },
+   {
+    "utmos": 4.236,
+    "sim": 0.892,
+    "match": 1.0,
+    "hyp": "Premium begins at 1500 for up to 10 pages.",
+    "pauses": [],
+    "dur": 3.76,
+    "file": "vo/price-receipt_4b_2.wav",
+    "text": "Premium begins at fifteen hundred... for up to ten pages.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.236
+   }
+  ],
+  "pick": "vo/price-receipt_4b_1.wav",
+  "flag": "",
+  "alt": "vo/price-receipt_4a_2.wav"
+ },
+ "5": {
+  "cands": [
+   {
+    "utmos": 3.959,
+    "sim": 0.872,
+    "match": 1.0,
+    "hyp": "Every package includes some third hand care to start.",
+    "pauses": [],
+    "dur": 3.04,
+    "file": "vo/price-receipt_5a_1.wav",
+    "text": "Every package includes some Third Hand Care to start.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.059
+   },
+   {
+    "utmos": 3.978,
+    "sim": 0.865,
+    "match": 1.0,
+    "hyp": "Every package includes some third hand care to start.",
+    "pauses": [],
+    "dur": 3.12,
+    "file": "vo/price-receipt_5a_2.wav",
+    "text": "Every package includes some Third Hand Care to start.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.078
+   },
+   {
+    "utmos": 4.013,
+    "sim": 0.864,
+    "match": 1.0,
+    "hyp": "Every package comes with some third hand care to start.",
+    "pauses": [],
+    "dur": 2.88,
+    "file": "vo/price-receipt_5b_1.wav",
+    "text": "Every package comes with some Third Hand Care to start.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.013
+   },
+   {
+    "utmos": 4.069,
+    "sim": 0.86,
+    "match": 1.0,
+    "hyp": "Every package comes with some third hand care to start.",
+    "pauses": [],
+    "dur": 2.88,
+    "file": "vo/price-receipt_5b_2.wav",
+    "text": "Every package comes with some Third Hand Care to start.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.069
+   }
+  ],
+  "pick": "vo/price-receipt_5a_2.wav",
+  "flag": "close call",
+  "alt": "vo/price-receipt_5b_2.wav"
+ },
+ "6": {
+  "cands": [
+   {
+    "utmos": 3.947,
+    "sim": 0.828,
+    "match": 1.0,
+    "hyp": "Not sure which fits.",
+    "pauses": [],
+    "dur": 1.44,
+    "file": "vo/price-receipt_6a_1.wav",
+    "text": "Not sure which fits?",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.047
+   },
+   {
+    "utmos": 3.975,
+    "sim": 0.866,
+    "match": 1.0,
+    "hyp": "Not sure which fits.",
+    "pauses": [],
+    "dur": 1.52,
+    "file": "vo/price-receipt_6a_2.wav",
+    "text": "Not sure which fits?",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.075
+   }
+  ],
+  "pick": "vo/price-receipt_6a_2.wav",
+  "flag": "",
+  "alt": "vo/price-receipt_6a_1.wav"
+ },
+ "7": {
+  "cands": [
+   {
+    "utmos": 3.696,
+    "sim": 0.812,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.52,
+    "file": "vo/price-receipt_7a_1.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.7960000000000003
+   },
+   {
+    "utmos": 3.491,
+    "sim": 0.843,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.44,
+    "file": "vo/price-receipt_7a_2.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.591
+   }
+  ],
+  "pick": "vo/price-receipt_7a_1.wav",
+  "flag": "",
+  "alt": "vo/price-receipt_7a_2.wav"
+ }
+}

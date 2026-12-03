@@ -1,0 +1,335 @@
+{
+ "1": {
+  "cands": [
+   {
+    "utmos": 4.133,
+    "sim": 0.925,
+    "match": 0.882,
+    "hyp": "The slowest sight in the West, a customer needs a plumber, so she pulls up your sight.",
+    "pauses": [
+     0.46,
+     0.51
+    ],
+    "dur": 5.52,
+    "file": "vo/slowest-site_1a_1.wav",
+    "text": "The slowest site in the West... A customer needs a plumber, so she pulls up your site.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.233
+   },
+   {
+    "utmos": 4.134,
+    "sim": 0.937,
+    "match": 0.882,
+    "hyp": "The slowest sight in the West, a customer needs a plumber, so she pulls up your sight.",
+    "pauses": [
+     0.41,
+     0.43
+    ],
+    "dur": 5.36,
+    "file": "vo/slowest-site_1a_2.wav",
+    "text": "The slowest site in the West... A customer needs a plumber, so she pulls up your site.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.234
+   },
+   {
+    "utmos": 4.103,
+    "sim": 0.938,
+    "match": 0.882,
+    "hyp": "The slowest sight in the west, a customer needs a plumber, so she pulls up your sight.",
+    "pauses": [
+     0.44,
+     0.56
+    ],
+    "dur": 5.44,
+    "file": "vo/slowest-site_1b_1.wav",
+    "text": "The slowest site in the West. A customer needs a plumber, so she pulls up your site.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.103
+   }
+  ],
+  "pick": "vo/slowest-site_1a_2.wav",
+  "flag": "",
+  "alt": "vo/slowest-site_1b_1.wav"
+ },
+ "2": {
+  "cands": [
+   {
+    "utmos": 4.048,
+    "sim": 0.896,
+    "match": 1.0,
+    "hyp": "and it takes forever to load on her phone.",
+    "pauses": [],
+    "dur": 2.56,
+    "file": "vo/slowest-site_2a_1.wav",
+    "text": "And it takes forever... to load on her phone.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.148
+   },
+   {
+    "utmos": 3.864,
+    "sim": 0.894,
+    "match": 1.0,
+    "hyp": "and it takes forever to load on her phone.",
+    "pauses": [],
+    "dur": 2.64,
+    "file": "vo/slowest-site_2a_2.wav",
+    "text": "And it takes forever... to load on her phone.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.964
+   },
+   {
+    "utmos": 3.858,
+    "sim": 0.863,
+    "match": 1.0,
+    "hyp": "and it takes forever to load on her phone.",
+    "pauses": [],
+    "dur": 2.56,
+    "file": "vo/slowest-site_2b_1.wav",
+    "text": "And it takes forever to load on her phone.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.858
+   }
+  ],
+  "pick": "vo/slowest-site_2a_1.wav",
+  "flag": "",
+  "alt": "vo/slowest-site_2b_1.wav"
+ },
+ "3": {
+  "cands": [
+   {
+    "utmos": 3.879,
+    "sim": 0.876,
+    "match": 1.0,
+    "hyp": "When it finally loads, the text is tiny.",
+    "pauses": [],
+    "dur": 2.48,
+    "file": "vo/slowest-site_3a_1.wav",
+    "text": "When it finally loads... the text is tiny.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.979
+   },
+   {
+    "utmos": 4.16,
+    "sim": 0.9,
+    "match": 1.0,
+    "hyp": "When it finally loads, the text is tiny.",
+    "pauses": [],
+    "dur": 2.72,
+    "file": "vo/slowest-site_3a_2.wav",
+    "text": "When it finally loads... the text is tiny.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.26
+   },
+   {
+    "utmos": 4.14,
+    "sim": 0.875,
+    "match": 1.0,
+    "hyp": "When it finally loads, the text is tiny.",
+    "pauses": [],
+    "dur": 2.8,
+    "file": "vo/slowest-site_3b_1.wav",
+    "text": "When it finally loads, the text is tiny.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.14
+   }
+  ],
+  "pick": "vo/slowest-site_3a_2.wav",
+  "flag": "close call",
+  "alt": "vo/slowest-site_3b_1.wav"
+ },
+ "4": {
+  "cands": [
+   {
+    "utmos": 4.234,
+    "sim": 0.838,
+    "match": 1.0,
+    "hyp": "and the buttons are too small to tap.",
+    "pauses": [],
+    "dur": 2.56,
+    "file": "vo/slowest-site_4a_1.wav",
+    "text": "And the buttons are too small to tap.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.334
+   },
+   {
+    "utmos": 4.161,
+    "sim": 0.833,
+    "match": 1.0,
+    "hyp": "and the buttons are too small to tap.",
+    "pauses": [],
+    "dur": 2.32,
+    "file": "vo/slowest-site_4a_2.wav",
+    "text": "And the buttons are too small to tap.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.260999999999999
+   }
+  ],
+  "pick": "vo/slowest-site_4a_1.wav",
+  "flag": "",
+  "alt": "vo/slowest-site_4a_2.wav"
+ },
+ "5": {
+  "cands": [
+   {
+    "utmos": 3.809,
+    "sim": 0.884,
+    "match": 1.0,
+    "hyp": "So she called the next plumber in town.",
+    "pauses": [],
+    "dur": 2.32,
+    "file": "vo/slowest-site_5a_1.wav",
+    "text": "So she called the next plumber in town.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.9090000000000003
+   },
+   {
+    "utmos": 3.898,
+    "sim": 0.829,
+    "match": 1.0,
+    "hyp": "So she called the next plumber in town.",
+    "pauses": [],
+    "dur": 1.92,
+    "file": "vo/slowest-site_5a_2.wav",
+    "text": "So she called the next plumber in town.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.998
+   }
+  ],
+  "pick": "vo/slowest-site_5a_2.wav",
+  "flag": "",
+  "alt": "vo/slowest-site_5a_1.wav"
+ },
+ "6": {
+  "cands": [
+   {
+    "utmos": 3.949,
+    "sim": 0.876,
+    "match": 0.889,
+    "hyp": "The fix. A fast sight built for phones first.",
+    "pauses": [
+     0.56,
+     0.2
+    ],
+    "dur": 4.08,
+    "file": "vo/slowest-site_6a_1.wav",
+    "text": "The fix... a fast site built for phones first.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.0489999999999995
+   },
+   {
+    "utmos": 3.778,
+    "sim": 0.827,
+    "match": 0.778,
+    "hyp": "the fix a fast sight bill for phones first.",
+    "pauses": [
+     0.45
+    ],
+    "dur": 3.12,
+    "file": "vo/slowest-site_6a_2.wav",
+    "text": "The fix... a fast site built for phones first.",
+    "variant": "a",
+    "ok": false,
+    "rank": 3.878
+   },
+   {
+    "utmos": 3.79,
+    "sim": 0.921,
+    "match": 0.889,
+    "hyp": "the fix, a fast sight built for phones first.",
+    "pauses": [
+     0.27,
+     0.38
+    ],
+    "dur": 3.44,
+    "file": "vo/slowest-site_6b_1.wav",
+    "text": "The fix: a fast site, built for phones first.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.79
+   }
+  ],
+  "pick": "vo/slowest-site_6a_1.wav",
+  "flag": "",
+  "alt": "vo/slowest-site_6b_1.wav"
+ },
+ "7": {
+  "cands": [
+   {
+    "utmos": 3.614,
+    "sim": 0.848,
+    "match": 0.833,
+    "hyp": "Want the fastest sight in town?",
+    "pauses": [],
+    "dur": 1.52,
+    "file": "vo/slowest-site_7a_1.wav",
+    "text": "Want the fastest site in town?",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.714
+   },
+   {
+    "utmos": 3.593,
+    "sim": 0.817,
+    "match": 0.833,
+    "hyp": "Want the fastest sight in town?",
+    "pauses": [],
+    "dur": 1.76,
+    "file": "vo/slowest-site_7a_2.wav",
+    "text": "Want the fastest site in town?",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.693
+   }
+  ],
+  "pick": "vo/slowest-site_7a_1.wav",
+  "flag": "",
+  "alt": "vo/slowest-site_7a_2.wav"
+ },
+ "8": {
+  "cands": [
+   {
+    "utmos": 3.925,
+    "sim": 0.743,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.6,
+    "file": "vo/slowest-site_8a_1.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": false,
+    "rank": 4.0249999999999995
+   },
+   {
+    "utmos": 4.019,
+    "sim": 0.805,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.36,
+    "file": "vo/slowest-site_8a_2.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.119
+   }
+  ],
+  "pick": "vo/slowest-site_8a_2.wav",
+  "flag": "",
+  "alt": null
+ }
+}

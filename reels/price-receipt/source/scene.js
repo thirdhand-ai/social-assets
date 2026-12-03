@@ -64,3 +64,18 @@ const S = {
   },
 };
 window.draw = (n) => { g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); nsh(); S[n](); };
+
+window.CAPN = 999; window.CAPCOUNT = 0; window.HIDE0 = false;
+note = function (lines, top = 1390) {
+  const cnt = lines.reduce((a, l) => a + l.split('*').reduce((b, p) => b + p.split(' ').filter(t => t !== '').length, 0), 0); window.CAPCOUNT = cnt; window.CAPLINES = lines;
+  if (window.HIDE0 && window.CAPN === 0) return;
+  let size = 70; g.save(); g.font = `700 ${size}px "Courier Prime"`;
+  while (size > 46 && Math.max(...lines.map(l => g.measureText(l.replace(/\*/g, '')).width)) > 860) { size -= 2; g.font = `700 ${size}px "Courier Prime"`; }
+  const lh = size * 1.25, ws = lines.map(l => g.measureText(l.replace(/\*/g, '')).width), bw = Math.min(1000, Math.max(...ws) + 110), bh = lines.length * lh + 56, x0 = 540 - bw / 2;
+  sh(24, 12, 0.5); rr(x0, top, bw, bh, 14, '#0e1318'); nsh(); rr(x0 + 10, top + 10, bw - 20, bh - 20, 8, null, 'rgba(255,255,255,0.2)', 3);
+  g.textAlign = 'left'; let on = false, kk = 0;
+  lines.forEach((l, i) => { let x = 540 - ws[i] / 2; const by = top + 28 + size * 0.88 + i * lh;
+    l.split('*').forEach((p, k) => { if (k > 0) on = !on;
+      p.split(/( )/).forEach(tok => { if (tok !== '' && tok !== ' ') { kk++; if (kk <= window.CAPN) { g.fillStyle = on ? K.acc : '#fff'; g.fillText(tok, x, by); } } x += g.measureText(tok).width; }); }); });
+  g.restore();
+};

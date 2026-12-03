@@ -1,0 +1,373 @@
+{
+ "1": {
+  "cands": [
+   {
+    "utmos": 4.214,
+    "sim": 0.92,
+    "match": 1.0,
+    "hyp": "Today's forecast heavy missed calls all week with no relief in sight.",
+    "pauses": [],
+    "dur": 4.0,
+    "file": "vo/missed-call-forecast_1a_1.wav",
+    "text": "Today's forecast... heavy missed calls all week, with no relief in sight.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.314
+   },
+   {
+    "utmos": 4.268,
+    "sim": 0.898,
+    "match": 1.0,
+    "hyp": "Today's forecast heavy missed calls all week with no relief in sight.",
+    "pauses": [
+     0.25
+    ],
+    "dur": 4.16,
+    "file": "vo/missed-call-forecast_1a_2.wav",
+    "text": "Today's forecast... heavy missed calls all week, with no relief in sight.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.367999999999999
+   },
+   {
+    "utmos": 4.278,
+    "sim": 0.923,
+    "match": 1.0,
+    "hyp": "Today's forecast, heavy missed calls all week with no relief in sight.",
+    "pauses": [
+     0.43,
+     0.32
+    ],
+    "dur": 5.12,
+    "file": "vo/missed-call-forecast_1b_1.wav",
+    "text": "Today's forecast: heavy missed calls all week, with no relief in sight.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.278
+   }
+  ],
+  "pick": "vo/missed-call-forecast_1a_2.wav",
+  "flag": "",
+  "alt": "vo/missed-call-forecast_1b_1.wav"
+ },
+ "2": {
+  "cands": [
+   {
+    "utmos": 4.162,
+    "sim": 0.904,
+    "match": 1.0,
+    "hyp": "calls pour in after hours, while the shop is closed.",
+    "pauses": [
+     0.39
+    ],
+    "dur": 3.92,
+    "file": "vo/missed-call-forecast_2a_1.wav",
+    "text": "Calls pour in after hours... while the shop is closed.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.262
+   },
+   {
+    "utmos": 3.834,
+    "sim": 0.885,
+    "match": 1.0,
+    "hyp": "calls pour in after hours while the shop is closed.",
+    "pauses": [
+     0.46,
+     0.54
+    ],
+    "dur": 4.56,
+    "file": "vo/missed-call-forecast_2a_2.wav",
+    "text": "Calls pour in after hours... while the shop is closed.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.934
+   },
+   {
+    "utmos": 3.853,
+    "sim": 0.872,
+    "match": 0.9,
+    "hyp": "calls poor in after hours while the shop is closed.",
+    "pauses": [
+     0.41
+    ],
+    "dur": 3.68,
+    "file": "vo/missed-call-forecast_2b_1.wav",
+    "text": "Calls pour in after hours, while the shop is closed.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.853
+   }
+  ],
+  "pick": "vo/missed-call-forecast_2a_1.wav",
+  "flag": "",
+  "alt": "vo/missed-call-forecast_2b_1.wav"
+ },
+ "3": {
+  "cands": [
+   {
+    "utmos": 4.065,
+    "sim": 0.894,
+    "match": 1.0,
+    "hyp": "and they hit mid job when your hands are full.",
+    "pauses": [],
+    "dur": 2.8,
+    "file": "vo/missed-call-forecast_3a_1.wav",
+    "text": "And they hit mid-job... when your hands are full.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.165
+   },
+   {
+    "utmos": 3.93,
+    "sim": 0.865,
+    "match": 1.0,
+    "hyp": "and they hit mid job when your hands are full.",
+    "pauses": [
+     0.29
+    ],
+    "dur": 3.2,
+    "file": "vo/missed-call-forecast_3a_2.wav",
+    "text": "And they hit mid-job... when your hands are full.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.03
+   },
+   {
+    "utmos": 4.034,
+    "sim": 0.905,
+    "match": 1.0,
+    "hyp": "and they hit mid job when your hands are full.",
+    "pauses": [
+     0.28
+    ],
+    "dur": 2.64,
+    "file": "vo/missed-call-forecast_3b_1.wav",
+    "text": "And they hit mid-job, when your hands are full.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.034
+   }
+  ],
+  "pick": "vo/missed-call-forecast_3a_1.wav",
+  "flag": "close call",
+  "alt": "vo/missed-call-forecast_3b_1.wav"
+ },
+ "4": {
+  "cands": [
+   {
+    "utmos": 4.002,
+    "sim": 0.869,
+    "match": 0.875,
+    "hyp": "Nobody picks up. So the collar hangs up.",
+    "pauses": [
+     0.64
+    ],
+    "dur": 2.8,
+    "file": "vo/missed-call-forecast_4a_1.wav",
+    "text": "Nobody picks up... so the caller hangs up.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.101999999999999
+   },
+   {
+    "utmos": 4.052,
+    "sim": 0.894,
+    "match": 1.0,
+    "hyp": "Nobody picks up, so the caller hangs up.",
+    "pauses": [
+     0.23
+    ],
+    "dur": 2.96,
+    "file": "vo/missed-call-forecast_4a_2.wav",
+    "text": "Nobody picks up... so the caller hangs up.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.151999999999999
+   },
+   {
+    "utmos": 4.163,
+    "sim": 0.877,
+    "match": 1.0,
+    "hyp": "Nobody picks up, so the caller hangs up.",
+    "pauses": [
+     0.36
+    ],
+    "dur": 2.96,
+    "file": "vo/missed-call-forecast_4b_1.wav",
+    "text": "Nobody picks up, so the caller hangs up.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.163
+   }
+  ],
+  "pick": "vo/missed-call-forecast_4b_1.wav",
+  "flag": "close call",
+  "alt": "vo/missed-call-forecast_4a_2.wav"
+ },
+ "5": {
+  "cands": [
+   {
+    "utmos": 3.833,
+    "sim": 0.898,
+    "match": 1.0,
+    "hyp": "So they call someone else and book with them.",
+    "pauses": [],
+    "dur": 2.48,
+    "file": "vo/missed-call-forecast_5a_1.wav",
+    "text": "So they call someone else... and book with them.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.9330000000000003
+   },
+   {
+    "utmos": 3.982,
+    "sim": 0.877,
+    "match": 1.0,
+    "hyp": "so they call someone else and book with them.",
+    "pauses": [],
+    "dur": 2.48,
+    "file": "vo/missed-call-forecast_5a_2.wav",
+    "text": "So they call someone else... and book with them.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.082
+   },
+   {
+    "utmos": 4.025,
+    "sim": 0.879,
+    "match": 1.0,
+    "hyp": "So they call someone else and book with them.",
+    "pauses": [],
+    "dur": 2.56,
+    "file": "vo/missed-call-forecast_5b_1.wav",
+    "text": "So they call someone else, and book with them.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.025
+   }
+  ],
+  "pick": "vo/missed-call-forecast_5a_2.wav",
+  "flag": "close call",
+  "alt": "vo/missed-call-forecast_5b_1.wav"
+ },
+ "6": {
+  "cands": [
+   {
+    "utmos": 4.057,
+    "sim": 0.902,
+    "match": 1.0,
+    "hyp": "The fix every missed call gets an instant text back so the conversation keeps going.",
+    "pauses": [
+     0.49
+    ],
+    "dur": 5.6,
+    "file": "vo/missed-call-forecast_6a_1.wav",
+    "text": "The fix... every missed call gets an instant text back, so the conversation keeps going.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.157
+   },
+   {
+    "utmos": 4.088,
+    "sim": 0.893,
+    "match": 1.0,
+    "hyp": "The fix, every missed call gets an instant text back,  so the conversation keeps going.",
+    "pauses": [
+     0.47
+    ],
+    "dur": 5.76,
+    "file": "vo/missed-call-forecast_6a_2.wav",
+    "text": "The fix... every missed call gets an instant text back, so the conversation keeps going.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.188
+   },
+   {
+    "utmos": 4.24,
+    "sim": 0.925,
+    "match": 0.933,
+    "hyp": "the fix. Every miss call gets an instant text back so the conversation keeps going.",
+    "pauses": [
+     0.51,
+     0.66
+    ],
+    "dur": 6.56,
+    "file": "vo/missed-call-forecast_6b_1.wav",
+    "text": "The fix: every missed call gets an instant text back, so the conversation keeps going.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.24
+   }
+  ],
+  "pick": "vo/missed-call-forecast_6b_1.wav",
+  "flag": "close call",
+  "alt": "vo/missed-call-forecast_6a_2.wav"
+ },
+ "7": {
+  "cands": [
+   {
+    "utmos": 4.212,
+    "sim": 0.857,
+    "match": 0.875,
+    "hyp": "Want to turn missed calls into book jobs?",
+    "pauses": [],
+    "dur": 2.64,
+    "file": "vo/missed-call-forecast_7a_1.wav",
+    "text": "Want to turn missed calls into booked jobs?",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.311999999999999
+   },
+   {
+    "utmos": 4.162,
+    "sim": 0.883,
+    "match": 0.875,
+    "hyp": "want to turn missed calls into book jobs.",
+    "pauses": [],
+    "dur": 2.64,
+    "file": "vo/missed-call-forecast_7a_2.wav",
+    "text": "Want to turn missed calls into booked jobs?",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.262
+   }
+  ],
+  "pick": "vo/missed-call-forecast_7a_1.wav",
+  "flag": "",
+  "alt": "vo/missed-call-forecast_7a_2.wav"
+ },
+ "8": {
+  "cands": [
+   {
+    "utmos": 3.851,
+    "sim": 0.805,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.12,
+    "file": "vo/missed-call-forecast_8a_1.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.951
+   },
+   {
+    "utmos": 3.435,
+    "sim": 0.791,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.28,
+    "file": "vo/missed-call-forecast_8a_2.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.535
+   }
+  ],
+  "pick": "vo/missed-call-forecast_8a_1.wav",
+  "flag": "",
+  "alt": "vo/missed-call-forecast_8a_2.wav"
+ }
+}

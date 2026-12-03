@@ -1,0 +1,331 @@
+{
+ "1": {
+  "cands": [
+   {
+    "utmos": 4.067,
+    "sim": 0.883,
+    "match": 1.0,
+    "hyp": "Want a new website, but not sure what to send?",
+    "pauses": [],
+    "dur": 2.56,
+    "file": "vo/recipe-card_1a_1.wav",
+    "text": "Want a new website... but not sure what to send?",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.167
+   },
+   {
+    "utmos": 3.981,
+    "sim": 0.863,
+    "match": 1.0,
+    "hyp": "Want a new website, but not sure what to send.",
+    "pauses": [],
+    "dur": 3.12,
+    "file": "vo/recipe-card_1a_2.wav",
+    "text": "Want a new website... but not sure what to send?",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.0809999999999995
+   },
+   {
+    "utmos": 3.928,
+    "sim": 0.88,
+    "match": 1.0,
+    "hyp": "Want a new website, but not sure what to send?",
+    "pauses": [],
+    "dur": 2.88,
+    "file": "vo/recipe-card_1b_1.wav",
+    "text": "Want a new website, but not sure what to send?",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.928
+   },
+   {
+    "utmos": 4.015,
+    "sim": 0.876,
+    "match": 1.0,
+    "hyp": "Want a new website, but not sure what to send?",
+    "pauses": [],
+    "dur": 2.64,
+    "file": "vo/recipe-card_1b_2.wav",
+    "text": "Want a new website, but not sure what to send?",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.015
+   }
+  ],
+  "pick": "vo/recipe-card_1a_1.wav",
+  "flag": "",
+  "alt": "vo/recipe-card_1b_2.wav"
+ },
+ "2": {
+  "cands": [
+   {
+    "utmos": 4.186,
+    "sim": 0.914,
+    "match": 1.0,
+    "hyp": "ingredient one, photos of your work, your space, or your team.",
+    "pauses": [
+     0.56
+    ],
+    "dur": 4.4,
+    "file": "vo/recipe-card_2a_1.wav",
+    "text": "Ingredient one... Photos of your work, your space, or your team.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.286
+   },
+   {
+    "utmos": 4.162,
+    "sim": 0.888,
+    "match": 1.0,
+    "hyp": "ingredient one photos of your work your space or your team",
+    "pauses": [
+     0.69,
+     0.42
+    ],
+    "dur": 4.96,
+    "file": "vo/recipe-card_2a_2.wav",
+    "text": "Ingredient one... Photos of your work, your space, or your team.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.262
+   },
+   {
+    "utmos": 4.18,
+    "sim": 0.914,
+    "match": 0.957,
+    "hyp": "In ingredient one, photos of your work, your space, or your team.",
+    "pauses": [
+     0.58,
+     0.42,
+     0.23
+    ],
+    "dur": 4.88,
+    "file": "vo/recipe-card_2b_1.wav",
+    "text": "Ingredient one. Photos of your work, your space, or your team.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.18
+   }
+  ],
+  "pick": "vo/recipe-card_2a_1.wav",
+  "flag": "",
+  "alt": "vo/recipe-card_2b_1.wav"
+ },
+ "3": {
+  "cands": [
+   {
+    "utmos": 4.221,
+    "sim": 0.914,
+    "match": 0.9,
+    "hyp": "ingredient to your services and prices if you share them.",
+    "pauses": [
+     0.66,
+     0.44
+    ],
+    "dur": 4.24,
+    "file": "vo/recipe-card_3a_1.wav",
+    "text": "Ingredient two... Your services, and prices if you share them.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.321
+   },
+   {
+    "utmos": 4.081,
+    "sim": 0.932,
+    "match": 0.9,
+    "hyp": "ingredient too, your services and prices if you share them.",
+    "pauses": [
+     0.55,
+     0.39,
+     0.24
+    ],
+    "dur": 4.8,
+    "file": "vo/recipe-card_3a_2.wav",
+    "text": "Ingredient two... Your services, and prices if you share them.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.181
+   },
+   {
+    "utmos": 4.08,
+    "sim": 0.867,
+    "match": 0.9,
+    "hyp": "ingredient too, your services and prices if you share them.",
+    "pauses": [
+     0.4
+    ],
+    "dur": 4.0,
+    "file": "vo/recipe-card_3b_1.wav",
+    "text": "Ingredient two. Your services, and prices, if you share them.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.08
+   }
+  ],
+  "pick": "vo/recipe-card_3a_1.wav",
+  "flag": "",
+  "alt": "vo/recipe-card_3b_1.wav"
+ },
+ "4": {
+  "cands": [
+   {
+    "utmos": 3.84,
+    "sim": 0.908,
+    "match": 1.0,
+    "hyp": "ingredient three hours, phone, email, and the area you cover.",
+    "pauses": [
+     0.62,
+     0.3
+    ],
+    "dur": 5.52,
+    "file": "vo/recipe-card_4a_1.wav",
+    "text": "Ingredient three... Hours, phone, email, and the area you cover.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.94
+   },
+   {
+    "utmos": 3.847,
+    "sim": 0.925,
+    "match": 0.9,
+    "hyp": "ingredient three hours phone email in the area you cover",
+    "pauses": [
+     0.36,
+     0.53,
+     0.57
+    ],
+    "dur": 5.52,
+    "file": "vo/recipe-card_4a_2.wav",
+    "text": "Ingredient three... Hours, phone, email, and the area you cover.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.947
+   },
+   {
+    "utmos": 3.973,
+    "sim": 0.921,
+    "match": 0.957,
+    "hyp": "In ingredient three, your hours, phone, email, and the area you cover.",
+    "pauses": [
+     0.56,
+     0.22,
+     0.23
+    ],
+    "dur": 4.72,
+    "file": "vo/recipe-card_4b_1.wav",
+    "text": "Ingredient three. Your hours, phone, email, and the area you cover.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.973
+   }
+  ],
+  "pick": "vo/recipe-card_4b_1.wav",
+  "flag": "close call",
+  "alt": "vo/recipe-card_4a_2.wav"
+ },
+ "5": {
+  "cands": [
+   {
+    "utmos": 4.107,
+    "sim": 0.904,
+    "match": 0.9,
+    "hyp": "ingredient for your logo and colors if you have them.",
+    "pauses": [
+     0.61
+    ],
+    "dur": 3.68,
+    "file": "vo/recipe-card_5a_1.wav",
+    "text": "Ingredient four... Your logo and colors, if you have them.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.207
+   },
+   {
+    "utmos": 4.151,
+    "sim": 0.888,
+    "match": 0.9,
+    "hyp": "ingredient for your logo and colors if you have them.",
+    "pauses": [
+     0.59
+    ],
+    "dur": 3.68,
+    "file": "vo/recipe-card_5a_2.wav",
+    "text": "Ingredient four... Your logo and colors, if you have them.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.2509999999999994
+   }
+  ],
+  "pick": "vo/recipe-card_5a_2.wav",
+  "flag": "",
+  "alt": "vo/recipe-card_5a_1.wav"
+ },
+ "6": {
+  "cands": [
+   {
+    "utmos": 3.951,
+    "sim": 0.867,
+    "match": 1.0,
+    "hyp": "No need for perfect.",
+    "pauses": [],
+    "dur": 1.44,
+    "file": "vo/recipe-card_6a_1.wav",
+    "text": "No need for perfect.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.051
+   },
+   {
+    "utmos": 4.161,
+    "sim": 0.87,
+    "match": 1.0,
+    "hyp": "No need for perfect.",
+    "pauses": [],
+    "dur": 1.68,
+    "file": "vo/recipe-card_6a_2.wav",
+    "text": "No need for perfect.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.260999999999999
+   }
+  ],
+  "pick": "vo/recipe-card_6a_2.wav",
+  "flag": "",
+  "alt": "vo/recipe-card_6a_1.wav"
+ },
+ "7": {
+  "cands": [
+   {
+    "utmos": 4.116,
+    "sim": 0.806,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.36,
+    "file": "vo/recipe-card_7a_1.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.215999999999999
+   },
+   {
+    "utmos": 3.862,
+    "sim": 0.83,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.52,
+    "file": "vo/recipe-card_7a_2.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.962
+   }
+  ],
+  "pick": "vo/recipe-card_7a_1.wav",
+  "flag": "",
+  "alt": "vo/recipe-card_7a_2.wav"
+ }
+}

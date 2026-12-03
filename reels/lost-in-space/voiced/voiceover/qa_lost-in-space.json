@@ -1,0 +1,353 @@
+{
+ "1": {
+  "cands": [
+   {
+    "utmos": 4.078,
+    "sim": 0.903,
+    "match": 1.0,
+    "hyp": "Is anyone out there a customer just filled out your contact form?",
+    "pauses": [],
+    "dur": 3.92,
+    "file": "vo/lost-in-space_1a_1.wav",
+    "text": "Is anyone out there?... A customer just filled out your contact form.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.178
+   },
+   {
+    "utmos": 3.713,
+    "sim": 0.908,
+    "match": 1.0,
+    "hyp": "is anyone out there?  A customer just filled out your contact form.",
+    "pauses": [],
+    "dur": 4.16,
+    "file": "vo/lost-in-space_1a_2.wav",
+    "text": "Is anyone out there?... A customer just filled out your contact form.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.813
+   },
+   {
+    "utmos": 3.746,
+    "sim": 0.906,
+    "match": 1.0,
+    "hyp": "Is anyone out there, a customer just filled out your contact form?",
+    "pauses": [],
+    "dur": 3.68,
+    "file": "vo/lost-in-space_1b_1.wav",
+    "text": "Is anyone out there? A customer just filled out your contact form.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.746
+   }
+  ],
+  "pick": "vo/lost-in-space_1a_1.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_1b_1.wav"
+ },
+ "2": {
+  "cands": [
+   {
+    "utmos": 4.006,
+    "sim": 0.881,
+    "match": 1.0,
+    "hyp": "She hits send and her message launches into space.",
+    "pauses": [],
+    "dur": 3.68,
+    "file": "vo/lost-in-space_2a_1.wav",
+    "text": "She hits send... and her message launches into space.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.106
+   },
+   {
+    "utmos": 3.945,
+    "sim": 0.881,
+    "match": 0.667,
+    "hyp": "she had sent in her message launches into space.",
+    "pauses": [
+     0.23
+    ],
+    "dur": 3.12,
+    "file": "vo/lost-in-space_2a_2.wav",
+    "text": "She hits send... and her message launches into space.",
+    "variant": "a",
+    "ok": false,
+    "rank": 4.045
+   },
+   {
+    "utmos": 3.898,
+    "sim": 0.882,
+    "match": 1.0,
+    "hyp": "She hits send and her message launches into space.",
+    "pauses": [],
+    "dur": 3.04,
+    "file": "vo/lost-in-space_2b_1.wav",
+    "text": "She hits send, and her message launches into space.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.898
+   }
+  ],
+  "pick": "vo/lost-in-space_2a_1.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_2b_1.wav"
+ },
+ "3": {
+  "cands": [
+   {
+    "utmos": 4.211,
+    "sim": 0.838,
+    "match": 1.0,
+    "hyp": "No reply. Not that night, not the next morning.",
+    "pauses": [
+     0.57,
+     0.28
+    ],
+    "dur": 4.0,
+    "file": "vo/lost-in-space_3a_1.wav",
+    "text": "No reply... Not that night. Not the next morning.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.311
+   },
+   {
+    "utmos": 3.972,
+    "sim": 0.828,
+    "match": 1.0,
+    "hyp": "No reply, not that night, not the next morning.",
+    "pauses": [
+     0.49,
+     0.42
+    ],
+    "dur": 3.12,
+    "file": "vo/lost-in-space_3a_2.wav",
+    "text": "No reply... Not that night. Not the next morning.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.072
+   },
+   {
+    "utmos": 4.0,
+    "sim": 0.865,
+    "match": 1.0,
+    "hyp": "No reply, not that night. Not the next morning.",
+    "pauses": [
+     0.4,
+     0.54
+    ],
+    "dur": 4.0,
+    "file": "vo/lost-in-space_3b_1.wav",
+    "text": "No reply. Not that night. Not the next morning.",
+    "variant": "b",
+    "ok": true,
+    "rank": 4.0
+   }
+  ],
+  "pick": "vo/lost-in-space_3a_1.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_3b_1.wav"
+ },
+ "4": {
+  "cands": [
+   {
+    "utmos": 3.786,
+    "sim": 0.899,
+    "match": 1.0,
+    "hyp": "Turns out it landed in an inbox nobody was checking.",
+    "pauses": [
+     0.21
+    ],
+    "dur": 3.52,
+    "file": "vo/lost-in-space_4a_1.wav",
+    "text": "Turns out... it landed in an inbox nobody was checking.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.886
+   },
+   {
+    "utmos": 3.865,
+    "sim": 0.913,
+    "match": 0.952,
+    "hyp": "Turns out it landed in an inbox and nobody was checking.",
+    "pauses": [],
+    "dur": 3.28,
+    "file": "vo/lost-in-space_4a_2.wav",
+    "text": "Turns out... it landed in an inbox nobody was checking.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.9650000000000003
+   },
+   {
+    "utmos": 3.589,
+    "sim": 0.835,
+    "match": 1.0,
+    "hyp": "Turns out it landed in an inbox nobody was checking.",
+    "pauses": [],
+    "dur": 2.64,
+    "file": "vo/lost-in-space_4b_1.wav",
+    "text": "Turns out it landed in an inbox nobody was checking.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.589
+   }
+  ],
+  "pick": "vo/lost-in-space_4a_2.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_4b_1.wav"
+ },
+ "5": {
+  "cands": [
+   {
+    "utmos": 4.101,
+    "sim": 0.865,
+    "match": 1.0,
+    "hyp": "So she went with the company that answered first.",
+    "pauses": [],
+    "dur": 2.72,
+    "file": "vo/lost-in-space_5a_1.wav",
+    "text": "So she went with the company that answered first.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.201
+   },
+   {
+    "utmos": 3.877,
+    "sim": 0.881,
+    "match": 1.0,
+    "hyp": "So she went with the company that answered first.",
+    "pauses": [],
+    "dur": 2.88,
+    "file": "vo/lost-in-space_5a_2.wav",
+    "text": "So she went with the company that answered first.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.977
+   }
+  ],
+  "pick": "vo/lost-in-space_5a_1.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_5a_2.wav"
+ },
+ "6": {
+  "cands": [
+   {
+    "utmos": 4.033,
+    "sim": 0.902,
+    "match": 1.0,
+    "hyp": "the fix, an instant reply for her, and a text alert for you.",
+    "pauses": [
+     0.48,
+     0.4
+    ],
+    "dur": 4.96,
+    "file": "vo/lost-in-space_6a_1.wav",
+    "text": "The fix... an instant reply for her, and a text alert for you.",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.133
+   },
+   {
+    "utmos": 3.871,
+    "sim": 0.88,
+    "match": 1.0,
+    "hyp": "The fix, an instant reply for her, and a text alert for you.",
+    "pauses": [
+     0.51
+    ],
+    "dur": 4.48,
+    "file": "vo/lost-in-space_6a_2.wav",
+    "text": "The fix... an instant reply for her, and a text alert for you.",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.971
+   },
+   {
+    "utmos": 3.811,
+    "sim": 0.88,
+    "match": 1.0,
+    "hyp": "the fix, an instant reply for her, and a text alert for you.",
+    "pauses": [
+     0.57,
+     0.52,
+     0.33
+    ],
+    "dur": 4.32,
+    "file": "vo/lost-in-space_6b_1.wav",
+    "text": "The fix: an instant reply for her, and a text alert for you.",
+    "variant": "b",
+    "ok": true,
+    "rank": 3.811
+   }
+  ],
+  "pick": "vo/lost-in-space_6a_1.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_6b_1.wav"
+ },
+ "7": {
+  "cands": [
+   {
+    "utmos": 3.814,
+    "sim": 0.846,
+    "match": 1.0,
+    "hyp": "want every message to land.",
+    "pauses": [],
+    "dur": 2.0,
+    "file": "vo/lost-in-space_7a_1.wav",
+    "text": "Want every message to land?",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.914
+   },
+   {
+    "utmos": 3.906,
+    "sim": 0.869,
+    "match": 1.0,
+    "hyp": "want every message to land.",
+    "pauses": [],
+    "dur": 1.6,
+    "file": "vo/lost-in-space_7a_2.wav",
+    "text": "Want every message to land?",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.006
+   }
+  ],
+  "pick": "vo/lost-in-space_7a_2.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_7a_1.wav"
+ },
+ "8": {
+  "cands": [
+   {
+    "utmos": 3.791,
+    "sim": 0.848,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.44,
+    "file": "vo/lost-in-space_8a_1.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 3.891
+   },
+   {
+    "utmos": 4.098,
+    "sim": 0.794,
+    "match": 1.0,
+    "hyp": "Send me a DM.",
+    "pauses": [],
+    "dur": 1.36,
+    "file": "vo/lost-in-space_8a_2.wav",
+    "text": "Send me a DM!",
+    "variant": "a",
+    "ok": true,
+    "rank": 4.1979999999999995
+   }
+  ],
+  "pick": "vo/lost-in-space_8a_2.wav",
+  "flag": "",
+  "alt": "vo/lost-in-space_8a_1.wav"
+ }
+}

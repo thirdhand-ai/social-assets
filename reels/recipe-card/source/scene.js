@@ -135,3 +135,20 @@ const S = {
   },
 };
 window.draw = (n) => { g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); nsh(); S[n](); };
+
+window.CAPN = 999; window.CAPCOUNT = 0; window.HIDE0 = false;
+note = function (lines, top = 1370) {
+  const cnt = lines.reduce((a, l) => a + l.split('*').reduce((b, p) => b + p.split(' ').filter(t => t !== '').length, 0), 0); window.CAPCOUNT = cnt; window.CAPLINES = lines;
+  if (window.HIDE0 && window.CAPN === 0) return;
+  let size = 76; g.save(); g.font = `800 ${size}px "Playfair Display"`; while (size > 50 && Math.max(...lines.map(l => g.measureText(l.replace(/\*/g, '')).width)) > 840) { size -= 2; g.font = `800 ${size}px "Playfair Display"`; } const lh = size * 1.21;
+  const ws = lines.map(l => g.measureText(l.replace(/\*/g, '')).width), bw = Math.min(1000, Math.max(...ws) + 120), bh = lines.length * lh + 70, x0 = 540 - bw / 2;
+  sh(30, 14, 0.38); g.translate(540, top + bh / 2); g.rotate(-0.012); g.translate(-540, -(top + bh / 2));
+  rr(x0, top, bw, bh, 12, '#fffdf3'); nsh();
+  g.fillStyle = K.tape; [[x0 + 30, top - 18, -0.35], [x0 + bw - 30, top - 18, 0.35]].forEach(([tx, ty, r]) => { g.save(); g.translate(tx, ty); g.rotate(r); g.fillRect(-60, -20, 120, 40); g.restore(); });
+  g.textAlign = 'left'; g.font = `800 ${size}px "Playfair Display"`; let on = false, kk = 0;
+  lines.forEach((l, i) => { let x = 540 - ws[i] / 2; const by = top + 90 + i * lh;
+    l.split('*').forEach((p, k) => { if (k > 0) on = !on; const sx = x; let vis = 0;
+      p.split(/( )/).forEach(tok => { if (tok !== '' && tok !== ' ') { kk++; if (kk <= window.CAPN) { g.fillStyle = on ? K.red : K.ink; g.fillText(tok, x, by); vis = x + g.measureText(tok).width - sx; } } x += g.measureText(tok).width; });
+      if (on && vis > 0) { g.strokeStyle = K.red; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(sx, by + 14); g.quadraticCurveTo(sx + vis / 2, by + 22, sx + vis, by + 12); g.stroke(); } }); });
+  g.restore();
+};
