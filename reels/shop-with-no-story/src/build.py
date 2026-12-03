@@ -437,9 +437,12 @@ def scene2(lt, t):
     hx, hy = 760, 1030
     c += f'<path d="M{hx-50},{hy-40} H{hx+50} L{hx+30},{hy-14} H{hx-30} Z" fill="#5E6470" stroke="{INK}" stroke-width="4"/><rect x="{hx-18}" y="{hy-14}" width="36" height="34" fill="#5E6470" stroke="{INK}" stroke-width="4"/>'
     c += boot(hx, hy - 40, 0.55, '#8A5A34')
-    a = -30 + 30 * abs(math.sin(t * 4))
-    c += (f'<g transform="translate({hx+44},{hy-120}) rotate({a:.1f})"><rect x="-4" y="0" width="8" height="70" rx="3" fill="#7A5230"/>'
-          f'<rect x="-22" y="-12" width="44" height="18" rx="4" fill="#5E6470" stroke="{INK}" stroke-width="3"/></g>')
+    # hammer leans against the left side of the anvil (static, not held)
+    bx_, by_ = hx - 104, hy + 22; tx_, ty_ = hx - 60, hy - 36
+    ang = math.degrees(math.atan2(ty_ - by_, tx_ - bx_))
+    c += (f'<line x1="{bx_}" y1="{by_}" x2="{tx_}" y2="{ty_}" stroke="{INK}" stroke-width="13" stroke-linecap="round"/>'
+          f'<line x1="{bx_}" y1="{by_}" x2="{tx_}" y2="{ty_}" stroke="#7A5230" stroke-width="8" stroke-linecap="round"/>'
+          f'<g transform="translate({tx_},{ty_}) rotate({ang:.1f})"><rect x="-4" y="-22" width="22" height="44" rx="4" fill="#5E6470" stroke="{INK}" stroke-width="3"/></g>')
     c += figure(850, 1092, 0.58, COBBLER, 'wave', t, 'happy')
     g = [vignette(c, GREEN), caption('Once upon a time, a cobbler fixed shoes for the *whole town*.', lt, GREEN)]
     return ''.join(g)
