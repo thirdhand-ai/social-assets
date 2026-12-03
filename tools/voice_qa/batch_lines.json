@@ -332,5 +332,279 @@
     2
    ]
   ]
+ },
+ "one-page-per-service": {
+  "1": [
+   [
+    "Your Services page might be hiding half your business.",
+    1
+   ]
+  ],
+  "2": [
+   [
+    "Here's Marco's electrical site... every job, crammed into one paragraph.",
+    1
+   ],
+   [
+    "Here's Marco's electrical site. Every job, crammed into one paragraph.",
+    1
+   ]
+  ],
+  "3": [
+   [
+    "Someone needs an EV charger. They hit a wall of text, and they're gone.",
+    1
+   ]
+  ],
+  "4": [
+   [
+    "So redraw it. Give each main service its own page.",
+    1
+   ]
+  ],
+  "5": [
+   [
+    "Say what the job is, the area you cover, and show real photos of that work.",
+    1
+   ]
+  ],
+  "6": [
+   [
+    "Add a typical timeline, then one clear button to get a quote.",
+    1
+   ]
+  ],
+  "7": [
+   [
+    "Want a page for every service you offer?",
+    1
+   ]
+  ],
+  "8": [
+   [
+    "Send me a DM!",
+    1
+   ]
+  ]
+ },
+ "gift-cards": {
+  "1": [
+   [
+    "It's 11 PM... can someone still buy a gift from you?",
+    1
+   ],
+   [
+    "It's 11 PM. Can someone still buy a gift from you?",
+    1
+   ]
+  ],
+  "2": [
+   [
+    "Jordan still needs a gift for Sam.",
+    1
+   ]
+  ],
+  "3": [
+   [
+    "Sam loves escape rooms... but gift cards are front desk only.",
+    1
+   ],
+   [
+    "Sam loves escape rooms. But gift cards are front desk only.",
+    1
+   ]
+  ],
+  "4": [
+   [
+    "Add a Gift cards button to your site and bio.",
+    1
+   ]
+  ],
+  "5": [
+   [
+    "Pick an amount, add a note, pay.",
+    1
+   ]
+  ],
+  "6": [
+   [
+    "Emailed in seconds, with a printable copy.",
+    1
+   ]
+  ],
+  "7": [
+   [
+    "Want gift cards on your site before the rush?",
+    1
+   ]
+  ],
+  "8": [
+   [
+    "Send me a DM!",
+    1
+   ]
+  ]
+ },
+ "pay-link": {
+  "1": [
+   [
+    "Still chasing payments?",
+    1
+   ]
+  ],
+  "2": [
+   [
+    "Meet Maya. She teaches piano, and her invoices live on paper.",
+    1
+   ]
+  ],
+  "3": [
+   [
+    "I'll bring a check next week... three weeks later, still waiting.",
+    1
+   ],
+   [
+    "I'll bring a check next week. Three weeks later, still waiting.",
+    1
+   ]
+  ],
+  "4": [
+   [
+    "So Sunday night turns into chasing payments.",
+    1
+   ]
+  ],
+  "5": [
+   [
+    "The fix... text the invoice with a Pay now link. One tap, and it's paid.",
+    1
+   ],
+   [
+    "The fix: text the invoice with a Pay now link. One tap, and it's paid.",
+    1
+   ]
+  ],
+  "6": [
+   [
+    "Forgot to pay? A friendly reminder goes out on its own, and your books update too.",
+    1
+   ]
+  ],
+  "7": [
+   [
+    "Want to get paid in a tap?",
+    1
+   ]
+  ],
+  "8": [
+   [
+    "Send me a DM!",
+    1
+   ]
+  ]
+ },
+ "shop-with-no-story": {
+  "1": [
+   [
+    "Ever wonder why folks pick the other shop?",
+    1
+   ]
+  ],
+  "2": [
+   [
+    "Once upon a time, a cobbler fixed shoes for the whole town.",
+    1
+   ]
+  ],
+  "3": [
+   [
+    "But his website's About page just said: We are a business. Contact us.",
+    1
+   ]
+  ],
+  "4": [
+   [
+    "Down the lane, another About page had a face and a why.",
+    1
+   ]
+  ],
+  "5": [
+   [
+    "So folks walked right past him, and went with the shop they felt they knew.",
+    1
+   ]
+  ],
+  "6": [
+   [
+    "So he told his story. His face, his why, his years in town. And folks came to him.",
+    1
+   ]
+  ],
+  "7": [
+   [
+    "The moral? People choose people they feel they know. You bring the story, I'll build the page.",
+    1
+   ]
+  ],
+  "8": [
+   [
+    "Send me a DM!",
+    1
+   ]
+  ]
+ },
+ "speak-customer": {
+  "1": [
+   [
+    "Does your website speak customer? Here's a quick fix.",
+    1
+   ]
+  ],
+  "2": [
+   [
+    "June's faucet is dripping. She searches fix leaky faucet.",
+    2
+   ]
+  ],
+  "3": [
+   [
+    "Pat's site says comprehensive solutions.",
+    1
+   ]
+  ],
+  "4": [
+   [
+    "No faucets, no leaks. So she clicks back.",
+    1
+   ]
+  ],
+  "5": [
+   [
+    "The fix: say it the way customers ask. Name the problems you solve, use the words people Google, and keep it short.",
+    2
+   ]
+  ],
+  "6": [
+   [
+    "Quick test: read it out loud. Would a customer say that?",
+    1
+   ]
+  ],
+  "7": [
+   [
+    "Want a site that speaks customer?",
+    2
+   ],
+   [
+    "Want a website that speaks customer?",
+    1
+   ]
+  ],
+  "8": [
+   [
+    "Send me a DM!",
+    1
+   ]
+  ]
  }
 }

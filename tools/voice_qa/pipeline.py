@@ -4,7 +4,7 @@ from faster_whisper import WhisperModel
 R = json.load(open("batch_lines.json"))
 SCENEMAP = {"recipe-card": {"1":1,"2":2,"3":3,"4":4,"5":5,"6":6,"7":6},
             "price-receipt": {"1":1,"2":2,"3":3,"4":4,"5":5,"6":6,"7":6}}
-for r in ("lost-in-space","slowest-site","missed-call-forecast"):
+for r in ("lost-in-space","slowest-site","missed-call-forecast","one-page-per-service","gift-cards","pay-link","shop-with-no-story","speak-customer"):
     SCENEMAP[r] = {"1":1,"2":2,"3":3,"4":4,"5":5,"6":6,"7":7,"8":7}
 LEAD = 0.7
 enc = VoiceEncoder(); ref = enc.embed_utterance(preprocess_wav('refB.wav'))
