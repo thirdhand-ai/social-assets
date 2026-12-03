@@ -1,6 +1,10 @@
 import json, subprocess, numpy as np, soundfile as sf
 from PIL import Image
 T = json.load(open('timing.json'))
+LEAD=0.7
+for _k,_v in list(T.items()):
+    if isinstance(_v,dict): _v['start']+=LEAD; _v['end']+=LEAD
+    else: T[_k]=_v+LEAD
 LINES = {1:['Here we observe the','*local customer* in her','natural habitat.'],
  2:["She's *hungry*. She's",'found *your website*.'],
  3:['She looks for three things:','*what* you sell, *where* you','are, and *how* to reach you.'],
@@ -51,7 +55,7 @@ SR=48000
 vo,vsr=sf.read('vo.wav'); 
 if vo.ndim>1: vo=vo.mean(1)
 import librosa
-vo=librosa.resample(vo.astype('float32'),orig_sr=vsr,target_sr=SR)
+vo=librosa.resample(vo.astype('float32'),orig_sr=vsr,target_sr=SR); vo=np.concatenate([np.zeros(int(LEAD*SR)),vo])
 tot=int(TOTAL*SR); voice=np.zeros(tot); voice[:len(vo)]=vo
 rng=np.random.default_rng(7)
 mus=np.zeros(tot+3*SR)
@@ -98,7 +102,7 @@ mix=mix/np.max(np.abs(mix))*0.92
 sf.write('mix.wav',mix,SR)
 p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1080x1920','-r',str(FPS),'-i','-','-i','mix.wav',
   '-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-c:v','libx264','-preset','medium','-crf','18','-c:a','aac','-b:a','192k','-shortest',
-  '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-movflags','+faststart','lc_reel2.mp4'],stdin=subprocess.PIPE)
+  '-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709','-movflags','+faststart','lc_reel4.mp4'],stdin=subprocess.PIPE)
 for n in range(N):
     t=n/FPS; s=scene_at(t); fr=render(s,t)
     if s>1 and t-cuts[s]<0.15:

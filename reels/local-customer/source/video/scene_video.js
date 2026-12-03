@@ -310,6 +310,7 @@ window.draw = (n) => { g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H)
 // progressive caption: window.CAPN = number of words shown
 window.CAPN = 999; window.CAPCOUNT = 0;
 caption = function (lines, top = 1350) {
+  if (window.HIDE0 && window.CAPN === 0) { window.CAPCOUNT = lines.join(' ').split('*').join('').split(' ').filter(t => t !== '').length; return; }
   const size = 56; g.save(); g.font = `600 ${size}px Fraunces`;
   const widths = lines.map(l => g.measureText(l.replace(/\*/g, '')).width), bw = Math.max(...widths) + 100, bh = lines.length * 76 + 56, y = top + bh / 2;
   paper(P.torn(540 - bw / 2, y - bh / 2, bw, bh, lines[0].length * 13, 10), C.night, { d: 16, a: 0.42, edge: true });

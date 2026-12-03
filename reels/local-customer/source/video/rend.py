@@ -13,10 +13,10 @@ with sync_playwright() as p:
     pg.evaluate("async()=>{for(const f of ['600 40px Fraunces','900 40px Fraunces','700 40px Caveat'])await document.fonts.load(f);await document.fonts.ready;const l=document.getElementById('logo');await l.decode();window.LOGO=l}")
     pg.add_script_tag(path=str(D / 'scene.js'))
     for n in range(1, 8):
-        pg.evaluate(f"()=>{{window.CAPN=0;window.CAPCOUNT=0;draw({n})}}")
+        pg.evaluate(f"()=>{{window.HIDE0={'true' if n==1 else 'false'};window.CAPN=0;window.CAPCOUNT=0;draw({n})}}")
         cnt = pg.evaluate("()=>window.CAPCOUNT"); counts[n] = cnt
         for k in range(0, max(cnt, 0) + 1):
-            d = pg.evaluate(f"()=>{{window.CAPN={k};draw({n});return document.getElementById('c').toDataURL('image/png')}}")
+            d = pg.evaluate(f"()=>{{window.HIDE0={'true' if n==1 else 'false'};window.CAPN={k};draw({n});return document.getElementById('c').toDataURL('image/png')}}")
             (D / f'out/s{n}_{k}.png').write_bytes(base64.b64decode(d.split(',')[1]))
     print(errs, counts); b.close()
 json.dump(counts, open(D / 'counts.json', 'w'))
