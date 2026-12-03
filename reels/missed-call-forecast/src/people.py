@@ -117,16 +117,18 @@ def figure(x, y, s, look, pose, t, mood='calm', flip=False):
     shL, shR = (-62, -450), (62, -450)
     left_arm = arm(shL, eL, hL, pose)
     right_arm = arm(shR, eR, hR, pose)
+    if outfit == 'overalls':  # sleeve caps hide the overall strap ends at the shoulders
+        cap_ = lambda p: f'<circle cx="{p[0]}" cy="{p[1]+2}" r="21" fill="{sleeve}"/>'
+        left_arm += cap_(shL); right_arm += cap_(shR)
     extras_l = extras_r = ''
     if pose == 'point':
         extras_l = f'<rect x="{hL[0]-10:.1f}" y="{hL[1]-30:.1f}" width="20" height="36" rx="5" fill="{INK}"/><circle cx="{hL[0]:.1f}" cy="{hL[1]-22:.1f}" r="4" fill="#E63946"/><circle cx="{hL[0]:.1f}" cy="{hL[1]:.1f}" r="13" fill="{skin}"/>'
-        dx, dy = hR[0] - eR[0], hR[1] - eR[1]; L = math.hypot(dx, dy)
-        extras_r = _limb([hR, (hR[0] + dx / L * 26, hR[1] + dy / L * 26)], skin, 10)
+        extras_r = ''
     elif pose == 'wave':
         rot = 16 * math.sin(t * 6)
-        fingers = ''.join(f'<rect x="-4.5" y="-34" width="9" height="24" rx="4.5" fill="{skin}" transform="rotate({a})"/>' for a in (-26, -9, 8, 25))
+        fingers = ''
         extras_r = (f'<g transform="translate({hR[0]:.1f},{hR[1]:.1f}) rotate({rot:.1f})">{fingers}'
-                    f'<rect x="-4.5" y="-26" width="9" height="20" rx="4.5" fill="{skin}" transform="rotate(-80)"/><circle r="16" fill="{skin}"/></g>')
+                    f'<circle r="16" fill="{skin}"/></g>')
     elif pose == 'lowered':
         extras_r = f'<rect x="{hR[0]-12:.1f}" y="{hR[1]-8:.1f}" width="24" height="42" rx="5" fill="{INK}"/><circle cx="{hR[0]:.1f}" cy="{hR[1]:.1f}" r="13" fill="{skin}"/>'
     elif pose == 'roller':

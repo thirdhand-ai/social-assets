@@ -294,16 +294,14 @@ def person(x, y, s, skin, hair, top, accent, pose, t, mood='calm', hairstyle='sh
         sw = 8 * math.sin(t * 3)
         hx, hy = 220, -330 + sw
         right = (f'<path d="M92,-186 Q170,-210 {hx},{hy:.1f}" stroke="{top}" stroke-width="44" fill="none" stroke-linecap="round"/>'
-                 f'<circle cx="{hx}" cy="{hy:.1f}" r="22" fill="{skin}"/>'
-                 f'<rect x="{hx+6}" y="{hy-36:.1f}" width="14" height="30" rx="6" fill="{skin}" transform="rotate(30 {hx} {hy:.1f})"/>')
+                 f'<circle cx="{hx}" cy="{hy:.1f}" r="22" fill="{skin}"/>')
         left = arm(-92, -180, -150, -90, -70, -60) + f'<rect x="-92" y="-96" width="40" height="64" rx="8" fill="{INK}"/><circle cx="-72" cy="-84" r="6" fill="{RED}"/>'
     elif pose == 'thumbs':
         b = 6 * math.sin(t * 5)
         rot = 14 * math.sin(t * 6)
-        fingers = ''.join(f'<rect x="-8" y="-62" width="16" height="40" rx="8" fill="{skin}" transform="rotate({ang})"/>' for ang in (-30, -10, 10, 30))
+        fingers = ''
         right = (f'<path d="M92,-186 Q180,-170 176,-270" stroke="{top}" stroke-width="44" fill="none" stroke-linecap="round"/>'
                  f'<g transform="translate(176,-300) rotate({rot:.1f})">{fingers}'
-                 f'<rect x="-8" y="-40" width="16" height="36" rx="8" fill="{skin}" transform="rotate(-75)"/>'
                  f'<circle r="28" fill="{skin}"/></g>')
     elif pose == 'phone':
         right = (f'<path d="M92,-186 Q150,-200 70,-296" stroke="{top}" stroke-width="44" fill="none" stroke-linecap="round"/>'
