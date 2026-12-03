@@ -103,3 +103,19 @@ const S = {
   },
 };
 window.draw = (n) => { g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, W, H); nsh(); S[n](); };
+
+window.CAPN = 999; window.CAPCOUNT = 0;
+lower = function (lines, top = 1350) {
+  const cnt = lines.reduce((a, l) => a + l.split('*').reduce((b, p) => b + p.split(/( )/).filter(t => t !== '' && t !== ' ').length, 0), 0);
+  window.CAPCOUNT = cnt;
+  if (window.HIDE0 && window.CAPN === 0) return;
+  const size = 80, lh = 92; g.save(); g.font = `800 ${size}px "Barlow Condensed"`; g.letterSpacing = '1px';
+  const ws = lines.map(l => g.measureText(l.replace(/\*/g, '')).width), bw = Math.min(1000, Math.max(...ws) + 150), bh = lines.length * lh + 60, x0 = 540 - bw / 2;
+  sh(26, 12, 0.45); rr(x0, top, bw, bh, 22, K.navy); nsh(); rr(x0, top, 34, bh, 0, K.red); g.beginPath(); g.roundRect(x0, top, 34, bh, [22, 0, 0, 22]); g.fillStyle = K.red; g.fill();
+  g.strokeStyle = 'rgba(255,255,255,0.16)'; g.lineWidth = 3; g.beginPath(); g.roundRect(x0 + 34, top + 10, bw - 44, bh - 20, 14); g.stroke();
+  g.textAlign = 'left'; let on = false, k = 0; const cx = x0 + 34 + (bw - 34) / 2;
+  lines.forEach((l, i) => { let x = cx - ws[i] / 2; const by = top + 82 + i * lh;
+    l.split('*').forEach((p, pi) => { if (pi > 0) on = !on;
+      p.split(/( )/).forEach(tok => { if (tok !== '' && tok !== ' ') { k++; if (k <= window.CAPN) { g.fillStyle = on ? K.yel : '#fff'; g.fillText(tok, x, by); } } x += g.measureText(tok).width; }); }); });
+  g.restore();
+};
