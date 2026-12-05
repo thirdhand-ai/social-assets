@@ -87,13 +87,13 @@ RELAX_R = ((76, -364), (74, -262))
 
 CREW = {
     # the listener: screen reader user, headphones
-    'A': dict(skin='#8D5A3B', hair='#1C120C', style='curly', top='turtle', shirt='#2E2D3A', jacket=None,
+    'A': dict(skin='#8D5A3B', hair='#1C120C', style='curly', top='turtle', shirt='#2A9D8F', jacket=None,
               pants='#5E6B3A', shoes='#F1EEE6', sole='#C9C3B6', extra='headphones'),
     # the keyboard pro: bomber, beanie, glasses
-    'B': dict(skin='#E6B992', hair='#6B4426', style='beanie', top='jacket', shirt='#B9BEC8', jacket='#22345C',
-              pants='#2A2B33', shoes='#3B3F4A', sole='#1E2027', extra='glasses', beanie='#C8423A'),
+    'B': dict(skin='#E6B992', hair='#6B4426', style='beanie', top='jacket', shirt='#E4E8F0', jacket='#4A7BD0',
+              pants='#8A90A6', shoes='#3B3F4A', sole='#1E2027', extra='glasses', beanie='#C8423A'),
     # the thumb: phone user, leather jacket, ponytail
-    'C': dict(skin='#C68E5E', hair='#2A1A14', style='pony', top='jacket', shirt='#F2E6D0', jacket='#7A2638',
+    'C': dict(skin='#C68E5E', hair='#2A1A14', style='pony', top='jacket', shirt='#F2E6D0', jacket='#E08A45',
               pants='#2E4566', shoes='#E9E4DA', sole='#B9B2A5', extra=None),
 }
 
@@ -361,18 +361,18 @@ def bg(i, t):
 def scene1(lt, t):
     g = []
     k1, k2 = pop(lt, 0.05, 0.4), pop(lt, 0.25, 0.5)
-    g.append(f'<g opacity="{k1:.2f}">' + T(540, 520 - 24 * (1 - k1), 'THE WEBSITE', 'HBebas', 150, WHITE) + '</g>')
+    g.append(f'<g opacity="{k1:.2f}">' + T(540, 610 - 24 * (1 - k1), 'IS YOUR WEBSITE LOCKING', 'HBebas', 100, WHITE) + '</g>')
     sc = back(k2)
     shim = 0.5 + 0.5 * math.sin(t * 3)
     g.append(f'<g opacity="{k2:.2f}" transform="translate(540,800) scale({sc:.3f})">'
-             + T(6, 10, 'HEIST', 'HBebas', 300, '#000000', extra='opacity="0.35"')
-             + T(0, 0, 'HEIST', 'HBebas', 300, hexmix(GOLD, GOLDL, shim)) + '</g>')
+             + T(6, 10, 'CUSTOMERS OUT?', 'HBebas', 176, '#000000', extra='opacity="0.35"')
+             + T(0, 0, 'CUSTOMERS OUT?', 'HBebas', 176, hexmix(GOLD, GOLDL, shim)) + '</g>')
     g.append(sparkle(180, 600, 26, t)); g.append(sparkle(905, 690, 30, t, 2.0))
     ck = [pop(lt, 0.45 + 0.15 * j, 0.4) for j in range(3)]
     g.append(f'<g opacity="{ck[0]:.2f}">' + person(290, 1370, 0.86, 'A', t, mouth='smile', ph=0.4) + '</g>')
     g.append(f'<g opacity="{ck[1]:.2f}">' + person(540, 1370, 0.86, 'B', t, L=((-78, -370), (-42, -386)), R=((78, -370), (42, -386)), prop='laptop', ph=1.3) + '</g>')
     g.append(f'<g opacity="{ck[2]:.2f}">' + person(790, 1370, 0.86, 'C', t, R=((80, -372), (36, -410)), prop='phone', ph=2.1) + '</g>')
-    g.append(caption([cap('Your customers are trying to'), cap('*break in* to your website.')], lt))
+    g.append(caption([cap('Is your website locking'), cap('customers out? *Here\'s the heist.*')], lt))
     return ''.join(g)
 
 PATH2 = [(305, 628), (305, 790), (725, 790), (725, 846)]
@@ -621,7 +621,7 @@ def scene6(lt, t):
             y = 950 + 250 * u * math.sin(ang)
             if y < 1200:
                 g.append(sparkle(round(x, 1), round(y, 1), 16, t, j, GOLDL))
-    g.append(caption([cap('Four simple fixes crack it open.'), cap('Now *everyone* gets in and books.')], lt))
+    g.append(caption([cap('The fix: clear text, bigger targets.'), cap('*Everyone gets in!*')], lt))
     return ''.join(g)
 
 LOGO = None

@@ -46,9 +46,9 @@ def limb(pts, color, w):
 
 POSES = {
     'idle':      ((-76, -352), (-72, -270), (76, -352), (72, -270)),
-    'mic':       ((-86, -360), (-34, -446), (82, -356), (88, -272)),
-    'mic_point': ((-86, -360), (-34, -446), (112, -498), (150, -582)),
-    'mic_present': ((-86, -360), (-34, -446), (124, -404), (198, -432)),
+    'mic':       ((-88, -364), (-16, -426), (82, -356), (88, -272)),
+    'mic_point': ((-88, -364), (-16, -426), (112, -498), (150, -582)),
+    'mic_present': ((-88, -364), (-16, -426), (124, -404), (198, -432)),
     'phone_ear': ((-76, -352), (-72, -270), (100, -398), (46, -506)),
     'hold_phone': ((-82, -354), (-30, -380), (82, -354), (28, -384)),
     'cheer':     ((-114, -520), (-136, -610), (114, -520), (136, -610)),
@@ -59,12 +59,12 @@ POSES = {
 }
 
 def mic(hx, hy):
-    dx, dy = 0 - hx, -496 - hy; L = math.hypot(dx, dy) or 1; ux, uy = dx / L, dy / L
-    x1, y1 = hx - ux * 16, hy - uy * 16; x2, y2 = hx + ux * 34, hy + uy * 34
+    dx, dy = 0 - hx, -476 - hy; L = math.hypot(dx, dy) or 1; ux, uy = dx / L, dy / L
+    x1, y1 = hx - ux * 18, hy - uy * 18; x2, y2 = hx + ux * (L - 12), hy + uy * (L - 12)
     return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{INK}" stroke-width="20" stroke-linecap="round"/>'
             f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#2B2B36" stroke-width="13" stroke-linecap="round"/>'
-            f'<circle cx="{hx+ux*46:.1f}" cy="{hy+uy*46:.1f}" r="17" fill="{SILVER}" stroke="{INK}" stroke-width="4"/>'
-            f'<circle cx="{hx+ux*46:.1f}" cy="{hy+uy*46:.1f}" r="9" fill="none" stroke="#8A90A0" stroke-width="3"/>')
+            f'<circle cx="0" cy="-476" r="16" fill="{SILVER}" stroke="{INK}" stroke-width="4"/>'
+            f'<path d="M-14,-476 H14 M0,-490 V-462" stroke="#8A90A0" stroke-width="2.5"/><circle cx="0" cy="-476" r="8.5" fill="none" stroke="#8A90A0" stroke-width="2.5"/>')
 
 def gavel_arm(gk, hdown):
     eR = (104 + 12 * gk, -452 + 48 * gk); hR = (118 + 34 * gk, -530 + (hdown + 530) * gk)
@@ -154,8 +154,6 @@ def figure(x, y, s, look, pose, t, mood='smile', flip=False, phone_glow=False, s
     shL, shR = (-60, -440), (60, -440)
     larm = arm(shL, eL, hL); rarm = arm(shR, eR, hR)
     extra = ''
-    if pose.startswith('mic'):
-        larm = arm(shL, eL, hL) + mic(*hL) + f'<circle cx="{hL[0]:.1f}" cy="{hL[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
     if pose == 'mic_point':
         dx, dy = hR[0] - eR[0], hR[1] - eR[1]; L = math.hypot(dx, dy)
         extra += limb([hR, (hR[0] + dx / L * 24, hR[1] + dy / L * 24)], skin, 9)
@@ -220,6 +218,8 @@ def figure(x, y, s, look, pose, t, mood='smile', flip=False, phone_glow=False, s
     if look.get('earrings'):
         hd.append(f'<circle cx="-41" cy="-509" r="4.5" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="41" cy="-509" r="4.5" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>')
     head = ''.join(hd)
+    if pose.startswith('mic'):
+        extra += mic(*hL) + f'<circle cx="{hL[0]:.1f}" cy="{hL[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
     if pose == 'phone_ear':
         ph = (f'<g transform="translate({hR[0]:.1f},{hR[1]:.1f}) rotate(-14)"><rect x="-13" y="-54" width="26" height="58" rx="7" fill="{INK}"/><rect x="-8" y="-48" width="16" height="12" rx="3" fill="#5A5A74"/></g>')
         body = ''.join(g) + larm + head + rarm + ph + f'<circle cx="{hR[0]:.1f}" cy="{hR[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'

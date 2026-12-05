@@ -12,7 +12,13 @@ BPM = 112; beat = 60 / BPM
 N = int(DUR * SR)
 L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(11)
-SC = [0.0, 3.2, 6.8, 10.4, 13.8, 17.4, 21.0, 24.5]
+O=[0, 3.2, 6.8, 10.4, 13.8, 17.4, 21, 24.5]
+S=[0.0, 3.29, 7.83, 13.25, 17.61, 22.9, 28.59, 33.24]
+def WT(t):
+    for i in range(6,-1,-1):
+        if t>=O[i]-1e-6: return S[i]+min(t-O[i], S[i+1]-S[i]-0.05)
+    return t
+SC = S[:7] + [S[7]]
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 
 def add(sig, at, pan=0.0, gain=1.0):
@@ -101,25 +107,24 @@ for b in range(nbars):
 # lead line that sings along with each lyric sweep (start, end, notes)
 def sing(a, b, notes):
     step = (b - a) / len(notes)
-    for j, m in enumerate(notes): add(lead(hz(m), step * 0.92), a + j * step, pan=-0.1)
+    for j, m in enumerate(notes): add(lead(hz(m), step * 0.92) * 0.55, a + j * step, pan=-0.1)
 sing(0.25, 0.95, [72, 72, 74, 76]); sing(0.95, 1.6, [77, 76, 74]); sing(1.6, 2.2, [72, 74, 72])
-sing(3.2 + 0.35, 3.2 + 1.15, [69, 72, 72, 74]); sing(3.2 + 1.15, 3.2 + 1.65, [76, 74])
-sing(6.8 + 0.35, 6.8 + 1.25, [72, 72, 72, 74, 76, 74]); sing(6.8 + 1.25, 6.8 + 2.05, [74, 74, 76, 77, 76]); sing(6.8 + 2.05, 6.8 + 2.75, [79, 77, 76, 74])
-sing(13.8 + 0.3, 13.8 + 1.0, [72, 76, 79])
-sing(21.0 + 0.35, 21.0 + 1.0, [72, 74, 76, 77]); sing(21.0 + 1.0, 21.0 + 1.6, [79, 77, 76, 72])
+sing(S[1] + 0.35, S[1] + 1.15, [69, 72, 72, 74]); sing(S[1] + 1.15, S[1] + 1.65, [76, 74])
+sing(S[2] + 0.35, S[2] + 1.25, [72, 72, 72, 74, 76, 74]); sing(S[2] + 1.25, S[2] + 2.05, [74, 74, 76, 77, 76]); sing(S[2] + 2.05, S[2] + 2.75, [79, 77, 76, 74])
+sing(S[4] + 0.3, S[4] + 1.0, [72, 76, 79])
+sing(S[6] + 0.35, S[6] + 1.0, [72, 74, 76, 77]); sing(S[6] + 1.0, S[6] + 1.6, [79, 77, 76, 72])
 
 # sfx
-add(cheer(1.6, 0.04), 0.0)
 for j in range(4): add(popsnd(0.07, 560 + 40 * j), 0.5 + 0.16 * j, pan=-0.4 + 0.27 * j)
-for j in range(3): add(ping(), 3.2 + 0.9 + 0.6 * j, pan=0.3)
-add(popsnd(0.08, 480), 6.8 + 2.6)
-for j in range(36): add(tick(0.03 + 0.01 * (j % 3)), 10.4 + 0.3 + 0.065 * j + 0.02 * rng.uniform(), pan=rng.uniform(-0.3, 0.3))
-for j in range(4): add(popsnd(0.08, 600 + 30 * j), 13.8 + 0.9 + 0.32 * j, pan=(j - 1.5) * 0.25)
-add(ping(0.06), 17.4 + 0.25, pan=-0.3); add(popsnd(0.07, 700), 17.4 + 0.95, pan=0.3)
-add(tick(0.06), 17.4 + 2.2)
-for k, m in enumerate([76, 79, 84]): add(chime(hz(m)), 17.4 + 2.45 + 0.1 * k, pan=(k - 1) * 0.3)
-add(cheer(2.0, 0.05), 17.4 + 2.5)
-add(cheer(2.2, 0.045), 21.0 + 0.6)
+for j in range(3): add(ping(), S[1] + 0.9 + 0.6 * j, pan=0.3)
+add(popsnd(0.08, 480), S[2] + 2.6)
+for j in range(36): add(tick(0.03 + 0.01 * (j % 3)), S[3] + 0.3 + 0.065 * j + 0.02 * rng.uniform(), pan=rng.uniform(-0.3, 0.3))
+for j in range(4): add(popsnd(0.08, 600 + 30 * j), S[4] + 0.9 + 0.32 * j, pan=(j - 1.5) * 0.25)
+add(ping(0.06), S[5] + 0.25, pan=-0.3); add(popsnd(0.07, 700), S[5] + 0.95, pan=0.3)
+add(tick(0.06), S[5] + 2.2)
+for k, m in enumerate([76, 79, 84]): add(chime(hz(m)), S[5] + 2.45 + 0.1 * k, pan=(k - 1) * 0.3)
+add(cheer(2.0, 0.025), S[5] + 2.5)
+add(cheer(2.2, 0.025), S[6] + 0.6)
 
 fade = np.minimum(1, (DUR - np.arange(N) / SR) / 1.2)
 mx = max(np.abs(L).max(), np.abs(R).max(), 1e-6)

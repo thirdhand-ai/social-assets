@@ -10,6 +10,12 @@ OUT = sys.argv[2] if len(sys.argv) > 2 else 'music.wav'
 N = int(DUR * SR); L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(3); rr = random.Random(3)
 BPM = 104; beat = 60 / BPM
+O=[0, 3.4, 6.8, 10.2, 13.6, 17, 20.6, 24]
+S=[0.0, 2.95, 8.15, 12.61, 15.66, 20.13, 24.64, 28.73]
+def WT(t):
+    for i in range(6,-1,-1):
+        if t>=O[i]-1e-6: return S[i]+min(t-O[i], S[i+1]-S[i]-0.05)
+    return t
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def add(sig, at, pan=0.0, gain=1.0):
     i = int(at * SR)
@@ -63,7 +69,7 @@ def tick(at):
     add(noise(0.05, 60, 0.06, 6), at, pan=0.2); add(noise(0.08, 50, 0.05, 6), at + 0.08, pan=0.2)
 def ding(at, m=91, amp=0.12):
     add(vib(hz(m), 1.6, amp), at); add(vib(hz(m + 12), 1.2, amp * 0.4), at)
-SC = [0.0, 3.4, 6.8, 10.2, 13.6, 17.0, 20.6]
+SC = S[:7]
 for at in (0.9, 1.45, 2.0): popfx(at)                       # cover message pops
 for k in range(6): tick(SC[1] + 0.55 + k * 0.28 + 0.2)       # town ticks
 add(sine(1200, 300, 0.4, 0.12), SC[2] + 0.2); add(noise(0.1, 40, 0.1, 3), SC[2] + 0.6)   # pin drop

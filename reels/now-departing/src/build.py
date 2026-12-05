@@ -37,12 +37,12 @@ ROWS = [
     [('NOW', 'YOUR BUSINESS', 'A1', 'BOARDING', GREENL), ('NEXT', 'MORE QUOTES', 'A1', 'ON TIME', GREENL)],
 ]
 CAPTIONS = [
-    ('Is your quote form *sending customers away?*', 'plane'),
+    ('Losing quote requests? *Your form might be why.*', 'plane'),
     ('She needs a roof quote. *Should take a minute.*', 'user'),
-    ('A fax number? A password? *A CAPTCHA?*', 'list'),
+    ('Fax number? Password? Confirm it? *Seriously?*', 'list'),
     ('*Every extra field* is one more reason to quit.', 'clock'),
-    ('So she called the *roofer down the street.*', 'exit'),
-    ('The fix: *4 quick fields* and an instant confirmation.', 'check'),
+    ('So she calls the *roofer down the street.*', 'exit'),
+    ('Now picture this: *4 quick fields,* tap send, done.', 'check'),
     None,
 ]
 
@@ -472,7 +472,7 @@ def scene6(lt, t):
                           f'<circle cx="620" cy="{y+41}" r="17" fill="{GREEN}"/>' + icon('check', 620, y + 41, 0.6, WHITE), 375, y + 41, kk))
     press = 1 - 0.06 * math.exp(-((lt - 1.55) / 0.08) ** 2)
     btn = (f'<rect x="90" y="1252" width="570" height="76" rx="38" fill="{GREEN}"/>' +
-           T(375, 1303, 'GET MY QUOTE', 'AMontBlack', 36, WHITE))
+           T(375, 1303, 'SEND', 'AMontBlack', 36, WHITE))
     g.append(f'<g transform="translate(375,1290) scale({press:.3f}) translate(-375,-1290)">{btn}</g>')
     k = pop(lt, 1.75, 0.35)
     conf = (f'<rect x="90" y="1342" width="570" height="66" rx="14" fill="#E3F4EC" stroke="{GREEN}" stroke-width="3"/>'

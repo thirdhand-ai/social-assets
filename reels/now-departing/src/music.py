@@ -10,6 +10,12 @@ N = int(DUR * SR); L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(4); rr = random.Random(4)
 BPM = 104; beat = 60 / BPM
 
+O=[0, 3.2, 6.6, 10, 13.4, 16.8, 20.2, 23.6]
+S=[0.0, 4.35, 8.46, 14.64, 19.65, 21.88, 28.63, 33.14]
+def WT(t):
+    for i in range(6,-1,-1):
+        if t>=O[i]-1e-6: return S[i]+min(t-O[i], S[i+1]-S[i]-0.05)
+    return t
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def add(sig, at, pan=0.0, gain=1.0):
     i = int(at * SR)
@@ -66,22 +72,21 @@ def clatter(at, dur, density=70, gain=1.0):
         tt = at + rr.random() * dur
         add(noise_hit(0.018, 260, 0.07*gain, 2), tt, pan=rr.uniform(-0.6, 0.6))
 
-SCENES = [0.0, 3.2, 6.6, 10.0, 13.4, 16.8, 20.2]
-chime(0.05, 1.0)
+SCENES = S[:7]
 for s in SCENES:
-    clatter(s + 0.05, 0.9, 60, 0.9)
-clatter(0.1, 1.4, 50, 1.0)          # cover title board
-clatter(10.15, 1.9, 55, 1.0)        # big delay board
-clatter(14.9, 0.7, 60, 1.0)         # B2 flips to DEPARTED
-chime(11.65, 0.8)                   # PA announcement
+    clatter(s + 0.05, 0.7, 40, 0.45 if s == 0 else 0.6)
+clatter(0.5, 0.9, 30, 0.4)          # cover title board
+clatter(WT(10.15), 1.9, 55, 1.0)        # big delay board
+clatter(WT(14.9), 0.7, 60, 1.0)         # B2 flips to DEPARTED
+chime(WT(11.65), 0.45)                   # PA announcement
 # jet whoosh across the departed scene
 n = int(3.0*SR); t = np.arange(n)/SR
 wh = rng.normal(0, 1, n); wh = np.convolve(wh, np.ones(40)/40, 'same')
-add(wh * np.sin(np.pi*t/3.0)**2 * 0.5, 13.6, pan=0.3)
+add(wh * np.sin(np.pi*t/3.0)**2 * 0.3, WT(13.6), pan=0.3)
 # success: button press tick + rising two-note chime
-add(noise_hit(0.03, 150, 0.12, 2), 18.35)
-add(bell(hz(79), 1.2, 0.12), 18.55); add(bell(hz(84), 1.4, 0.12), 18.7)
-chime(20.3, 0.7)
+add(noise_hit(0.03, 150, 0.07, 2), WT(18.35))
+add(bell(hz(79), 1.2, 0.08), WT(18.55)); add(bell(hz(84), 1.4, 0.08), WT(18.7))
+chime(WT(20.3), 0.4)
 
 mx = max(np.abs(L).max(), np.abs(R).max())
 L = L / mx * 0.5; R = R / mx * 0.5

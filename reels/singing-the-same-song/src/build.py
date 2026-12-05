@@ -325,7 +325,7 @@ def stage(t, i):
             + singer(t, pose, mood, glow=(pose == 'hold_phone')))
 
 # ---------------- crowd (seen from behind, below the stage edge) ----------------
-CROWD = [(108, '#3B2A20', 'short', '#E5484D', '#B57A55'), (324, '#D9A85C', 'pony', '#2A73D9', '#E2B08C'),
+CROWD = [(108, '#3B2A20', 'short', '#E5484D', '#B57A55'), (324, '#D9A85C', 'short', '#2A73D9', '#E2B08C'),
          (540, '#17151F', 'bun', '#1A845C', '#8A5A3C'), (756, '#6B3E24', 'curly', '#FFC72C', '#C98A62'),
          (972, '#2B1C14', 'short', '#7A4FD6', '#6E4630')]
 
@@ -350,10 +350,13 @@ def crowd(t, energy):
         else:
             g.append(f'<ellipse cx="{x}" cy="{cy:.1f}" rx="46" ry="52" fill="{hair}" stroke="{INK}" stroke-width="4"/>')
             g.append(f'<path d="M{x-24},{cy-30:.1f} Q{x-6},{cy-44:.1f} {x+16},{cy-38:.1f}" stroke="{hexmix(hair, WHITE, 0.25)}" stroke-width="5" fill="none" stroke-linecap="round"/>')
+            dk = hexmix(hair, INK, 0.28)
+            g.append(f'<path d="M{x},{cy-46:.1f} Q{x-30},{cy-20:.1f} {x-28},{cy+26:.1f} M{x},{cy-46:.1f} Q{x+30},{cy-20:.1f} {x+28},{cy+26:.1f} M{x},{cy-46:.1f} V{cy+2:.1f}" stroke="{dk}" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
             if style == 'pony':
                 sw = 6 * math.sin(t * 4 + ph)
-                g.append(f'<path d="M{x-9},{cy+18:.1f} Q{x-13+sw*0.5:.1f},{cy+34:.1f} {x+sw*0.6:.1f},{cy+42:.1f} Q{x+13+sw*0.5:.1f},{cy+34:.1f} {x+9},{cy+18:.1f} Z" fill="{hexmix(hair, INK, 0.12)}" stroke="{INK}" stroke-width="3"/>')
-                g.append(f'<circle cx="{x}" cy="{cy+14:.1f}" r="8" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
+                g.append(f'<path d="M{x-12},{cy+6:.1f} C{x-34+sw*0.4:.1f},{cy+40:.1f} {x-26+sw:.1f},{cy+76:.1f} {x+sw:.1f},{cy+92:.1f} C{x+26+sw:.1f},{cy+76:.1f} {x+34+sw*0.4:.1f},{cy+40:.1f} {x+12},{cy+6:.1f} Z" fill="{hair}" stroke="{INK}" stroke-width="4"/>')
+                g.append(f'<path d="M{x},{cy+18:.1f} Q{x+sw*0.6:.1f},{cy+50:.1f} {x+sw:.1f},{cy+76:.1f}" stroke="{dk}" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
+                g.append(f'<rect x="{x-15}" y="{cy+1:.1f}" width="30" height="11" rx="5" fill="{PINK}" stroke="{INK}" stroke-width="3"/>')
             if style == 'bun':
                 g.append(f'<circle cx="{x}" cy="{cy-24:.1f}" r="21" fill="{hexmix(hair, WHITE, 0.08)}" stroke="{INK}" stroke-width="4"/>')
         g.append('</g>')
@@ -371,9 +374,9 @@ def chip(cx, cy, text, col, size=32, font='KMontXB', pad=56):
 
 def scene1(lt, t):
     g = [header('NOW PLAYING', 'Small business edition', PINK)]
-    g.append(lyric('Singing the', 540, 482, 104, sweep(lt, 0.25, 0.95), ball=True))
-    g.append(lyric('same song', 540, 644, 104, sweep(lt, 0.95, 1.6), ball=True))
-    g.append(lyric('all day?', 540, 806, 104, sweep(lt, 1.6, 2.2), hi=CYAN, ball=True))
+    g.append(lyric('Same DMs', 540, 482, 104, sweep(lt, 0.25, 0.95), ball=True))
+    g.append(lyric('all day', 540, 644, 104, sweep(lt, 0.95, 1.6), ball=True))
+    g.append(lyric('long?', 540, 806, 104, sweep(lt, 1.6, 2.2), hi=CYAN, ball=True))
     # the four questions it is about, one row
     row = [('Sunday?', PINK), ('Gel fill price?', CYAN), ('Walk-ins?', GOLD), ('Parking?', GREENL)]
     gap = 14
@@ -384,7 +387,7 @@ def scene1(lt, t):
         w = tw(txt, 'KMontXB', 30) + 44
         g.append(popg(pop(lt, 0.5 + 0.16 * j, 0.35), x + w / 2, 900, chip(x + w / 2, 900, txt, col, 30, pad=44)))
         x += w + gap
-    g.append(caption(['Answering the *same DMs*', 'all day long?'], 1.0))
+    g.append(caption(['Do you answer the *same DMs*', 'all day long?'], 1.0))
     return ''.join(g)
 
 def dm_card(y, time, text, k, col):
@@ -503,13 +506,13 @@ def scene6(lt, t):
         inner = (f'<rect x="376" y="848" width="240" height="84" rx="42" fill="none" stroke="{WHITE}" stroke-width="5"/>'
                  + icon('pencil', 436, 890, 0.8, WHITE, 5) + TC(530, 890, 'Edit', 'KMontBlack', 36, WHITE, 120)
                  + f'<g transform="translate(796,890) scale({1-0.06*press:.3f})"><rect x="-164" y="-42" width="328" height="84" rx="42" fill="{hexmix(GREENL, WHITE, press*0.45)}" stroke="{WHITE}" stroke-width="5"/>'
-                 + icon('check', -98, 0, 0.9, INK, 7) + TC(20, 0, 'Approve', 'KMontBlack', 36, INK, 200) + '</g>')
+                 + icon('check', -98, 0, 0.9, INK, 7) + TC(20, 0, 'Send', 'KMontBlack', 36, INK, 200) + '</g>')
         g.append(f'<g opacity="{kb:.2f}">{inner}</g>')
     ks = pop(lt, 2.75, 0.35)
     if ks > 0:
         g.append(popg(ks, 540, 890, f'<rect x="300" y="850" width="480" height="80" rx="40" fill="{GOLD}"/>'
                       + TC(540, 890, 'Checked, then sent', 'KMontBlack', 34, INK, 440)))
-    g.append(caption(['Odd question? *AI drafts it.*', 'You check it and tap approve.'], 1.0, hl=PURP))
+    g.append(caption(['Odd question? *AI drafts it.*', 'You read it and hit send.'], 1.0, hl=PURP))
     return ''.join(g)
 
 LOGO = None
@@ -523,7 +526,7 @@ def scene7(lt, t):
     g.append(f'<g opacity="{k:.2f}"><image x="{540-lw/2:.1f}" y="{276 - 20*(1-k):.1f}" width="{lw}" height="{lh:.1f}" href="data:image/png;base64,{LOGO}"/></g>')
     g.append(f'<g opacity="{pop(lt, 0.25, 0.4):.2f}">'
              + lyric('Tired of singing', 540, 576, 78, sweep(lt, 0.35, 1.0), hi=GOLD, maxw=860)
-             + lyric('the same song?', 540, 672, 78, sweep(lt, 1.0, 1.6), hi=GOLD, maxw=860) + '</g>')
+             + lyric('the same old song?', 540, 672, 78, sweep(lt, 1.0, 1.6), hi=GOLD, maxw=860) + '</g>')
     bk = pop(lt, 0.7, 0.4)
     pul = 1 + 0.03 * math.sin(t * 5)
     fit('Send me a DM', 'KMontXB', 52, 500)

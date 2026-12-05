@@ -38,12 +38,12 @@ HEAD_H, FLOOR_Y, CAP_TOP, BAND_TOP = 300, 1150, 1185, 1425
 WALLS = ['#F3E6CF', '#E6F2EC', '#E8F0FC', '#FCE9DF', '#ECE8FA', '#F3E6CF', BLUE]
 LABELS = ['ALL ABOARD', 'THE LINES', 'FIX NO. 1', 'FIX NO. 2', 'FIX NO. 3', 'ARRIVALS', 'NEXT STOP']
 CAPTIONS = [
-    ('Five lines bring customers in. *Only some of them actually work.*', 'question'),
-    ('You spend time and money on every line. *Which ones bring people?*', 'coin'),
+    ('Do you know where your customers are *actually coming from?*', 'question'),
+    ('Google, Instagram, word of mouth, flyers, website. *Which one works?*', 'coin'),
     ('Fix 1: ask *How did you hear about us?* on your booking form.', 'chat'),
     ('Fix 2: turn on *free visitor stats* for your website.', 'chart'),
     ('Fix 3: give each flyer and post *its own link or code.*', 'link'),
-    ('Now you know. *Put your time into the lines that bring people in.*', 'star'),
+    ('Now you know which lines work. *Put your time there!*', 'star'),
     None,
 ]
 
@@ -376,7 +376,7 @@ def scene1(lt, t):
     k = pop(lt, 0.0, 0.45)
     sign = [f'<rect x="70" y="346" width="940" height="370" rx="30" fill="{CREAM}" stroke="{IRON}" stroke-width="10"/>',
             f'<rect x="90" y="366" width="900" height="330" rx="20" fill="none" stroke="{GOLD}" stroke-width="5"/>']
-    for ln, yy, c in (('Which train', 468, INK), ('brings your', 566, INK), ('customers?', 664, BLUED)):
+    for ln, yy, c in (('Where are your', 468, INK), ('customers', 566, INK), ('coming from?', 664, BLUED)):
         sign.append(T(540, yy, ln, 'TAbril', fit(ln, 'TAbril', 98, 820), c))
     for rx_, ry_ in ((112, 388), (968, 388), (112, 674), (968, 674)):
         sign.append(f'<circle cx="{rx_}" cy="{ry_}" r="7" fill="{GOLD}"/>')

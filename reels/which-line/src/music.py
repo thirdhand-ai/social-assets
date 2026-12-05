@@ -10,6 +10,12 @@ N = int(DUR * SR); L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(11)
 BPM = 128; beat = 60 / BPM; SW = 0.62  # swing ratio for eighths
 
+O=[0, 3.3, 6.9, 10.5, 14.1, 17.7, 21.3, 24.6]
+S=[0.0, 3.05, 8.61, 12.85, 16.36, 20.99, 24.31, 29.1]
+def WT(t):
+    for i in range(6,-1,-1):
+        if t>=O[i]-1e-6: return S[i]+min(t-O[i], S[i+1]-S[i]-0.05)
+    return t
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def add(sig, at, pan=0.0, gain=1.0):
     i = int(at * SR)
@@ -49,7 +55,7 @@ def bell(amp=0.06):
 A = [([65, 69, 72], 41), ([66, 69, 72, 74], 38), ([65, 67, 71, 74], 43), ([64, 67, 70, 72], 36)]
 B = [([65, 70, 74], 46), ([65, 69, 72], 41), ([64, 67, 70, 72], 36), ([65, 69, 72, 77], 41)]
 bar = 4 * beat
-LIFT = 17.7
+LIFT = S[5]
 melody = [72, 74, 76, 77, 79, 77, 76, 74, 72, 69, 70, 72, 74, 72, 70, 69]
 nb = int(DUR / bar) + 1
 for b in range(nb):
@@ -73,13 +79,11 @@ for b in range(nb):
         at = t0 + (e // 2) * beat + (SW * beat if e % 2 else 0)
         add(chug(0.07 if e % 2 == 0 else 0.04), at, pan=-0.3 if e % 2 else 0.3)
 
-add(whistle(1.1, 0.06), 0.15, 0.0)
-add(whistle(0.6, 0.045), 1.4, 0.0)
-add(whistle(1.3, 0.06), 21.3 + 0.2, 0.0)
-for s in (3.3, 6.9, 10.5, 14.1, 17.7):
+add(whistle(1.3, 0.035), S[6] + 0.2, 0.0)
+for s in S[1:6]:
     add(bell(0.05), s, 0.2)
 for k, m in enumerate((77, 81, 84, 89)):
-    add(piano(hz(m), 3.0, 0.05), 21.3 + k * 0.05, pan=-0.2 + 0.13 * k)
+    add(piano(hz(m), 3.0, 0.05), S[6] + k * 0.05, pan=-0.2 + 0.13 * k)
 
 mix = np.stack([L, R], 1)
 fade = int(0.9 * SR); mix[-fade:] *= np.linspace(1, 0, fade)[:, None]

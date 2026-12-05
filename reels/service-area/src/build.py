@@ -34,12 +34,12 @@ CX0, CY0, CW, CH = 70, 510, 940, 812          # recipe card
 
 SCOL = [RED, BLUE, GREEN, AMBER, '#7B5CD6', GREEN, BLUE]
 CAPTIONS = [
-    ('Customers shouldn’t have to ask *“do you come to me?”*', 'chat'),
-    ('Start with *the towns you actually serve.*', 'list'),
+    ('Do customers keep asking, *“Do you come to me?”*', 'chat'),
+    ('Start with *every town you actually drive to.*', 'list'),
     ('Add *a simple map* with your radius.', 'pin'),
     ('Stir in *typical arrival times.*', 'clock'),
     ('Spell out *what each area gets.*', 'tag'),
-    ('Everyone gets *a quick answer, no DM needed.*', 'check'),
+    ('Locals can book. *Everyone gets a straight answer.*', 'check'),
     None,
 ]
 
@@ -596,8 +596,8 @@ def scene7(lt, t):
     lw = 520; lh = lw * 0.42
     g.append(f'<g opacity="{lk:.2f}"><image x="{W/2-lw/2}" y="{TOP_H+44}" width="{lw}" height="{lh:.0f}" xlink:href="data:image/png;base64,{LOGO}"/></g>')
     hk = pop(lt, 0.3, 0.4)
-    g.append(f'<g opacity="{hk:.2f}">' + T(W / 2, TOP_H + 330, 'Want this recipe cooked', 'RMontXB', 60, WHITE)
-             + T(W / 2, TOP_H + 404, 'into your website?', 'RMontXB', 60, YEL) + '</g>')
+    g.append(f'<g opacity="{hk:.2f}">' + T(W / 2, TOP_H + 330, 'Want this', 'RMontXB', 60, WHITE)
+             + T(W / 2, TOP_H + 404, 'on your website?', 'RMontXB', 60, YEL) + '</g>')
     # mini finished card
     x, y, w, h = 150, TOP_H + 456, 780, 404
     items = ['Towns you serve', 'A simple map', 'Arrival times', 'What each area gets']
