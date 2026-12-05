@@ -509,11 +509,11 @@ def new_site(x, y, w, h, tapk=0.0, calling=0.0, t=0.0):
          T(x + 22, y + 188, 'Fixed today.', 'CMontBlack', 44, GREEN, 'start')]
     # illustrated photo tile (wrench on pipe), inset with rounded corners
     px, py, pw, ph = x + 22, y + 216, w - 44, 170
+    mx = px + pw / 2
     g.append(f'<rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="16" fill="#DDEBFF" stroke="{INK}" stroke-width="4"/>'
-             f'<rect x="{px+30}" y="{py+70}" width="{pw-60}" height="34" rx="6" fill="#9AA7B8" stroke="{INK}" stroke-width="4"/>'
-             f'<rect x="{px+pw/2-24}" y="{py+56}" width="48" height="62" rx="6" fill="#B9C4D2" stroke="{INK}" stroke-width="4"/>'
-             f'<g transform="rotate(-30 {px+pw/2} {py+60})"><rect x="{px+pw/2-8}" y="{py-6}" width="16" height="80" rx="6" fill="{ORANGE}" stroke="{INK}" stroke-width="4"/>'
-             f'<circle cx="{px+pw/2}" cy="{py-12}" r="20" fill="{ORANGE}" stroke="{INK}" stroke-width="4"/><rect x="{px+pw/2-7}" y="{py-36}" width="14" height="24" fill="#DDEBFF"/></g>')
+             f'<rect x="{px+26}" y="{py+98}" width="{pw-52}" height="32" rx="8" fill="#9AA7B8" stroke="{INK}" stroke-width="4"/>'
+             + ''.join(f'<path d="M{dx},{py+137} q-9,12 -9,17 a9,9 0 0 0 18,0 q0,-5 -9,-17 Z" fill="{BLUE}" stroke="{INK}" stroke-width="3"/>' for dx in (mx + 52, mx + 80))
+             + f'<g transform="translate({mx-34},{py+128}) rotate(38) scale(1.12)"><path d="M-10,-112 L-10,-92 Q0,-82 10,-92 L10,-112 A26,26 0 0 1 9,-63.6 L9,-8 A9,9 0 0 1 -9,-8 L-9,-63.6 A26,26 0 0 1 -10,-112 Z" fill="{ORANGE}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/></g>')
     ly = y + 440
     g.append(f'<circle cx="{x+40}" cy="{ly-10}" r="16" fill="{GREEN}"/><path d="M{x+32},{ly-10} l6,6 l11,-12" stroke="{WHITE}" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>'
              + T(x + 68, ly, 'See our work', 'CMontBold', 32, BLUE, 'start'))

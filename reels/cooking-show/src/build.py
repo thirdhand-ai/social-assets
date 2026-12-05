@@ -496,13 +496,14 @@ def scene3(lt, t):
     g = [tag('Step 1: mix', lt, t)]
     cx, rim = 540, 1010
     a = t * 5
-    wx, wy = 735 + 30 * math.cos(a), 880 + 12 * math.sin(a)
-    g.append(chef(885, 935, 0.62, t, lh=((wx - 885) / 0.62, (wy - 935) / 0.62), rh=(118, 170), mouth='smile', flip=True))
+    wx, wy = 748 + 26 * math.cos(a), 880 + 12 * math.sin(a)
+    g.append(chef(885, 935, 0.62, t, lh=((wx + 6 - 885) / 0.62, (wy - 8 - 935) / 0.62), rh=(118, 170), mouth='smile'))
     g.append(bowl_back(cx, rim))
     sw = ''.join(f'<path d="M{cx-150+k*80},{rim+8} q30,-14 60,0" stroke="#EBD3AE" stroke-width="7" fill="none" transform="rotate({(t*90+k*40)%360:.0f} {cx} {rim+8}) scale(1 1)"/>' for k in range(0))
     g.append(sw)
     g.append(f'<ellipse cx="{cx+20*math.cos(t*4):.1f}" cy="{rim+10+5*math.sin(t*4):.1f}" rx="120" ry="16" fill="none" stroke="#EBD3AE" stroke-width="7"/>')
-    g.append(whisk_tool(wx, wy, 150 + 10 * math.sin(a)))
+    g.append(whisk_tool(wx, wy, 210 + 10 * math.sin(a)))
+    g.append(f'<circle cx="{wx+6:.1f}" cy="{wy-8:.1f}" r="13" fill="{SKIN}" stroke="{COCOA}" stroke-width="4"/>')
     # sticky note that ticks off each ingredient as it lands
     nk = pop(lt, 0.05, 0.4)
     note = [f'<g opacity="{nk:.2f}" transform="translate(110,{392 - 20*(1-nk):.1f}) rotate(-3)">'
