@@ -198,6 +198,22 @@ def lyric(text, cx, base, size, p, hi=GOLD, font='KRubikBlack', maxw=880, ball=F
 
 def sweep(lt, a, b): return clamp((lt - a) / (b - a))
 
+def sung(t, text, font, size, times):
+    """Fill amount that follows the voiceover: one (start, end) in video seconds per word."""
+    now = globals().get('TNOW', [t])[0]
+    words = text.split(' '); assert len(words) == len(times), text
+    total = tw(text, font, size); p = 0.0
+    for i, (a, b) in enumerate(times):
+        if now < a: break
+        x0 = tw(' '.join(words[:i]) + ' ', font, size) if i else 0.0
+        x1 = tw(' '.join(words[:i + 1]), font, size)
+        p = lerp(x0, x1, clamp((now - a) / (b - a))) / total
+        if i == len(words) - 1 and now >= b: p = 1.0
+    return p
+
+def kline(t, text, base, size, times, **kw):
+    return lyric(text, 540, base, size, sung(t, text, kw.get('font', 'KRubikBlack'), size, times), **kw)
+
 # ---------------- captions ----------------
 def cap(s):
     out = []; hl = False
@@ -374,9 +390,9 @@ def chip(cx, cy, text, col, size=32, font='KMontXB', pad=56):
 
 def scene1(lt, t):
     g = [header('NOW PLAYING', 'Small business edition', PINK)]
-    g.append(lyric('Same DMs', 540, 482, 104, sweep(lt, 0.25, 0.95), ball=True))
-    g.append(lyric('all day', 540, 644, 104, sweep(lt, 0.95, 1.6), ball=True))
-    g.append(lyric('long?', 540, 806, 104, sweep(lt, 1.6, 2.2), hi=CYAN, ball=True))
+    g.append(kline(t, 'Same DMs', 482, 104, [(1.24, 1.50), (1.52, 1.96)], ball=True))
+    g.append(kline(t, 'all day', 644, 104, [(1.98, 2.26), (2.28, 2.48)], ball=True))
+    g.append(kline(t, 'long?', 806, 104, [(2.50, 2.90)], hi=CYAN, ball=True))
     # the four questions it is about, one row
     row = [('Sunday?', PINK), ('Gel fill price?', CYAN), ('Walk-ins?', GOLD), ('Parking?', GREENL)]
     gap = 14
@@ -402,8 +418,8 @@ def dm_card(y, time, text, k, col):
 
 def scene2(lt, t):
     g = [header('TRACK 01', "Lily's Nail Studio (example)", PINK)]
-    g.append(lyric('"Are you open', 540, 482, 100, sweep(lt, 0.35, 1.15), ball=True))
-    g.append(lyric('Sunday?"', 540, 644, 100, sweep(lt, 1.15, 1.65), ball=True))
+    g.append(kline(t, '"Are you open', 482, 100, [(5.12, 5.20), (5.20, 5.30), (5.30, 5.55)], ball=True))
+    g.append(kline(t, 'Sunday?"', 644, 100, [(5.57, 5.96)], ball=True))
     for j, (tm, txt, col) in enumerate([('9:02 AM', 'Are you open Sunday?', PINK), ('10:15 AM', 'you guys open sunday??', CYAN),
                                         ('11:48 AM', 'Open on Sunday?', PURP)]):
         g.append(dm_card(726 + 84 * j, tm, txt, pop(lt, 0.9 + 0.6 * j, 0.35), col))
@@ -412,12 +428,12 @@ def scene2(lt, t):
 
 def scene3(lt, t):
     g = [header('TRACK 02', 'The chorus', CYAN)]
-    g.append(lyric('How much for a gel fill?', 540, 462, 70, sweep(lt, 0.35, 1.25), hi=GOLD, maxw=880, ball=True))
-    g.append(lyric('Do you take walk-ins?', 540, 602, 70, sweep(lt, 1.25, 2.05), hi=CYAN, maxw=880, ball=True))
-    g.append(lyric('Where do I park?', 540, 742, 70, sweep(lt, 2.05, 2.75), hi=PINK, maxw=880, ball=True))
-    k = pop(lt, 2.6, 0.4)
+    g.append(kline(t, 'How much for a gel fill?', 462, 70, [(9.36, 9.40), (9.42, 9.56), (9.56, 9.78), (9.78, 9.90), (9.90, 10.10), (10.10, 10.36)], hi=GOLD, maxw=880, ball=True))
+    g.append(kline(t, 'Do you take walk-ins?', 602, 70, [(10.84, 10.92), (10.92, 11.02), (11.02, 11.16), (11.16, 11.68)], hi=CYAN, maxw=880, ball=True))
+    g.append(kline(t, 'Where do I park?', 742, 70, [(12.20, 12.30), (12.30, 12.40), (12.40, 12.54), (12.54, 12.82)], hi=PINK, maxw=880, ball=True))
+    k = pop(lt, 4.62, 0.35)
     if k > 0:
-        rot = (lt - 2.6) * 220
+        rot = (lt - 4.62) * 220
         inner = (f'<rect x="330" y="818" width="420" height="92" rx="46" fill="{GOLD}" stroke="{WHITE}" stroke-width="4"/>'
                  f'<g transform="rotate({rot:.1f},388,864)">' + icon('loop', 388, 864, 1.1, INK, 6) + '</g>'
                  + TC(578, 864, 'ON REPEAT', 'KMontBlack', 40, INK, 280))
@@ -453,7 +469,7 @@ SAVED = [('/sunday', 'Open Sundays, 11 AM to 5 PM', PINK), ('/prices', "Here's o
 
 def scene5(lt, t):
     g = [header('FIX 01', 'Saved replies', GREENL)]
-    g.append(lyric('Write it once.', 540, 482, 100, sweep(lt, 0.3, 1.0), hi=GREENL, ball=True))
+    g.append(kline(t, 'Write it once.', 482, 100, [(18.62, 18.86), (18.88, 19.30), (19.34, 19.68)], hi=GREENL, ball=True))
     for j, (sc, ans, col) in enumerate(SAVED):
         y = 574 + 92 * j
         k = pop(lt, 0.9 + 0.32 * j, 0.35)
@@ -479,7 +495,7 @@ def scene6(lt, t):
     # customer DM (left)
     k1 = pop(lt, 0.25, 0.35)
     if k1 > 0:
-        inner = (f'<path d="M104,356 H736 Q760,356 760,380 V482 Q760,506 736,506 H150 L118,530 L124,506 Q104,504 104,484 Z" fill="{PALE}" stroke="{WHITE}" stroke-width="3"/>'
+        inner = (f'<path d="M128,356 H736 Q760,356 760,380 V482 Q760,506 736,506 H172 L118,536 L134,506 H128 Q104,506 104,482 V380 Q104,356 128,356 Z" fill="{PALE}" stroke="{WHITE}" stroke-width="3" stroke-linejoin="round"/>'
                  + bubble_lines(['Can 4 of us come Saturday', "for my sister's birthday?"], 132, 404, 36, INK, maxw=600))
         g.append(popg(k1, 430, 434, inner))
     # AI draft (right)
@@ -492,7 +508,7 @@ def scene6(lt, t):
         lab_col = PURP if sent < 0.5 else GREENL
         lab = 'AI draft' if sent < 0.5 else 'Sent'
         lw = tw(lab, 'KMontBlack', 30) + 40 + (34 if sent >= 0.5 else 0)
-        inner = (f'<path d="M300,566 H952 Q976,566 976,590 V762 Q976,786 952,786 H940 L956,812 L912,786 H324 Q300,786 300,762 V590 Q300,566 324,566 Z" fill="{fill}" stroke="{WHITE if sent>0.5 else PURP}" stroke-width="4" {dash}/>'
+        inner = (f'<path d="M324,566 H952 Q976,566 976,590 V762 Q976,786 952,786 H946 L962,816 L908,786 H324 Q300,786 300,762 V590 Q300,566 324,566 Z" fill="{fill}" stroke="{WHITE if sent>0.5 else PURP}" stroke-width="4" stroke-linejoin="round" {dash}/>'
                  f'<rect x="326" y="586" width="{lw:.0f}" height="48" rx="24" fill="{lab_col}"/>'
                  + T(326 + 20 + (34 if sent >= 0.5 else 0) + (lw - 40 - (34 if sent >= 0.5 else 0)) / 2, 621, lab, 'KMontBlack', 30, WHITE)
                  + (icon('check', 326 + 34, 610, 0.7, WHITE, 7) if sent >= 0.5 else '')
@@ -525,8 +541,8 @@ def scene7(lt, t):
     lw = 560; lh = lw * 287 / 900
     g.append(f'<g opacity="{k:.2f}"><image x="{540-lw/2:.1f}" y="{276 - 20*(1-k):.1f}" width="{lw}" height="{lh:.1f}" href="data:image/png;base64,{LOGO}"/></g>')
     g.append(f'<g opacity="{pop(lt, 0.25, 0.4):.2f}">'
-             + lyric('Tired of singing', 540, 576, 78, sweep(lt, 0.35, 1.0), hi=GOLD, maxw=860)
-             + lyric('the same old song?', 540, 672, 78, sweep(lt, 1.0, 1.6), hi=GOLD, maxw=860) + '</g>')
+             + kline(t, 'Tired of singing', 576, 78, [(28.72, 29.00), (29.00, 29.16), (29.16, 29.44)], hi=GOLD, maxw=860)
+             + kline(t, 'the same old song?', 672, 78, [(29.46, 29.74), (29.74, 29.96), (29.96, 30.20), (30.20, 30.62)], hi=GOLD, maxw=860) + '</g>')
     bk = pop(lt, 0.7, 0.4)
     pul = 1 + 0.03 * math.sin(t * 5)
     fit('Send me a DM', 'KMontXB', 52, 500)
