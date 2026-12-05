@@ -16,7 +16,7 @@ INK = '#161616'; YEL = '#FFD23F'; RED = '#E63946'; REDD = '#B3202D'; BLUE = '#2A
 GREEN = '#1A845C'; GREENL = '#2BAA77'; WHITE = '#FFFFFF'; CREAM = '#FFF6DE'; ORANGE = '#F77F00'
 PURP = '#6C4AB6'; CYAN = '#4CC9F0'; GREY = '#D9D9D9'
 
-SCENES = [(0.0, 3.37), (3.37, 9.07), (9.07, 13.31), (13.31, 16.24), (16.24, 18.69), (18.69, 24.31), (24.31, 28.36)]
+SCENES = [(0.0, 3.2), (3.2, 6.6), (6.6, 10.0), (10.0, 13.4), (13.4, 16.8), (16.8, 20.2), (20.2, 23.6)]
 DUR = SCENES[-1][1]
 WIPE = 0.38
 
@@ -333,6 +333,9 @@ def customer(x, y, s, t, pose='look', expr='smile', k=0.0):
     for side in ('l', 'r'):
         g.append(limb((P[side + 'hip'], P[side + 'knee'], P[side + 'ank']), JEANS, 46))
         g.append(sneaker(P[side + 'ank'][0], P[side + 'toe']))
+    for pre in ('l', 'r'):
+        g.append(limb((P[pre + 'sh'], P[pre + 'el']), OLIVE, 32))
+    g.append(limb((P['lel'], P['lha']), OLIVE, 30))
     # tee, then open jacket
     g.append(f'<path d="M-64,-452 C-80,-420 -74,-360 -58,-300 L-56,-270 L56,-270 L58,-300 C74,-360 80,-420 64,-452 C34,-466 -34,-466 -64,-452 Z" fill="{WHITE}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>')
     g.append(f'<path d="M-64,-452 C-80,-420 -74,-360 -58,-300 L-56,-270 L-16,-270 L-20,-444 C-30,-452 -46,-458 -64,-452 Z" fill="{OLIVE}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>'
@@ -340,16 +343,15 @@ def customer(x, y, s, t, pose='look', expr='smile', k=0.0):
              f'<rect x="-58" y="-292" width="42" height="20" fill="{OLIVED}" stroke="{INK}" stroke-width="4"/><rect x="16" y="-292" width="42" height="20" fill="{OLIVED}" stroke="{INK}" stroke-width="4"/>'
              f'<path d="M-40,-360 v40 M40,-360 v40" stroke="{OLIVED}" stroke-width="5" stroke-linecap="round"/>')
     g.append(f'<rect x="-14" y="-480" width="28" height="34" fill="{CUST_SKIN}" stroke="{INK}" stroke-width="5"/>'
-             f'<path d="M-24,-456 L-20,-444 L-8,-454 Z M24,-456 L20,-444 L8,-454 Z" fill="{OLIVED}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
+             f'<path d="M-14,-463 L-37,-457 L-33,-430 L-17,-442 Z M14,-463 L37,-457 L33,-430 L17,-442 Z" fill="{OLIVED}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
     g.append(f'<circle cx="-33" cy="-506" r="8" fill="{CUST_SKIN}" stroke="{INK}" stroke-width="4"/><circle cx="33" cy="-506" r="8" fill="{CUST_SKIN}" stroke="{INK}" stroke-width="4"/>')
     g.append(f'<ellipse cx="0" cy="-508" rx="33" ry="38" fill="{CUST_SKIN}" stroke="{INK}" stroke-width="6"/>')
-    g.append(f'<path d="M-35,-508 C-42,-556 40,-562 35,-508 C30,-526 22,-534 10,-536 C-2,-528 -18,-526 -35,-508 Z" fill="{HAIR_C}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
+    g.append(f'<path d="M-35,-508 C-44,-570 42,-576 35,-508 C30,-526 22,-534 10,-536 C-2,-528 -18,-526 -35,-508 Z" fill="{HAIR_C}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
     g.append(face(expr, t))
     # left arm (viewer left) hangs, right arm holds the phone
-    g.append(limb((P['lsh'], P['lel'], P['lha']), OLIVE, 32))
     g.append(f'<circle cx="{P["lha"][0]:.1f}" cy="{P["lha"][1]:.1f}" r="16" fill="{CUST_SKIN}" stroke="{INK}" stroke-width="5"/>')
     rha = P['rha']
-    g.append(limb((P['rsh'], P['rel'], rha), OLIVE, 32))
+    g.append(limb((P['rel'], rha), OLIVE, 30))
     ang = lerp(-6, 14, k)
     g.append(f'<g transform="rotate({ang:.1f} {rha[0]:.1f} {rha[1]:.1f})"><rect x="{rha[0]-17:.1f}" y="{rha[1]-58:.1f}" width="34" height="62" rx="7" fill="{INK}"/>'
              f'<rect x="{rha[0]-12:.1f}" y="{rha[1]-52:.1f}" width="24" height="44" rx="4" fill="#7CC4FF"/></g>')
@@ -358,13 +360,13 @@ def customer(x, y, s, t, pose='look', expr='smile', k=0.0):
     return ''.join(g)
 
 def cust_pose(pose, t):
-    base = dict(lsh=(-58, -440), lel=(-70, -344), lha=(-64, -250),
+    base = dict(lsh=(-48, -424), lel=(-88, -344), lha=(-84, -252),
                 lhip=(-24, -278), lknee=(-28, -140), lank=(-30, -24), ltoe=-1,
                 rhip=(24, -278), rknee=(28, -140), rank=(30, -24), rtoe=1)
     if pose == 'look':      # phone held up in front of his chest
-        base.update(rsh=(58, -440), rel=(82, -350), rha=(28, -388))
+        base.update(rsh=(48, -424), rel=(94, -338), rha=(32, -362))
     elif pose == 'ear':     # phone at his ear, elbow out
-        base.update(rsh=(58, -440), rel=(100, -404), rha=(40, -470))
+        base.update(rsh=(48, -424), rel=(106, -398), rha=(44, -474))
     return base
 
 # ---------------------------------------------------------------- villain
@@ -572,11 +574,11 @@ def street(t):
             bx = (i * 200 - t * 70) % 1200 - 120
             hgt = 96 + (i % 3) * 18
             top = y + h - 50 - hgt
-            g.append(f'<rect x="{bx+8:.1f}" y="{top}" width="184" height="{hgt}" fill="{wall}" stroke="{INK}" stroke-width="5"/>'
+            g.append(f'<rect x="{bx+8:.1f}" y="{top}" width="172" height="{hgt}" fill="{wall}" stroke="{INK}" stroke-width="5"/>'
                      f'<rect x="{bx+24:.1f}" y="{top+44}" width="70" height="{hgt-44}" fill="#CFEFFF" stroke="{INK}" stroke-width="4"/>'
-                     f'<rect x="{bx+112:.1f}" y="{top+44}" width="58" height="{hgt-44}" fill="#6B4A2E" stroke="{INK}" stroke-width="4"/>')
+                     f'<rect x="{bx+108:.1f}" y="{top+44}" width="56" height="{hgt-44}" fill="#6B4A2E" stroke="{INK}" stroke-width="4"/>')
             for s in range(6):
-                g.append(f'<rect x="{bx+8+s*30.7:.1f}" y="{top+12}" width="30.7" height="22" fill="{aw if s%2==0 else WHITE}" stroke="{INK}" stroke-width="3"/>')
+                g.append(f'<rect x="{bx+8+s*28.67:.1f}" y="{top+12}" width="28.67" height="22" fill="{aw if s%2==0 else WHITE}" stroke="{INK}" stroke-width="3"/>')
     # sidewalk + road
     g.append(f'<rect x="{x}" y="{y+h-50}" width="{w}" height="12" fill="#CFCFCF" stroke="{INK}" stroke-width="4"/>'
              f'<rect x="{x}" y="{y+h-38}" width="{w}" height="38" fill="#4A4A55"/>')
@@ -584,7 +586,7 @@ def street(t):
     g.append(''.join(f'<rect x="{x+lo+i*80:.1f}" y="{y+h-21}" width="44" height="5" fill="{YEL}"/>' for i in range(15)))
     g.append('</g>')
     # cars on top (driving right, wrapping); allowed to pass the border? no: clip them too
-    cars = [(BLUE, 210, 0), (RED, 150, 560)]
+    cars = [(BLUE, 180, 0), (RED, 180, 620)]
     g.append('<g clip-path="url(#stClip)">')
     for col, sp, o in cars:
         cx = (o + t * sp) % 1300 - 140
@@ -614,8 +616,8 @@ def scene1(lt, t):
     inner.append(f'<defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4B2E83"/><stop offset="1" stop-color="#F06C9B"/></linearGradient></defs>')
     inner.append('<rect x="50" y="262" width="980" height="1050" fill="url(#dusk)"/><rect x="50" y="262" width="980" height="1050" fill="url(#htPink)"/>')
     # skyline
-    for i, (bx, bh) in enumerate([(50, 300), (170, 420), (300, 260), (700, 380), (820, 300), (930, 460)]):
-        inner.append(f'<rect x="{bx}" y="{1200-bh}" width="{110 if i%2 else 130}" height="{bh+120}" fill="#2B1B4F" stroke="{INK}" stroke-width="5"/>')
+    for i, (bx, bh) in enumerate([(66, 300), (222, 420), (722, 380), (886, 300)]):
+        inner.append(f'<rect x="{bx}" y="{1200-bh}" width="124" height="{bh+120}" fill="#2B1B4F" stroke="{INK}" stroke-width="5"/>')
         for wy in range(1200 - bh + 30, 1180, 56):
             for wx in (bx + 22, bx + 62):
                 on = ((wx * 7 + wy * 3) // 50) % 3 != 0
@@ -704,7 +706,7 @@ def scene4(lt, t):
     if hk > 0:
         inner.append(f'<g opacity="{hk:.2f}">' + TO(880, 572, 'HA HA!', 'CBangers', 46, RED, sw=8) + '</g>')
     g.append(panel(4, 50, 270, 980, 1060, '#FFF1C1', ''.join(inner), pattern='htCream'))
-    g.append(bubble(380, 420, ["WHERE'S THE", 'CALL BUTTON?'], 36, (282, 560), pop(lt, 0.3, 0.3), think=True))
+    g.append(bubble(430, 402, ["WHERE'S THE", 'CALL BUTTON?'], 36, (332, 562), pop(lt, 0.3, 0.3), think=True))
     g.append(caption(['NO CALL BUTTON?', 'SO HE *BOOKS SOMEONE ELSE.*'], lt))
     return ''.join(g)
 
@@ -801,20 +803,7 @@ def wipe_clip(sid, k):
     e = lerp(-420, 1500, ease(k))
     return f'<clipPath id="wipe{sid}"><polygon points="-500,0 {e+260:.1f},0 {e-260:.1f},{H} -500,{H}"/></clipPath>', e
 
-TNOW = [9.0]
-_cap_orig = caption
-def caption(*a, **k):
-    s = _cap_orig(*a, **k)
-    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
-    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
-    t_real = t
-    TNOW[0] = t_real
-    S1 = SCENES[0][1]
-    OFF = float(os.environ.get('OFF', '1.0'))
-    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
-    return _frame_svg_orig(t2)
-def _frame_svg_orig(t):
     _clip[0] = 0
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]

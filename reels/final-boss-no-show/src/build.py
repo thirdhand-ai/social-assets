@@ -18,7 +18,7 @@ HPG = '#3DDC84'; HPGD = '#1A9E58'; BLUE = '#2A73D9'; BLUEL = '#5B9BF0'; GREEN = 
 PURP = '#7B4DFF'; PURPD = '#4A22B8'; CYAN = '#36D6E7'; AMBER = '#FF9F1C'; CREAM = '#FFF6E2'; SLATE = '#E9ECF5'
 GREY = '#8C90A8'
 
-SCENES = [(0.0, 3.95), (3.95, 7.09), (7.09, 12.33), (12.33, 16.98), (16.98, 22.98), (22.98, 28.63), (28.63, 32.42)]
+SCENES = [(0.0, 3.0), (3.0, 6.5), (6.5, 10.0), (10.0, 13.5), (13.5, 17.5), (17.5, 21.0), (21.0, 24.5)]
 DUR = SCENES[-1][1]
 FADE = 0.35
 HUD_H = 290
@@ -785,20 +785,7 @@ def defs():
     return ''.join(d)
 DEFS = defs()
 
-TNOW = [9.0]
-_cap_orig = caption
-def caption(*a, **k):
-    s = _cap_orig(*a, **k)
-    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
-    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
-    t_real = t
-    TNOW[0] = t_real
-    S1 = SCENES[0][1]
-    OFF = float(os.environ.get('OFF', '1.0'))
-    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
-    return _frame_svg_orig(t2)
-def _frame_svg_orig(t):
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">', DEFS]

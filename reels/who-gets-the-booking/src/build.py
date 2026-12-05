@@ -16,7 +16,7 @@ INK = '#1A1033'; NAVY = '#14104A'; GOLD = '#FFC93C'; GOLDD = '#D99A14'; MAG = '#
 PURP = '#4B2A9B'; BLUE = '#2A73D9'; GREEN = '#1A845C'; GREENL = '#2BBF7F'; RED = '#E5383B'; CYAN = '#3CD3F0'
 WHITE = '#FFFFFF'; CREAM = '#FFF7E6'; SILVER = '#C9CEDA'
 
-SCENES = [(0.0, 5.49), (5.49, 10.94), (10.94, 15.64), (15.64, 22.59), (22.59, 27.96), (27.96, 32.27), (32.27, 35.74)]
+SCENES = [(0.0, 3.2), (3.2, 6.6), (6.6, 10.0), (10.0, 13.4), (13.4, 16.8), (16.8, 20.2), (20.2, 23.6)]
 DUR = SCENES[-1][1]
 FADE = 0.35
 
@@ -99,10 +99,10 @@ def limb(pts, color, w):
 
 POSES = {
     'idle':      ((-76, -352), (-72, -270), (76, -352), (72, -270)),
-    'mic':       ((-86, -360), (-34, -446), (82, -356), (88, -272)),
-    'mic_point': ((-86, -360), (-34, -446), (112, -498), (150, -582)),
-    'mic_present': ((-86, -360), (-34, -446), (124, -404), (198, -432)),
-    'phone_ear': ((-76, -352), (-72, -270), (100, -398), (46, -506)),
+    'mic':       ((-88, -364), (-16, -426), (82, -356), (88, -272)),
+    'mic_point': ((-88, -364), (-16, -426), (112, -498), (150, -582)),
+    'mic_present': ((-88, -364), (-16, -426), (124, -404), (198, -432)),
+    'phone_ear': ((-76, -352), (-72, -270), (106, -398), (54, -476)),
     'hold_phone': ((-82, -354), (-30, -380), (82, -354), (28, -384)),
     'cheer':     ((-114, -520), (-136, -610), (114, -520), (136, -610)),
     'lean':      ((-98, -382), (-84, -326), (98, -382), (84, -326)),
@@ -110,12 +110,12 @@ POSES = {
 }
 
 def mic(hx, hy):
-    dx, dy = 0 - hx, -496 - hy; L = math.hypot(dx, dy) or 1; ux, uy = dx / L, dy / L
-    x1, y1 = hx - ux * 16, hy - uy * 16; x2, y2 = hx + ux * 34, hy + uy * 34
+    dx, dy = 0 - hx, -476 - hy; L = math.hypot(dx, dy) or 1; ux, uy = dx / L, dy / L
+    x1, y1 = hx - ux * 18, hy - uy * 18; x2, y2 = hx + ux * (L - 12), hy + uy * (L - 12)
     return (f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="{INK}" stroke-width="20" stroke-linecap="round"/>'
             f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#2B2B36" stroke-width="13" stroke-linecap="round"/>'
-            f'<circle cx="{hx+ux*46:.1f}" cy="{hy+uy*46:.1f}" r="17" fill="{SILVER}" stroke="{INK}" stroke-width="4"/>'
-            f'<circle cx="{hx+ux*46:.1f}" cy="{hy+uy*46:.1f}" r="9" fill="none" stroke="#8A90A0" stroke-width="3"/>')
+            f'<circle cx="0" cy="-476" r="16" fill="{SILVER}" stroke="{INK}" stroke-width="4"/>'
+            f'<path d="M-14,-476 H14 M0,-490 V-462" stroke="#8A90A0" stroke-width="2.5"/><circle cx="0" cy="-476" r="8.5" fill="none" stroke="#8A90A0" stroke-width="2.5"/>')
 
 def figure(x, y, s, look, pose, t, mood='smile', flip=False, phone_glow=False, sway_amt=1.0):
     skin = look['skin']; hair = look['hair']; sk2 = shade(skin, 0.86)
@@ -185,7 +185,8 @@ def figure(x, y, s, look, pose, t, mood='smile', flip=False, phone_glow=False, s
     larm = arm(shL, eL, hL); rarm = arm(shR, eR, hR)
     extra = ''
     if pose.startswith('mic'):
-        larm = arm(shL, eL, hL) + mic(*hL) + f'<circle cx="{hL[0]:.1f}" cy="{hL[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
+        larm = arm(shL, eL, hL)
+        extra += mic(*hL) + f'<circle cx="{hL[0]:.1f}" cy="{hL[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
     if pose == 'mic_point':
         dx, dy = hR[0] - eR[0], hR[1] - eR[1]; L = math.hypot(dx, dy)
         extra += f'<circle cx="{hR[0]:.1f}" cy="{hR[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
@@ -239,7 +240,9 @@ def figure(x, y, s, look, pose, t, mood='smile', flip=False, phone_glow=False, s
         hd.append(f'<circle cx="-41" cy="-509" r="4.5" fill="{GOLD}" stroke="{INK}" stroke-width="2"/><circle cx="41" cy="-509" r="4.5" fill="{GOLD}" stroke="{INK}" stroke-width="2"/>')
     head = ''.join(hd)
     if pose == 'phone_ear':
-        ph = (f'<g transform="translate({hR[0]:.1f},{hR[1]:.1f}) rotate(-14)"><rect x="-13" y="-54" width="26" height="58" rx="7" fill="{INK}"/><rect x="-8" y="-48" width="16" height="12" rx="3" fill="#5A5A74"/></g>')
+        ph = (f'<g transform="translate(48,-515) rotate(15)"><rect x="-19" y="-42" width="38" height="82" rx="10" fill="#D5DAE8" stroke="{INK}" stroke-width="4.5"/>'
+              f'<rect x="-13" y="-36" width="19" height="23" rx="6" fill="#2B2B36"/><circle cx="-6" cy="-30" r="3.6" fill="#8FD8FF"/><circle cx="-1" cy="-20" r="3.6" fill="#8FD8FF"/>'
+              f'<circle cx="0" cy="4" r="5" fill="#8A90A0"/></g>')
         body = ''.join(g) + larm + head + rarm + ph + f'<circle cx="{hR[0]:.1f}" cy="{hR[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
     else:
         body = ''.join(g) + larm + rarm + head + extra
@@ -670,20 +673,7 @@ def scene7(lt, t):
 
 SCENE_FN = [scene1, scene2, scene3, scene4, scene5, scene6, scene7]
 
-TNOW = [9.0]
-_cap_orig = caption
-def caption(*a, **k):
-    s = _cap_orig(*a, **k)
-    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
-    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
-    t_real = t
-    TNOW[0] = t_real
-    S1 = SCENES[0][1]
-    OFF = float(os.environ.get('OFF', '1.0'))
-    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
-    return _frame_svg_orig(t2)
-def _frame_svg_orig(t):
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">']

@@ -16,7 +16,7 @@ TEAL = '#2F8F83'; TEALD = '#246F66'; BRASS = '#E8B04A'; WOOD = '#D49A5C'; WOODD 
 BLUE = '#2A73D9'; GREEN = '#1A845C'; SKIN = '#B8743F'; SKIN2 = '#7A4A2E'; WHITE = '#FFFFFF'
 STEEL = '#C9CED8'
 
-SCENES = [(0.0, 3.72), (3.72, 8.37), (8.37, 14.23), (14.23, 18.11), (18.11, 22.29), (22.29, 25.5), (25.5, 29.99)]
+SCENES = [(0.0, 3.2), (3.2, 6.6), (6.6, 10.0), (10.0, 13.4), (13.4, 16.8), (16.8, 20.2), (20.2, 23.6)]
 DUR = SCENES[-1][1]
 FADE = 0.35
 
@@ -325,8 +325,8 @@ def customer(x, y, s, t, mode='walk', speed=1.0):
     g.append(f'<circle cx="6" cy="-148" r="30" fill="{HAIR}" stroke="{COCOA}" stroke-width="5"/>'
              f'<path d="M-66,-66 C-74,-150 74,-150 66,-66 C66,-50 56,-40 46,-36 L-46,-36 C-56,-40 -66,-50 -66,-66 Z" fill="{HAIR}" stroke="{COCOA}" stroke-width="5"/>')
     g.append(f'<circle cx="0" cy="-74" r="56" fill="{SKIN2}" stroke="{COCOA}" stroke-width="6"/>')
-    g.append(f'<path d="M-58,-78 C-58,-132 40,-140 58,-90 C40,-104 16,-110 -6,-102 C-26,-96 -44,-90 -58,-78 Z" fill="{HAIR}"/>'
-             f'<path d="M-10,-104 C10,-112 32,-108 46,-98" stroke="#5A3A2A" stroke-width="5" fill="none" stroke-linecap="round"/>'
+    g.append(f'<path d="M-61,-66 C-76,-164 76,-164 61,-66 C50,-94 30,-106 6,-104 C-14,-96 -42,-92 -61,-66 Z" fill="{HAIR}" stroke="{COCOA}" stroke-width="5" stroke-linejoin="round"/>'
+             f'<path d="M-12,-118 C8,-128 30,-124 42,-114" stroke="#5A3A2A" stroke-width="5" fill="none" stroke-linecap="round"/>'
              f'<circle cx="-52" cy="-56" r="7" fill="{BRASS}" stroke="{COCOA}" stroke-width="3"/>')
     sad = mode == 'walk'
     g.append(f'<ellipse cx="-20" cy="-72" rx="6" ry="9" fill="{COCOA}"/><ellipse cx="20" cy="-72" rx="6" ry="9" fill="{COCOA}"/>')
@@ -342,9 +342,11 @@ def customer(x, y, s, t, mode='walk', speed=1.0):
         g.append(limb(((-84, 24), (-104 + 4 * sw, 120), (-80 + 6 * sw, 168)), '#2F8F83'))
         g.append(hand(-80 + 6 * sw, 168, SKIN2))
         # phone arm: elbow out, phone at her ear
-        g.append(limb(((84, 24), (136, 44), (66, -58)), '#2F8F83'))
-        g.append(f'<rect x="50" y="-120" width="34" height="62" rx="8" fill="{COCOA}" transform="rotate(14 67 -89)"/>')
-        g.append(hand(66, -58, SKIN2))
+        g.append(limb(((84, 24), (142, 50), (74, -44)), '#2F8F83'))
+        g.append(f'<g transform="translate(64,-86) rotate(15)"><rect x="-22" y="-46" width="44" height="90" rx="11" fill="#D5DAE8" stroke="{COCOA}" stroke-width="5"/>'
+                 f'<rect x="-15" y="-39" width="22" height="26" rx="7" fill="#2B2B36"/><circle cx="-7" cy="-32" r="4" fill="#8FD8FF"/><circle cx="-1" cy="-21" r="4" fill="#8FD8FF"/>'
+                 f'<circle cx="0" cy="8" r="5.5" fill="#8A90A0"/></g>')
+        g.append(hand(74, -44, SKIN2))
     else:
         g.append(limb(((-84, 24), (-104, 118), (-80, 166)), '#2F8F83'))
         g.append(hand(-80, 166, SKIN2))
@@ -717,20 +719,7 @@ DEFS = ('<defs>'
         f'<pattern id="check" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="{COCOA}" opacity="0.75"/><rect x="8" y="8" width="8" height="8" fill="{COCOA}" opacity="0.75"/></pattern>'
         '</defs>')
 
-TNOW = [9.0]
-_cap_orig = caption
-def caption(*a, **k):
-    s = _cap_orig(*a, **k)
-    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
-    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
-    t_real = t
-    TNOW[0] = t_real
-    S1 = SCENES[0][1]
-    OFF = float(os.environ.get('OFF', '1.0'))
-    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
-    return _frame_svg_orig(t2)
-def _frame_svg_orig(t):
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">', DEFS]
