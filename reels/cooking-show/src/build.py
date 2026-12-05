@@ -105,8 +105,7 @@ def rack(t):
     pan = (hookl + f'<rect x="-9" y="16" width="18" height="110" rx="9" fill="{COCOA}"/>'
            f'<circle cx="0" cy="190" r="72" fill="#2E2A2A" stroke="{COCOA}" stroke-width="6"/><circle cx="0" cy="190" r="52" fill="#4A4444"/>'
            f'<path d="M-30,160 A40,40 0 0 1 10,148" stroke="#8C8585" stroke-width="7" fill="none" stroke-linecap="round"/>')
-    ladle = (hookl + f'<rect x="-7" y="16" width="14" height="190" rx="7" fill="{STEEL}" stroke="{COCOA}" stroke-width="5"/>'
-             f'<path d="M-38,214 A38,34 0 0 0 38,214 Z" fill="{STEEL}" stroke="{COCOA}" stroke-width="5"/>')
+    ladle = (hookl + f'<path d="M-7,23 A7,7 0 0 1 7,23 V130 H38 A38,34 0 0 1 -38,130 H-7 Z" fill="{STEEL}" stroke="{COCOA}" stroke-width="5" stroke-linejoin="round"/>')
     whisk = (hookl + f'<rect x="-10" y="16" width="20" height="80" rx="9" fill="{TOMATO}" stroke="{COCOA}" stroke-width="5"/>'
              + ''.join(f'<path d="M-6,96 C{-6-w},150 {-w*0.8:.1f},226 0,232 C{w*0.8:.1f},226 {6+w},150 6,96" fill="none" stroke="{COCOA}" stroke-width="4"/>' for w in (6, 18, 30)))
     pot = (hookl + f'<path d="M-30,18 Q0,-2 30,18" fill="none" stroke="{COCOA}" stroke-width="6"/>'
