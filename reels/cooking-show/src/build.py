@@ -487,8 +487,15 @@ def bowl_back(cx=540, rim=1010):
             f'<ellipse cx="{cx}" cy="{rim+8}" rx="262" ry="38" fill="{CREAM}"/>')
 
 def bowl_front(cx=540, rim=1010):
-    return (f'<path d="M{cx-292},{rim} A292,52 0 0 0 {cx+292},{rim} C{cx+282},{rim+150} {cx+170},{rim+212} {cx},{rim+212} C{cx-170},{rim+212} {cx-282},{rim+150} {cx-292},{rim} Z" fill="{BLUE}" stroke="{COCOA}" stroke-width="6"/>'
-            f'<path d="M{cx-276},{rim+70} C{cx-150},{rim+122} {cx+150},{rim+122} {cx+276},{rim+70}" stroke="{WHITE}" stroke-width="16" fill="none" opacity="0.9"/>'
+    d = f'M{cx-292},{rim} A292,52 0 0 0 {cx+292},{rim} C{cx+282},{rim+150} {cx+170},{rim+212} {cx},{rim+212} C{cx-170},{rim+212} {cx-282},{rim+150} {cx-292},{rim} Z'
+    cid = f'bowl{int(cx)}_{int(rim)}'
+    # the stripe runs past both sides and is trimmed to the bowl, then the outline goes on top
+    band = (f'M{cx-340},{rim+36} C{cx-160},{rim+126} {cx+160},{rim+126} {cx+340},{rim+36} '
+            f'L{cx+340},{rim+54} C{cx+160},{rim+144} {cx-160},{rim+144} {cx-340},{rim+54} Z')
+    return (f'<clipPath id="{cid}"><path d="{d}"/></clipPath>'
+            f'<path d="{d}" fill="{BLUE}"/>'
+            f'<g clip-path="url(#{cid})"><path d="{band}" fill="{WHITE}" opacity="0.92"/></g>'
+            f'<path d="{d}" fill="none" stroke="{COCOA}" stroke-width="6" stroke-linejoin="round"/>'
             f'<path d="M{cx-200},{rim+120} C{cx-120},{rim+170} {cx-60},{rim+180} {cx-20},{rim+182}" stroke="{WHITE}" stroke-width="10" fill="none" opacity="0.35" stroke-linecap="round"/>')
 
 def scene3(lt, t):
