@@ -16,7 +16,7 @@ YEL = '#FFE14D'; ORA = '#FF8A3D'; BLUE = '#2A73D9'; BLUED = '#1B4FA6'; GREEN = '
 WHITE = '#FFFFFF'; SKIN = '#C68642'; SKIND = '#9A6331'; HAIR = '#3B2416'; JEAN = '#2F4E8C'
 BLAZER = '#E0338A'; BLAZERD = '#B01F69'; GREY = '#5F5C58'; CHATBG = '#F4F1FA'
 
-SCENES = [(0.0, 3.3), (3.3, 6.8), (6.8, 10.1), (10.1, 13.7), (13.7, 17.1), (17.1, 20.3), (20.3, 23.6)]
+SCENES = [(0.0, 3.94), (3.94, 9.06), (9.06, 12.02), (12.02, 16.43), (16.43, 20.58), (20.58, 24.44), (24.44, 29.36)]
 DUR = SCENES[-1][1]
 FADE = 0.3
 
@@ -585,7 +585,7 @@ def scene5(lt, t):
         on = pick and i == 1
         g.append(f'<rect x="{bx}" y="{by:.1f}" width="180" height="76" rx="38" fill="{GREEN if on else CHATBG}" stroke="{GREEN}" stroke-width="5"/>'
                  + T(bx + 90, by + 50, sl, 'IMontXB', 36, WHITE if on else INK))
-    g.append(T(cx0 + cw / 2, cy0 + 226, 'Sun Dec 13', 'IMontBold', 32, GREY))
+    g.append(T(cx0 + cw / 2, cy0 + 226, 'Sun Jan 10', 'IMontBold', 32, GREY))
     if pick:
         r = 20 + 80 * clamp((lt - 1.4) / 0.4)
         g.append(f'<circle cx="{cx0+36+204+90}" cy="{cy0+142:.1f}" r="{r:.1f}" fill="none" stroke="{GREEN}" stroke-width="6" opacity="{1-clamp((lt-1.4)/0.4):.2f}"/>')
@@ -688,7 +688,20 @@ def scene_layers(i, lt, t):
         return f'<g filter="url(#gray)">{backdrop(i, t)}{gray}</g>{col}'
     return backdrop(i, t) + r
 
+TNOW = [9.0]
+_cap_orig = caption
+def caption(*a, **k):
+    s = _cap_orig(*a, **k)
+    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
+    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t, n=0):
+    t_real = t
+    TNOW[0] = t_real
+    S1 = SCENES[0][1]
+    OFF = float(os.environ.get('OFF', '1.0'))
+    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
+    return _frame_svg_orig(t2, n)
+def _frame_svg_orig(t, n=0):
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">', DEFS]

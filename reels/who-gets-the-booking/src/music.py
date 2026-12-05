@@ -13,6 +13,12 @@ N = int(DUR * SR)
 L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(9)
 
+O=[0, 3.2, 6.6, 10, 13.4, 16.8, 20.2, 23.6]
+S=[0.0, 5.49, 10.94, 15.64, 22.59, 27.96, 32.27, 35.74]
+def WT(t):
+    for i in range(6,-1,-1):
+        if t>=O[i]-1e-6: return S[i]+min(t-O[i], S[i+1]-S[i]-0.05)
+    return t
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def env_adsr(n, a=0.005, d=0.08, s=0.6, r=0.06):
     t = np.arange(n) / SR; e = np.ones(n) * s
@@ -71,7 +77,7 @@ while t < DUR:
     c = chords[b % 4]; r = roots[b % 4]
     for q in range(4):
         add(kick(0.42 if q in (0, 2) else 0.0), t + q * beat)
-        if q in (1, 3): add(snare(), t + q * beat, 0.1)
+        if q in (1, 3): add(snare(0.09), t + q * beat, 0.1)
         add(hat(), t + q * beat + beat / 2, 0.4)
         add(hat(0.03), t + q * beat, 0.4)
         add(bass(hz(r - 12 + (7 if q % 2 else 0)), beat * 0.9), t + q * beat)
@@ -108,14 +114,13 @@ def applause(dur=2.6, amp=0.06):
 
 def fanfare(at):
     for k, m in enumerate([70, 74, 77, 82]):
-        add(brass(hz(m), 0.18 if k < 3 else 0.9, 0.09), at + k * 0.14, 0.0)
+        add(brass(hz(m), 0.18 if k < 3 else 0.9, 0.055), at + k * 0.14, 0.0)
 
-add(buzzer(), 6.6 + 1.0, 0.1)            # red X on Shop 1
-for k in range(3): add(buzzer(0.25, 0.07), 10.0 + 0.4 + k * 0.8, 0.1)  # strikes
-add(ding(), 13.4 + 1.95, 0.2)            # booked on Shop 2
-fanfare(16.8 + 0.1)
-add(applause(2.8), 16.8 + 0.2, 0.0)
-add(applause(2.2, 0.04), 0.3, 0.0)
+add(buzzer(0.5, 0.07), WT(6.6 + 1.0), 0.1)            # red X on Shop 1
+for k in range(3): add(buzzer(0.2, 0.045), WT(10.0 + 0.4 + k * 0.8), 0.1)  # strikes
+add(ding(0.12), WT(13.4 + 1.95), 0.2)            # booked on Shop 2
+fanfare(WT(16.8 + 0.1))
+add(applause(2.8, 0.03), WT(16.8 + 0.2), 0.0)
 
 mix = np.stack([L, R], 1)
 env = np.ones(N); fi = int(0.4 * SR); fo = int(1.4 * SR)

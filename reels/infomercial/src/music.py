@@ -80,7 +80,7 @@ while t < DUR:
         add(hat(), t + e * beat / 2 + beat / 4, 0.4)
     for q in range(4):
         if q in (0, 2): add(kick(), t + q * beat)
-        if q in (1, 3) and b >= 1: add(snare(), t + q * beat, -0.1)
+        if q in (1, 3) and b >= 1: add(snare(0.1), t + q * beat, -0.1)
     if b >= 2:
         for k in range(2):
             add(bell(hz(lead[((b - 2) % 4) * 2 + k]), 1.2), t + k * 2 * beat, 0.3)

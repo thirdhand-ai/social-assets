@@ -16,7 +16,7 @@ TEAL = '#2F8F83'; TEALD = '#246F66'; BRASS = '#E8B04A'; WOOD = '#D49A5C'; WOODD 
 BLUE = '#2A73D9'; GREEN = '#1A845C'; SKIN = '#B8743F'; SKIN2 = '#7A4A2E'; WHITE = '#FFFFFF'
 STEEL = '#C9CED8'
 
-SCENES = [(0.0, 3.2), (3.2, 6.6), (6.6, 10.0), (10.0, 13.4), (13.4, 16.8), (16.8, 20.2), (20.2, 23.6)]
+SCENES = [(0.0, 3.72), (3.72, 8.37), (8.37, 14.23), (14.23, 18.11), (18.11, 22.29), (22.29, 25.5), (25.5, 29.99)]
 DUR = SCENES[-1][1]
 FADE = 0.35
 
@@ -437,15 +437,15 @@ def scene1(lt, t):
     g = [tag('Third Hand Kitchen', lt, t)]
     k1, k2, k3 = pop(lt, 0.05, 0.4), pop(lt, 0.2, 0.45), pop(lt, 0.38, 0.5)
     g.append(f'<g opacity="{k1:.2f}">' + T(540, 432 - 20 * (1 - k1), "Today's special:", 'CavBold', 74, TOMATO) + '</g>')
-    g.append(f'<g opacity="{k2:.2f}">' + T(540, 545 - 20 * (1 - k2), 'A website that', 'FrauBlack', 94, COCOA) + '</g>')
+    g.append(f'<g opacity="{k2:.2f}">' + T(540, 545 - 20 * (1 - k2), 'Website not', 'FrauBlack', 94, COCOA) + '</g>')
     sc = back(k3)
     g.append(f'<g opacity="{k3:.2f}" transform="translate(540,672) scale({sc:.3f})">'
              f'<path d="M-300,22 Q0,52 300,16" stroke="{BUTTER}" stroke-width="26" fill="none" stroke-linecap="round"/>'
-             + T(0, 0, 'gets calls.', 'FrauBlack', 132, TOMATO) + '</g>')
+             + T(0, 0, 'getting calls?', 'FrauBlack', 116, TOMATO) + '</g>')
     wv = 22 * math.sin(t * 6)
     g.append(sparkle(250, 830, 26, t)); g.append(sparkle(830, 860, 32, t, 1.7)); g.append(sparkle(300, 1060, 18, t, 3.1)); g.append(sparkle(790, 1080, 22, t, 2.2))
     g.append(chef(540, 905, 0.74, t, lh=(-120, 170), rh=(150, -30 + 6 * math.sin(t * 6)), tool='spoon', tool_ang=20 + wv, mouth='open'))
-    g.append(caption([cap('Here\'s the *recipe*.'), cap('Just *five ingredients*.')], lt))
+    g.append(caption([cap('Today\'s special is *the fix.*'), cap('Just *five ingredients*.')], lt))
     return ''.join(g)
 
 ROWS = [('menu', 'Your services, up top', BLUE), ('photo', 'Real photos of your work', TOMATO),
@@ -682,7 +682,7 @@ def scene6(lt, t):
     if kk > 0.45:
         g.append(sparkle(150 + 110, 820 - 40 * (kk - 0.45), 22, t)); g.append(sparkle(150 + 60, 760 - 50 * (kk - 0.45), 16, t, 2))
     g.append(customer(940, 905, 0.55, t, 'happy'))
-    g.append(caption([cap('All five in?'), cap('Now she *calls you*.')], lt))
+    g.append(caption([cap('All five in?'), cap('You\'re a lot *easier to call.*')], lt))
     return ''.join(g)
 
 LOGO = None
@@ -717,7 +717,20 @@ DEFS = ('<defs>'
         f'<pattern id="check" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="{COCOA}" opacity="0.75"/><rect x="8" y="8" width="8" height="8" fill="{COCOA}" opacity="0.75"/></pattern>'
         '</defs>')
 
+TNOW = [9.0]
+_cap_orig = caption
+def caption(*a, **k):
+    s = _cap_orig(*a, **k)
+    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
+    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
+    t_real = t
+    TNOW[0] = t_real
+    S1 = SCENES[0][1]
+    OFF = float(os.environ.get('OFF', '1.0'))
+    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
+    return _frame_svg_orig(t2)
+def _frame_svg_orig(t):
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">', DEFS]

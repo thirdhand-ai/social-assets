@@ -18,7 +18,7 @@ HPG = '#3DDC84'; HPGD = '#1A9E58'; BLUE = '#2A73D9'; BLUEL = '#5B9BF0'; GREEN = 
 PURP = '#7B4DFF'; PURPD = '#4A22B8'; CYAN = '#36D6E7'; AMBER = '#FF9F1C'; CREAM = '#FFF6E2'; SLATE = '#E9ECF5'
 GREY = '#8C90A8'
 
-SCENES = [(0.0, 3.0), (3.0, 6.5), (6.5, 10.0), (10.0, 13.5), (13.5, 17.5), (17.5, 21.0), (21.0, 24.5)]
+SCENES = [(0.0, 3.95), (3.95, 7.09), (7.09, 12.33), (12.33, 16.98), (16.98, 22.98), (22.98, 28.63), (28.63, 32.42)]
 DUR = SCENES[-1][1]
 FADE = 0.35
 HUD_H = 290
@@ -308,7 +308,15 @@ def portrait(cx, cy, r, inner, ring, t, cid):
             f'<circle cx="{cx}" cy="{cy}" r="{r-12}" fill="#2E2766"/>'
             f'<g clip-path="url(#pc{cid})">{inner}</g>')
 
+O_SCN = [(0.0, 3.0), (3.0, 6.5), (6.5, 10.0), (10.0, 13.5), (13.5, 17.5), (17.5, 21.0), (21.0, 24.5)]
+def UT(t):
+    # map the current (voice-timed) clock back to the original clock the health bars were keyed to
+    for (a, b), (oa, ob) in zip(SCENES, O_SCN):
+        if t < b: return oa + max(0.0, min(t - a, ob - oa - 0.05))
+    return t - SCENES[-1][0] + O_SCN[-1][0]
+
 def hud(t, i):
+    t = UT(t)
     g = ['<rect x="0" y="0" width="1080" height="290" fill="url(#hudg)"/>',
          '<rect x="0" y="284" width="1080" height="6" fill="#000000" opacity="0.35"/>']
     # player
@@ -487,9 +495,9 @@ def scene1(lt, t):
     g.append(popg(k, 540, by + bh / 2, inner))
     # title
     k2 = pop(lt, 0.3, 0.45)
-    title = (T(540, 548, 'FINAL BOSS:', 'BLilita', 66, WHITE, extra=f'stroke="{INK}" stroke-width="12" paint-order="stroke" stroke-linejoin="round"')
-             + T(540, 672, 'THE NO-SHOW', 'BLilita', 132, YEL, extra=f'stroke="{INK}" stroke-width="16" paint-order="stroke" stroke-linejoin="round"'))
-    fit('THE NO-SHOW', 'BLilita', 132, 940)
+    title = (T(540, 548, 'TIRED OF', 'BLilita', 96, WHITE, extra=f'stroke="{INK}" stroke-width="12" paint-order="stroke" stroke-linejoin="round"')
+             + T(540, 672, 'NO-SHOWS?', 'BLilita', 150, YEL, extra=f'stroke="{INK}" stroke-width="16" paint-order="stroke" stroke-linejoin="round"'))
+    fit('NO-SHOWS?', 'BLilita', 150, 960)
     g.append(popg(k2, 540, 610, title))
     # boss + owner
     k3 = pop(lt, 0.55, 0.5)
@@ -497,7 +505,7 @@ def scene1(lt, t):
     g.append(f'<g opacity="{clamp(k3*1.5):.2f}">' + ground_shadow(760, 150 - 0.3 * bob) + boss(760, 960 + bob, 0.92, t) + '</g>')
     k4 = pop(lt, 0.8, 0.45)
     g.append(f'<g opacity="{clamp(k4*1.5):.2f}">' + person(270, GROUND, 0.86, 'O', t, pose='hips', brow='focus', mouth='flat', ph=0.6) + '</g>')
-    g.append(caption([cap('The final boss of every'), cap('*appointment book.*')], lt - 0.6, size=52, hl=RED))
+    g.append(caption([cap('Meet the final boss of your'), cap('*appointment book.*')], lt - 0.6, size=52, hl=RED))
     return ''.join(g)
 
 def scene2(lt, t):
@@ -663,7 +671,7 @@ def scene5(lt, t):
         p.append(f'<g opacity="{kc:.2f}">' + TC(px + pw / 2, py + 800, 'See you tomorrow!', 'BMontBold', 30, GREY, pw - 80) + '</g>')
     g.append(popg(k, px + pw / 2, py + ph_ / 2, ''.join(p)))
     # power-ups dropping in
-    items = [('bell', 'REMINDER', '24 hrs before', BLUE, 0.5), ('tap', 'CONFIRM', 'or reschedule', GREENL, 1.3), ('list', 'WAITLIST', 'fills open slots', AMBER, 2.1)]
+    items = [('bell', 'REMINDER', 'the day before', BLUE, 0.5), ('tap', 'CONFIRM', 'or reschedule', GREENL, 1.3), ('list', 'WAITLIST', 'fills open slots', AMBER, 2.1)]
     for j, (ic, lab, sub, col, at) in enumerate(items):
         kp = pop(lt, at, 0.45)
         if kp <= 0: continue
@@ -677,7 +685,7 @@ def scene5(lt, t):
         for s_ in range(2):
             pass
         g.append(popg(kp, x + w / 2, cy, inner))
-    g.append(caption([cap('Power-up: a *text reminder*'), cap('24 hours before, with a one-tap'), cap('*confirm or reschedule* link.')], lt, size=44))
+    g.append(caption([cap('Power-up: a *text reminder*'), cap('the day before, with one tap to'), cap('*confirm or reschedule.*')], lt, size=44))
     return ''.join(g)
 
 def burst(cx, cy, r1, r2, rot, fill):
@@ -732,7 +740,7 @@ def scene6(lt, t):
         card.append(TC(x + 100, ry, nm, 'BMontXB', 36, INK, 120, 'start'))
         card.append(f'<rect x="{x+w-186}" y="{ry-28}" width="160" height="56" rx="28" fill="{col}"/>' + TC(x + w - 106, ry, chip, 'BLilita', 30, WHITE, 140))
     g.append(popg(k, x + w / 2, y + h / 2, ''.join(card)))
-    g.append(caption([cap('Someone cancels? The *waitlist*'), cap('fills the slot. *Boss down.*')], lt))
+    g.append(caption([cap('Bonus tip: keep a *waitlist.*'), cap('*Boss down!*')], lt))
     return ''.join(g)
 
 LOGO = None
@@ -777,7 +785,20 @@ def defs():
     return ''.join(d)
 DEFS = defs()
 
+TNOW = [9.0]
+_cap_orig = caption
+def caption(*a, **k):
+    s = _cap_orig(*a, **k)
+    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
+    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
+    t_real = t
+    TNOW[0] = t_real
+    S1 = SCENES[0][1]
+    OFF = float(os.environ.get('OFF', '1.0'))
+    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
+    return _frame_svg_orig(t2)
+def _frame_svg_orig(t):
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">', DEFS]

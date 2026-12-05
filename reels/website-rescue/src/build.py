@@ -16,7 +16,7 @@ INK = '#161616'; YEL = '#FFD23F'; RED = '#E63946'; REDD = '#B3202D'; BLUE = '#2A
 GREEN = '#1A845C'; GREENL = '#2BAA77'; WHITE = '#FFFFFF'; CREAM = '#FFF6DE'; ORANGE = '#F77F00'
 PURP = '#6C4AB6'; CYAN = '#4CC9F0'; GREY = '#D9D9D9'
 
-SCENES = [(0.0, 3.2), (3.2, 6.6), (6.6, 10.0), (10.0, 13.4), (13.4, 16.8), (16.8, 20.2), (20.2, 23.6)]
+SCENES = [(0.0, 3.37), (3.37, 9.07), (9.07, 13.31), (13.31, 16.24), (16.24, 18.69), (18.69, 24.31), (24.31, 28.36)]
 DUR = SCENES[-1][1]
 WIPE = 0.38
 
@@ -291,11 +291,10 @@ def hero(x, y, s, t, pose='hips', lean_cape=0.0, expr='smile'):
     g.append(f'<path d="M-56,-452 C-70,-430 -62,-380 -42,-332 C-46,-304 -52,-290 -52,-270 L52,-270 C52,-290 46,-304 42,-332 C62,-380 70,-430 56,-452 C30,-466 -30,-466 -56,-452 Z" fill="{BLUE}" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>')
     g.append(f'<rect x="-48" y="-312" width="96" height="18" fill="{YEL}" stroke="{INK}" stroke-width="5"/>'
              f'<rect x="-12" y="-316" width="24" height="26" rx="4" fill="{YEL}" stroke="{INK}" stroke-width="5"/>')
-    # chest emblem: open hand in a circle
-    g.append(f'<circle cx="0" cy="-394" r="27" fill="{WHITE}" stroke="{INK}" stroke-width="5"/>'
-             f'<g fill="{GREEN}"><rect x="-10" y="-394" width="20" height="18" rx="5"/>'
-             + ''.join(f'<rect x="{-10+i*5.6:.1f}" y="{-414+abs(i-1.5)*2:.1f}" width="4.6" height="22" rx="2.3"/>' for i in range(4))
-             + '<rect x="-19" y="-396" width="11" height="5" rx="2.5" transform="rotate(-35 -13 -393)"/></g>')
+    # chest emblem: star in a circle
+    import math as _m
+    _st=' '.join(f'{(20 if i%2==0 else 8.5)*_m.sin(i*_m.pi/5):.1f},{-394-(20 if i%2==0 else 8.5)*_m.cos(i*_m.pi/5):.1f}' for i in range(10))
+    g.append(f'<circle cx="0" cy="-394" r="27" fill="{WHITE}" stroke="{INK}" stroke-width="5"/><polygon points="{_st}" fill="{GREEN}"/>')
     # cape collar
     g.append(f'<path d="M-56,-452 L-38,-432 L-24,-458 Z M56,-452 L38,-432 L24,-458 Z" fill="{GREENL}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
     # neck and head
@@ -706,7 +705,7 @@ def scene4(lt, t):
         inner.append(f'<g opacity="{hk:.2f}">' + TO(880, 572, 'HA HA!', 'CBangers', 46, RED, sw=8) + '</g>')
     g.append(panel(4, 50, 270, 980, 1060, '#FFF1C1', ''.join(inner), pattern='htCream'))
     g.append(bubble(380, 420, ["WHERE'S THE", 'CALL BUTTON?'], 36, (282, 560), pop(lt, 0.3, 0.3), think=True))
-    g.append(caption(['NO CALL BUTTON?', 'SO HE *BOOKED SOMEONE ELSE.*'], lt))
+    g.append(caption(['NO CALL BUTTON?', 'SO HE *BOOKS SOMEONE ELSE.*'], lt))
     return ''.join(g)
 
 def scene5(lt, t):
@@ -737,7 +736,7 @@ def scene5(lt, t):
     g.append(panel(5, 50, 270, 980, 1060, WHITE, ''.join(inner), rot=0.8))
     g.append(sfx(726, 462, 'POW!', 92, 184, 128, pop(lt, hit, 0.25), rot=-7, seed=21, n=16, box=(50, 270, 1030, 1330)))
     g.append(bubble(262, 440, ['NOT ON MY', 'WATCH!'], 40, (330, 560), pop(lt, 1.35, 0.3)))
-    g.append(caption(['THEN A FRESH REDESIGN', '*STEPPED IN.*'], lt))
+    g.append(caption(['THEN A FRESH REDESIGN', '*SWOOPS IN!*'], lt))
     return ''.join(g)
 
 def scene6(lt, t):
@@ -752,7 +751,7 @@ def scene6(lt, t):
     g.append(panel(6, 50, 300, 980, 1020, '#FFF6D6', ''.join(inner), pattern='htCream'))
     g.append(narration(76, 326, 'THE NEXT DAY...', 34, pop(lt, 0.0, 0.3)))
     g.append(sfx(470, 488, 'RING!', 34, 92, 62, pop(lt, 1.9, 0.25) * (1 if (lt * 4) % 1 < 0.75 else 0.92), rot=-8, fill=YEL, txt=GREEN, seed=31, box=(50, 300, 1030, 1320), avoid=((76, 326, 380, 404), (585, 415, 1007, 1197))))
-    g.append(caption(['BIG TEXT. LINKS THAT WORK.', 'A BIG CALL BUTTON. *HE CALLED.*'], lt))
+    g.append(caption(['BIG TEXT. LINKS THAT WORK.', 'A BIG CALL BUTTON. *HE CALLS YOU.*'], lt))
     return ''.join(g)
 
 LOGO = None
@@ -802,7 +801,20 @@ def wipe_clip(sid, k):
     e = lerp(-420, 1500, ease(k))
     return f'<clipPath id="wipe{sid}"><polygon points="-500,0 {e+260:.1f},0 {e-260:.1f},{H} -500,{H}"/></clipPath>', e
 
+TNOW = [9.0]
+_cap_orig = caption
+def caption(*a, **k):
+    s = _cap_orig(*a, **k)
+    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
+    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
+    t_real = t
+    TNOW[0] = t_real
+    S1 = SCENES[0][1]
+    OFF = float(os.environ.get('OFF', '1.0'))
+    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
+    return _frame_svg_orig(t2)
+def _frame_svg_orig(t):
     _clip[0] = 0
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]

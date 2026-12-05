@@ -16,7 +16,7 @@ INK = '#1A1033'; NAVY = '#14104A'; GOLD = '#FFC93C'; GOLDD = '#D99A14'; MAG = '#
 PURP = '#4B2A9B'; BLUE = '#2A73D9'; GREEN = '#1A845C'; GREENL = '#2BBF7F'; RED = '#E5383B'; CYAN = '#3CD3F0'
 WHITE = '#FFFFFF'; CREAM = '#FFF7E6'; SILVER = '#C9CEDA'
 
-SCENES = [(0.0, 3.2), (3.2, 6.6), (6.6, 10.0), (10.0, 13.4), (13.4, 16.8), (16.8, 20.2), (20.2, 23.6)]
+SCENES = [(0.0, 5.49), (5.49, 10.94), (10.94, 15.64), (15.64, 22.59), (22.59, 27.96), (27.96, 32.27), (32.27, 35.74)]
 DUR = SCENES[-1][1]
 FADE = 0.35
 
@@ -188,7 +188,6 @@ def figure(x, y, s, look, pose, t, mood='smile', flip=False, phone_glow=False, s
         larm = arm(shL, eL, hL) + mic(*hL) + f'<circle cx="{hL[0]:.1f}" cy="{hL[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
     if pose == 'mic_point':
         dx, dy = hR[0] - eR[0], hR[1] - eR[1]; L = math.hypot(dx, dy)
-        extra += limb([hR, (hR[0] + dx / L * 24, hR[1] + dy / L * 24)], skin, 9)
         extra += f'<circle cx="{hR[0]:.1f}" cy="{hR[1]:.1f}" r="15" fill="{skin}" stroke="{INK}" stroke-width="4"/>'
     if pose == 'hold_phone':
         glow = f'<rect x="-30" y="-430" width="60" height="96" rx="12" fill="{CYAN}" opacity="0.35"/>' if phone_glow else ''
@@ -203,8 +202,8 @@ def figure(x, y, s, look, pose, t, mood='smile', flip=False, phone_glow=False, s
     elif hs == 'long':
         hd.append(f'<path d="M-42,-522 C-50,-588 44,-596 42,-524 C34,-552 18,-560 0,-556 C-4,-546 -16,-540 -26,-542 C-32,-536 -38,-530 -42,-522 Z" fill="{hair}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>')
     elif hs == 'gray':
-        hd.append(f'<path d="M-42,-522 C-46,-556 -36,-572 -22,-576 C-30,-560 -34,-546 -36,-526 Z M42,-522 C46,-556 36,-572 22,-576 C30,-560 34,-546 36,-526 Z" fill="{hair}" stroke="{INK}" stroke-width="3"/>'
-                  f'<path d="M-24,-574 Q0,-584 24,-574" stroke="{hair}" stroke-width="6" fill="none" stroke-linecap="round"/>')
+        hd.append(f'<path d="M-43,-522 C-52,-592 -22,-597 0,-595 C22,-597 52,-592 43,-522 C38,-546 30,-556 16,-560 C2,-552 -20,-562 -30,-552 C-37,-544 -40,-534 -43,-522 Z" fill="{hair}" stroke="{INK}" stroke-width="4" stroke-linejoin="round"/>'
+                  f'<path d="M-22,-578 C-8,-568 10,-570 26,-576" stroke="#8E8A99" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
     elif hs == 'bun':
         hd.append(f'<circle cx="0" cy="-588" r="22" fill="{hair}" stroke="{INK}" stroke-width="4"/>'
                   f'<path d="M-42,-524 C-48,-584 48,-584 42,-524 C36,-548 24,-562 4,-562 C-14,-562 -34,-552 -42,-524 Z" fill="{hair}" stroke="{INK}" stroke-width="4"/>')
@@ -462,7 +461,7 @@ def scene1(lt, t):
     g.append(podium(840, 1262, 0.7, 2, 'Book 24/7', 'cal', BLUE, t, owner=OWNER2))
     g.append(figure(220, 1290, 1.0, HOST, 'mic_point', t, 'talk'))
     g.append(sparkle(470, 760, 26, t)); g.append(sparkle(540, 420, 22, t, 2))
-    g.append(caption([cap('Two local shops. One customer.'), cap('*Let\'s play!*')], lt))
+    g.append(caption([cap('9:40 PM. A customer wants to book.'), cap('*Who gets them?*')], lt, 44))
     return ''.join(g)
 
 def bubble(x, y, w, h, tail_x, inner, o=1.0, sc=1.0, fill=WHITE):
@@ -504,7 +503,7 @@ def scene3(lt, t):
     g.append(podium(810, 1262, 0.84, 1, 'Call 9 to 5', 'phone', MAG, t, buzz='red' if lt > 1.0 else None, dim=True))
     kx = pop(lt, 1.0, 0.3)
     g.append(big_x(810, 860, back(kx) * 0.9, kx))
-    g.append(caption([cap('It\'s 9:40 PM. Shop 1 says'), cap('*call back tomorrow.*')], lt))
+    g.append(caption([cap('Round one. Shop 1? Voicemail.'), cap('*Call back 9 to 5.*')], lt))
     return ''.join(g)
 
 def missed_pill(x, y, o=1.0):
@@ -531,7 +530,7 @@ def scene4(lt, t):
         yy = 740 + k * 150 - 90 * math.sin(ph * math.pi)
         o = clamp(math.sin(ph * math.pi) * 2.2)
         g.append(missed_pill(xx, yy, o * pop(lt, 0.3)))
-    g.append(caption([cap('Next day? *Phone tag.*'), cap('Missed call after missed call.')], lt))
+    g.append(caption([cap('Next day, another missed call.'), cap('And another. *Three strikes!*')], lt))
     return ''.join(g)
 
 def phone_ui(cx, cy, lt, t):
@@ -636,7 +635,7 @@ def scene6(lt, t):
              + T(0, 0, 'You\'re booked!', 'GMontXB', 38, INK) + T(0, 50, 'Thu, 10:00 AM', 'GMontXB', 38, BLUE)
              + T(0, 94, 'auto text, example', 'GMontSemi', 30, '#6C6890'))
     g.append(bubble(330, 560, 440, 236, -10, inner, kt, 0.9 + 0.1 * kt))
-    g.append(caption([cap('Booked, with a confirmation text.'), cap('The customer *went with Shop 2.*')], lt, 46))
+    g.append(caption([cap('Booked, with a confirmation text.'), cap('*Shop 2* wins the customer!')], lt, 46))
     return ''.join(g)
 
 LOGO = None
@@ -671,7 +670,20 @@ def scene7(lt, t):
 
 SCENE_FN = [scene1, scene2, scene3, scene4, scene5, scene6, scene7]
 
+TNOW = [9.0]
+_cap_orig = caption
+def caption(*a, **k):
+    s = _cap_orig(*a, **k)
+    g = max(0.0, min(1.0, (TNOW[0] - 0.7) / 0.3))
+    return s if g >= 1.0 else (f'<g opacity="{g:.3f}">' + s + '</g>' if g > 0 else '')
 def frame_svg(t):
+    t_real = t
+    TNOW[0] = t_real
+    S1 = SCENES[0][1]
+    OFF = float(os.environ.get('OFF', '1.0'))
+    t2 = t_real if t_real >= S1 else OFF + t_real * (S1 - OFF) / S1
+    return _frame_svg_orig(t2)
+def _frame_svg_orig(t):
     i = max(j for j, (s, e) in enumerate(SCENES) if t >= s)
     s, e = SCENES[i]
     parts = [f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}">']

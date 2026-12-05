@@ -11,6 +11,12 @@ N = int(DUR * SR)
 L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(5)
 
+O=[0, 3.2, 6.6, 10, 13.4, 16.8, 20.2, 23.6]
+S=[0.0, 3.37, 9.07, 13.31, 16.24, 18.69, 24.31, 28.36]
+def WT(t):
+    for i in range(6,-1,-1):
+        if t>=O[i]-1e-6: return S[i]+min(t-O[i], S[i+1]-S[i]-0.05)
+    return t
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 
 def brass(f, dur, amp=0.1):
@@ -68,14 +74,14 @@ while t < DUR:
         add(bass(hz(roots[b % 4] + (12 if e % 2 else 0)), beat * 0.45, 0.16), t + e * beat / 2, 0.0)
     for q in range(4):
         add(kick(0.32), t + q * beat)
-        if q % 2: add(snare(0.14), t + q * beat, 0.1)
+        if q % 2: add(snare(0.07), t + q * beat, 0.1)
     for e in range(8):
         add(hat(0.03), t + e * beat / 2, 0.4)
     t += bar; b += 1
 
 # sound-effect hits that line up with the comic SFX
-for at, a in ((0.7, 0.25), (8.15, 0.3), (11.6, 0.2), (13.95, 0.75)):
-    add(hit(a), at, 0.0)
+for at, a in ((8.15, 0.16), (11.6, 0.12), (13.95, 0.34)):
+    add(hit(a), WT(at), 0.0)
 
 mix = np.stack([L, R], 1)
 env = np.ones(N); fi = int(0.3 * SR); fo = int(1.4 * SR)

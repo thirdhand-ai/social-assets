@@ -11,6 +11,12 @@ L = np.zeros(N); R = np.zeros(N)
 rng = np.random.default_rng(7)
 BPM = 140; beat = 60 / BPM
 
+O=[0, 3, 6.5, 10, 13.5, 17.5, 21, 24.5]
+S=[0.0, 3.95, 7.09, 12.33, 16.98, 22.98, 28.63, 32.42]
+def WT(t):
+    for i in range(6,-1,-1):
+        if t>=O[i]-1e-6: return S[i]+min(t-O[i], S[i+1]-S[i]-0.05)
+    return t
 def hz(m): return 440 * 2 ** ((m - 69) / 12)
 def env(n, a, d):
     t = np.arange(n) / SR
@@ -70,7 +76,7 @@ while t < DUR:
         add(hat(0.05 if e % 2 else 0.03), t + e * beat / 2, 0.4)
     for q in range(4):
         add(kick(0.42), t + q * beat)
-        if q % 2: add(snare(0.16), t + q * beat, 0.1)
+        if q % 2: add(snare(0.08), t + q * beat, 0.1)
     if b >= 1:
         pat = [0, 1, 2, 1, 0, 1, 2, 1]
         for e, k in enumerate(pat):
@@ -79,18 +85,18 @@ while t < DUR:
 
 # attacks land
 for at in (7.1, 8.1, 10.5, 11.3, 12.1):
-    add(thump(0.35), at)
+    add(thump(0.2), WT(at))
 # power-ups: rising chimes
 for j, at in enumerate((14.0, 14.8, 15.6)):
     for k, m in enumerate((72, 76, 79, 84)):
-        add(chime(hz(m + 2 * j), 0.9, 0.07), at + k * 0.06, -0.3 + 0.2 * k)
+        add(chime(hz(m + 2 * j), 0.9, 0.07), WT(at) + k * 0.06, -0.3 + 0.2 * k)
 # boss hits + K.O.
 for at in (17.9, 18.4, 18.9):
-    add(thump(0.3), at)
-add(thump(0.6), 19.4); add(thump(0.4), 19.45)
+    add(thump(0.18), WT(at))
+add(thump(0.34), WT(19.4)); add(thump(0.22), WT(19.45))
 # victory fanfare
 for k, (m, d) in enumerate(((72, 0.15), (76, 0.15), (79, 0.15), (84, 0.6))):
-    add(chime(hz(m), 1.2, 0.10), 21.2 + k * 0.16, 0)
+    add(chime(hz(m), 1.2, 0.10), WT(21.2) + k * 0.16, 0)
 
 mix = np.stack([L, R], 1)
 e = np.ones(N); fi = int(0.3 * SR); fo = int(1.6 * SR)
