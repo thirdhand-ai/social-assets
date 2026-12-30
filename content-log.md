@@ -699,7 +699,9 @@ Facebook seeding plan (Tyler, 2026-11-05): copy early Instagram posts to the new
 - #43 Who owns your website moved from Sun 2026-12-06 10:00 AM to 12:00 PM, Instagram and Facebook, in Meta Business Suite, so Reel #296 takes 10:00 AM. Both moves and the Reel confirmed in the Scheduled list.
 
 ## The one-thumb test Reel (approved by Tyler 2026-12-30)
-- Wed 2026-12-30 4:00 PM ET, Instagram only, Metricool id 493759173, auto publish. Marked as AI content (the phone-in-hand cutaways are AI images).
+- Wed 2026-12-30: Instagram + Facebook 4:00 PM ET (Meta Business Suite); TikTok 12:00 PM ET (TikTok Studio, "Your brand" on).
+- Not posted through Metricool (that copy, id 493812793, is draft). No AI label on any platform (Tyler's call).
+- A 10:00 AM TikTok copy was deleted so it does not stack with the roofer video.
 - Media: reels/one-thumb-test/one-thumb-test.mp4, cover.jpg (24s, Tyler on camera).
 - Design: talking head with title and pass/fail dial; phone and stamp cutaways; checklist tiles; giant FREE burst end screen; CTA "DM me for your free fix list".
 - #websitetips #smallbusiness #gainesvillefl #thirdhandai
